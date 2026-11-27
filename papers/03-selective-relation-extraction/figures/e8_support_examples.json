@@ -1,0 +1,1361 @@
+{
+ "commit": "a18628b",
+ "frames": {
+  "557": {
+   "scene": "home_office_0014",
+   "edges": [
+    {
+     "object": "garbage bin",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "table",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "door",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "computer",
+     "holder": "floor",
+     "type": "below",
+     "test": "beneath",
+     "measured": false,
+     "agrees": true
+    },
+    {
+     "object": "speaker",
+     "holder": "window",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "speaker",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "window",
+     "holder": "floor",
+     "type": "below",
+     "test": "large",
+     "measured": false,
+     "agrees": false
+    },
+    {
+     "object": "printer",
+     "holder": "table",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "printer",
+     "holder": "floor",
+     "type": "below",
+     "test": "beneath",
+     "measured": false,
+     "agrees": true
+    },
+    {
+     "object": "wire",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "electrical outlet",
+     "holder": "window",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "music stereo",
+     "holder": "table",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    }
+   ],
+   "unknown": [
+    [
+     "computer",
+     "garbage bin",
+     "on"
+    ],
+    [
+     "computer",
+     "table",
+     "on"
+    ],
+    [
+     "computer",
+     "door",
+     "on"
+    ],
+    [
+     "computer",
+     "speaker",
+     "on"
+    ],
+    [
+     "computer",
+     "speaker",
+     "on"
+    ],
+    [
+     "computer",
+     "window",
+     "on"
+    ],
+    [
+     "computer",
+     "printer",
+     "on"
+    ],
+    [
+     "computer",
+     "printer",
+     "on"
+    ],
+    [
+     "computer",
+     "wire",
+     "on"
+    ],
+    [
+     "computer",
+     "electrical outlet",
+     "on"
+    ],
+    [
+     "computer",
+     "music stereo",
+     "on"
+    ],
+    [
+     "window",
+     "garbage bin",
+     "on"
+    ],
+    [
+     "window",
+     "table",
+     "on"
+    ],
+    [
+     "window",
+     "door",
+     "on"
+    ],
+    [
+     "window",
+     "computer",
+     "on"
+    ],
+    [
+     "window",
+     "speaker",
+     "on"
+    ],
+    [
+     "window",
+     "speaker",
+     "on"
+    ],
+    [
+     "window",
+     "printer",
+     "on"
+    ],
+    [
+     "window",
+     "printer",
+     "on"
+    ],
+    [
+     "window",
+     "wire",
+     "on"
+    ],
+    [
+     "window",
+     "electrical outlet",
+     "on"
+    ],
+    [
+     "window",
+     "music stereo",
+     "on"
+    ],
+    [
+     "printer",
+     "garbage bin",
+     "on"
+    ],
+    [
+     "printer",
+     "table",
+     "on"
+    ],
+    [
+     "printer",
+     "door",
+     "on"
+    ],
+    [
+     "printer",
+     "computer",
+     "on"
+    ],
+    [
+     "printer",
+     "speaker",
+     "on"
+    ],
+    [
+     "printer",
+     "speaker",
+     "on"
+    ],
+    [
+     "printer",
+     "window",
+     "on"
+    ],
+    [
+     "printer",
+     "printer",
+     "on"
+    ],
+    [
+     "printer",
+     "wire",
+     "on"
+    ],
+    [
+     "printer",
+     "electrical outlet",
+     "on"
+    ],
+    [
+     "printer",
+     "music stereo",
+     "on"
+    ],
+    [
+     "computer",
+     "garbage bin",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "table",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "door",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "speaker",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "speaker",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "window",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "printer",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "printer",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "wire",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "electrical outlet",
+     "attached_to"
+    ],
+    [
+     "computer",
+     "music stereo",
+     "attached_to"
+    ],
+    [
+     "window",
+     "garbage bin",
+     "attached_to"
+    ],
+    [
+     "window",
+     "table",
+     "attached_to"
+    ],
+    [
+     "window",
+     "door",
+     "attached_to"
+    ],
+    [
+     "window",
+     "computer",
+     "attached_to"
+    ],
+    [
+     "window",
+     "speaker",
+     "attached_to"
+    ],
+    [
+     "window",
+     "speaker",
+     "attached_to"
+    ],
+    [
+     "window",
+     "printer",
+     "attached_to"
+    ],
+    [
+     "window",
+     "printer",
+     "attached_to"
+    ],
+    [
+     "window",
+     "wire",
+     "attached_to"
+    ],
+    [
+     "window",
+     "electrical outlet",
+     "attached_to"
+    ],
+    [
+     "window",
+     "music stereo",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "garbage bin",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "table",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "door",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "computer",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "speaker",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "speaker",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "window",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "printer",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "wire",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "electrical outlet",
+     "attached_to"
+    ],
+    [
+     "printer",
+     "music stereo",
+     "attached_to"
+    ],
+    [
+     "garbage bin",
+     "computer",
+     "coplanar"
+    ],
+    [
+     "garbage bin",
+     "window",
+     "coplanar"
+    ],
+    [
+     "garbage bin",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "table",
+     "computer",
+     "coplanar"
+    ],
+    [
+     "table",
+     "window",
+     "coplanar"
+    ],
+    [
+     "table",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "door",
+     "computer",
+     "coplanar"
+    ],
+    [
+     "door",
+     "window",
+     "coplanar"
+    ],
+    [
+     "door",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "computer",
+     "speaker",
+     "coplanar"
+    ],
+    [
+     "computer",
+     "speaker",
+     "coplanar"
+    ],
+    [
+     "computer",
+     "window",
+     "coplanar"
+    ],
+    [
+     "computer",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "computer",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "computer",
+     "wire",
+     "coplanar"
+    ],
+    [
+     "computer",
+     "electrical outlet",
+     "coplanar"
+    ],
+    [
+     "computer",
+     "music stereo",
+     "coplanar"
+    ],
+    [
+     "speaker",
+     "window",
+     "coplanar"
+    ],
+    [
+     "speaker",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "speaker",
+     "window",
+     "coplanar"
+    ],
+    [
+     "speaker",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "window",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "window",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "window",
+     "wire",
+     "coplanar"
+    ],
+    [
+     "window",
+     "electrical outlet",
+     "coplanar"
+    ],
+    [
+     "window",
+     "music stereo",
+     "coplanar"
+    ],
+    [
+     "printer",
+     "printer",
+     "coplanar"
+    ],
+    [
+     "printer",
+     "wire",
+     "coplanar"
+    ],
+    [
+     "printer",
+     "electrical outlet",
+     "coplanar"
+    ],
+    [
+     "printer",
+     "music stereo",
+     "coplanar"
+    ]
+   ]
+  },
+  "1146": {
+   "scene": "bedroom_0109",
+   "edges": [
+    {
+     "object": "stand",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "pillow",
+     "holder": "bed",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "pillow",
+     "holder": "bed",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "pillow",
+     "holder": "bed",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "pillow",
+     "holder": "bed",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "pillow",
+     "holder": "bed",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "tissue box",
+     "holder": "stand",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "lamp",
+     "holder": "night stand",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "lamp",
+     "holder": "stand",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "bed",
+     "holder": "floor",
+     "type": "below",
+     "test": "large",
+     "measured": false,
+     "agrees": true
+    },
+    {
+     "object": "night stand",
+     "holder": "bed",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": false
+    }
+   ],
+   "unknown": [
+    [
+     "bed",
+     "stand",
+     "on"
+    ],
+    [
+     "bed",
+     "pillow",
+     "on"
+    ],
+    [
+     "bed",
+     "pillow",
+     "on"
+    ],
+    [
+     "bed",
+     "pillow",
+     "on"
+    ],
+    [
+     "bed",
+     "pillow",
+     "on"
+    ],
+    [
+     "bed",
+     "pillow",
+     "on"
+    ],
+    [
+     "bed",
+     "tissue box",
+     "on"
+    ],
+    [
+     "bed",
+     "lamp",
+     "on"
+    ],
+    [
+     "bed",
+     "lamp",
+     "on"
+    ],
+    [
+     "bed",
+     "night stand",
+     "on"
+    ],
+    [
+     "bed",
+     "stand",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "pillow",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "pillow",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "pillow",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "pillow",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "pillow",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "tissue box",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "lamp",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "lamp",
+     "attached_to"
+    ],
+    [
+     "bed",
+     "night stand",
+     "attached_to"
+    ],
+    [
+     "stand",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "pillow",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "pillow",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "pillow",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "pillow",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "pillow",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "tissue box",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "lamp",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "lamp",
+     "bed",
+     "coplanar"
+    ],
+    [
+     "bed",
+     "night stand",
+     "coplanar"
+    ],
+    [
+     "pillow",
+     "pillow",
+     "occludes"
+    ],
+    [
+     "pillow",
+     "pillow",
+     "occludes"
+    ],
+    [
+     "pillow",
+     "pillow",
+     "occludes"
+    ],
+    [
+     "pillow",
+     "night stand",
+     "occludes"
+    ],
+    [
+     "pillow",
+     "pillow",
+     "occludes"
+    ],
+    [
+     "night stand",
+     "pillow",
+     "occludes"
+    ],
+    [
+     "pillow",
+     "pillow",
+     "occluded_by"
+    ],
+    [
+     "pillow",
+     "pillow",
+     "occluded_by"
+    ],
+    [
+     "pillow",
+     "pillow",
+     "occluded_by"
+    ],
+    [
+     "pillow",
+     "night stand",
+     "occluded_by"
+    ],
+    [
+     "pillow",
+     "pillow",
+     "occluded_by"
+    ],
+    [
+     "night stand",
+     "pillow",
+     "occluded_by"
+    ]
+   ]
+  },
+  "966": {
+   "scene": "bedroom_0046",
+   "edges": [
+    {
+     "object": "chair",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "telephone",
+     "holder": "dresser",
+     "type": "below",
+     "test": "beneath",
+     "measured": false,
+     "agrees": true
+    },
+    {
+     "object": "speaker",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "picture",
+     "holder": "dresser",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "picture",
+     "holder": "structure",
+     "type": "behind",
+     "test": "attached",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "picture",
+     "holder": "dresser",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "blinds",
+     "holder": "floor",
+     "type": "below",
+     "test": "floor",
+     "measured": false,
+     "agrees": false
+    },
+    {
+     "object": "dresser",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "dresser",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "television",
+     "holder": "dresser",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "remote control",
+     "holder": "dresser",
+     "type": "below",
+     "test": "contact",
+     "measured": true,
+     "agrees": true
+    },
+    {
+     "object": "xbox",
+     "holder": "floor",
+     "type": "below",
+     "test": "ground_contact",
+     "measured": true,
+     "agrees": true
+    }
+   ],
+   "unknown": [
+    [
+     "telephone",
+     "dresser",
+     "above"
+    ],
+    [
+     "dresser",
+     "telephone",
+     "below"
+    ],
+    [
+     "dresser",
+     "telephone",
+     "in_front_of"
+    ],
+    [
+     "telephone",
+     "dresser",
+     "behind"
+    ],
+    [
+     "telephone",
+     "chair",
+     "on"
+    ],
+    [
+     "telephone",
+     "speaker",
+     "on"
+    ],
+    [
+     "telephone",
+     "picture",
+     "on"
+    ],
+    [
+     "telephone",
+     "picture",
+     "on"
+    ],
+    [
+     "telephone",
+     "picture",
+     "on"
+    ],
+    [
+     "telephone",
+     "blinds",
+     "on"
+    ],
+    [
+     "telephone",
+     "dresser",
+     "on"
+    ],
+    [
+     "telephone",
+     "dresser",
+     "on"
+    ],
+    [
+     "telephone",
+     "television",
+     "on"
+    ],
+    [
+     "telephone",
+     "remote control",
+     "on"
+    ],
+    [
+     "telephone",
+     "xbox",
+     "on"
+    ],
+    [
+     "blinds",
+     "chair",
+     "on"
+    ],
+    [
+     "blinds",
+     "telephone",
+     "on"
+    ],
+    [
+     "blinds",
+     "speaker",
+     "on"
+    ],
+    [
+     "blinds",
+     "picture",
+     "on"
+    ],
+    [
+     "blinds",
+     "picture",
+     "on"
+    ],
+    [
+     "blinds",
+     "picture",
+     "on"
+    ],
+    [
+     "blinds",
+     "dresser",
+     "on"
+    ],
+    [
+     "blinds",
+     "dresser",
+     "on"
+    ],
+    [
+     "blinds",
+     "television",
+     "on"
+    ],
+    [
+     "blinds",
+     "remote control",
+     "on"
+    ],
+    [
+     "blinds",
+     "xbox",
+     "on"
+    ],
+    [
+     "telephone",
+     "chair",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "speaker",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "picture",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "picture",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "picture",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "blinds",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "dresser",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "dresser",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "television",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "remote control",
+     "attached_to"
+    ],
+    [
+     "telephone",
+     "xbox",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "chair",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "telephone",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "speaker",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "picture",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "picture",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "picture",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "dresser",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "dresser",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "television",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "remote control",
+     "attached_to"
+    ],
+    [
+     "blinds",
+     "xbox",
+     "attached_to"
+    ],
+    [
+     "chair",
+     "telephone",
+     "coplanar"
+    ],
+    [
+     "chair",
+     "blinds",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "speaker",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "picture",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "picture",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "picture",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "blinds",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "dresser",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "dresser",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "television",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "remote control",
+     "coplanar"
+    ],
+    [
+     "telephone",
+     "xbox",
+     "coplanar"
+    ],
+    [
+     "speaker",
+     "blinds",
+     "coplanar"
+    ],
+    [
+     "picture",
+     "blinds",
+     "coplanar"
+    ],
+    [
+     "picture",
+     "blinds",
+     "coplanar"
+    ],
+    [
+     "picture",
+     "blinds",
+     "coplanar"
+    ],
+    [
+     "blinds",
+     "dresser",
+     "coplanar"
+    ],
+    [
+     "blinds",
+     "dresser",
+     "coplanar"
+    ],
+    [
+     "blinds",
+     "television",
+     "coplanar"
+    ],
+    [
+     "blinds",
+     "remote control",
+     "coplanar"
+    ],
+    [
+     "blinds",
+     "xbox",
+     "coplanar"
+    ],
+    [
+     "picture",
+     "dresser",
+     "occludes"
+    ],
+    [
+     "dresser",
+     "picture",
+     "occludes"
+    ],
+    [
+     "picture",
+     "dresser",
+     "occluded_by"
+    ],
+    [
+     "dresser",
+     "picture",
+     "occluded_by"
+    ]
+   ]
+  }
+ }
+}

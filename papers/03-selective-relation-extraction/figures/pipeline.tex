@@ -1,0 +1,173 @@
+% Fig. 2 (fig:pipeline): the stages of the method on one schematic room.
+\definecolor{cWall}{HTML}{C9D8E8}\definecolor{cFloor}{HTML}{A9C6B4}
+\definecolor{cSofa}{HTML}{8E6FB0}\definecolor{cCab}{HTML}{C98B4F}
+\definecolor{cCup}{HTML}{D1495B}\definecolor{cPic}{HTML}{2E86AB}
+\definecolor{cTrue}{HTML}{2E7D32}\definecolor{cFalse}{HTML}{BDBDBD}\definecolor{cUnk}{HTML}{E0A100}
+\definecolor{cDepth}{HTML}{1F5FA8}\definecolor{cLearn}{HTML}{E07B00}
+
+% The schematic room, in units of a 10 x 7 canvas.
+\newcommand{\pFloor}{(0,0) rectangle (10,2)}
+\newcommand{\pWall}{(0,2) rectangle (10,7)}
+\newcommand{\pSofa}{(0.4,1.4) rectangle (3.6,4.2)}
+\newcommand{\pCabF}{(1.6,0.5) rectangle (5,2.4)}
+\newcommand{\pCabT}{(1.6,2.4)--(5,2.4)--(4.7,2.9)--(1.9,2.9)--cycle}
+\newcommand{\pCup}{(3.6,2.65) rectangle (4.4,3.7)}
+\newcommand{\pPic}{(6.4,4.2) rectangle (8.8,6.2)}
+\newcommand{\Ghost}{%
+  \draw[gray!45,line width=.25pt] \pFloor \pWall \pSofa;
+  \fill[white] \pCabF \pCabT; \draw[gray!45,line width=.25pt] \pCabF \pCabT;
+  \fill[white] \pCup; \draw[gray!45,line width=.25pt] \pCup \pPic;}
+\newcommand{\ColourScene}{%
+  \fill[cWall] \pWall; \fill[cFloor] \pFloor;
+  \fill[cSofa] \pSofa; \fill[cCab] \pCabF; \fill[cCab!70] \pCabT;
+  \fill[cCup] \pCup; \fill[cPic] \pPic;}
+
+\tikzset{
+  ttl/.style={font=\fontsize{7}{8}\selectfont\sffamily\bfseries,anchor=north west,inner sep=0pt},
+  nte/.style={font=\fontsize{6}{7}\selectfont\sffamily,text=black!70,anchor=north west,inner sep=0pt,align=left},
+  lbl/.style={font=\fontsize{5.5}{6}\selectfont\sffamily,inner sep=.6pt},
+  frm/.style={draw=black!35,line width=.4pt,rounded corners=2pt},
+  stepno/.style={circle,fill=black,text=white,font=\fontsize{6}{6}\selectfont\bfseries,inner sep=0pt,minimum size=3mm},
+  flow/.style={-{Latex[length=2mm,width=1.6mm]},line width=.9pt,black!75},
+  chip/.style={font=\fontsize{5.8}{6}\selectfont\sffamily,draw=black!40,fill=black!4,rounded corners=1pt,inner xsep=1.6pt,inner ysep=1.2pt,anchor=west,line width=.3pt},
+  st/.style={font=\fontsize{5.6}{6}\selectfont\sffamily\bfseries,text=white,rounded corners=1pt,inner xsep=2pt,inner ysep=1.5pt,minimum width=11mm},
+}
+
+% \Panel{name}{x}{y}{width}{height}{step}{title}{note}: frame, step number, title and note.
+\newcommand{\Panel}[8]{%
+  \node[frm,minimum width=#4cm,minimum height=#5cm,anchor=north west,inner sep=0pt] (#1) at (#2,#3) {};
+  \ifx\relax#6\relax\else\node[stepno] at ($(#1.north west)+(.2,-.2)$) {#6};\fi
+  \node[ttl] at ($(#1.north west)+(.42,-.08)$) {#7};
+  \node[nte,text width=#4cm-3mm] at ($(#1.north west)+(.12,-.41)$) {#8};}
+
+\tikzsetnextfilename{pipeline}
+\begin{tikzpicture}
+\def\W{3.62}\def\G{.42}\def\H{3.05}\def\sx{.345}\def\sy{.245}
+\pgfmathsetmacro{\Xa}{0}\pgfmathsetmacro{\Xb}{\W+\G}\pgfmathsetmacro{\Xc}{2*(\W+\G)}\pgfmathsetmacro{\Xd}{3*(\W+\G)}
+
+% ---------- Lane A: depth only ----------
+\Panel{p1}{\Xa}{0}{\W}{\H}{1}{Depth image $D$, intrinsics $K$}{Near is dark. A pixel with no reading stays empty.}
+\begin{scope}[shift={($(p1.south west)+(.115,.08)$)},xscale=\sx,yscale=\sy]
+  \fill[gray!22] \pWall; \shade[bottom color=gray!62,top color=gray!34] \pFloor;
+  \fill[gray!27] \pPic; \fill[gray!44] \pSofa; \fill[gray!70] \pCabF; \fill[gray!62] \pCabT; \fill[gray!85] \pCup;
+  \fill[white] (5,2) rectangle (5.45,3.3); \fill[pattern=north east lines,pattern color=black!55] (5,2) rectangle (5.45,3.3);
+  \draw[black!60,line width=.3pt] (5.45,3.1)--(6.3,3.6) node[lbl,anchor=west,fill=white,fill opacity=.8,text opacity=1]{no reading};
+\end{scope}
+
+\Panel{p2}{\Xb}{0}{\W}{\H}{2}{Points and normals (\ref{sec:geometry})}{3D points at every second pixel. Arrows: normals facing up; none at depth edges.}
+\begin{scope}[shift={($(p2.south west)+(.115,.08)$)},xscale=\sx,yscale=\sy]
+  \Ghost
+  \foreach \x in {.6,6,7,8,9.4} \draw[-{Latex[length=.9mm,width=.8mm]},cDepth,line width=.45pt] (\x,.3)--(\x,1.5);
+  \foreach \x in {2.3,3.3,4.3} \draw[-{Latex[length=.9mm,width=.8mm]},cDepth,line width=.45pt] (\x,2.55)--(\x,3.55);
+  \foreach \x in {.5,1.5,...,9.5} \foreach \y in {.5,1.5,...,6.5} \fill[black!35] (\x,\y) circle (.07);
+\end{scope}
+
+\Panel{p3}{\Xc}{0}{\W}{\H}{3}{Gravity $\vect u$ (\ref{sec:geometry})}{From the camera mount, or from the normals that face up.}
+\begin{scope}[shift={($(p3.south west)+(.115,.08)$)},xscale=\sx,yscale=\sy]
+  \Ghost
+  \foreach \a in {62,70,78,84,96,102,110,118} \draw[-{Latex[length=.8mm,width=.7mm]},cDepth!55,line width=.35pt] (7.3,.6)--++(\a:{2.6/(.73*(1+0*\a))});
+  \draw[-{Latex[length=2mm,width=1.8mm]},cDepth,line width=1.2pt] (7.3,.6)--(7.3,6.4) node[right=-.5pt,font=\fontsize{8}{8}\selectfont,text=cDepth,fill=white,fill opacity=.8,text opacity=1,inner sep=.5pt]{$\vect u$};
+  \node[lbl,fill=white,fill opacity=.8,text opacity=1,anchor=west] at (.3,5.9) {height $h=\vect u\cdot\vect X$};
+\end{scope}
+
+\Panel{p4}{\Xd}{0}{\W}{\H}{4}{Structure surfaces (\ref{sec:geometry})}{The large planes, found before any object is considered.}
+\begin{scope}[shift={($(p4.south west)+(.115,.08)$)},xscale=\sx,yscale=\sy]
+  \fill[cWall] \pWall; \fill[cFloor] \pFloor;
+  \fill[white] \pSofa; \draw[gray!45,line width=.25pt] \pSofa;
+  \fill[white] \pCabF; \draw[gray!45,line width=.25pt] \pCabF; \fill[cFloor!70] \pCabT; \fill[white] \pCup; \draw[gray!45,line width=.25pt] \pCup;
+  \node[lbl,text=black] at (8.3,3.2) {wall}; \node[lbl,text=black] at (8.3,1) {floor};
+\end{scope}
+
+% depth-only band
+\begin{scope}[on background layer]
+  \node[draw=cDepth!70,dashed,line width=.6pt,fill=cDepth!4,rounded corners=3pt,inner sep=2.2pt,fit=(p1)(p2)(p3)(p4)] (dep) {};
+\end{scope}
+\foreach \a/\b in {p1/p2,p2/p3,p3/p4} \draw[flow] (\a.east)--(\b.west);
+
+% ---------- Lane B: detector ----------
+\def\Yb{-3.42}\def\Hb{2.2}
+\Panel{r}{\Xa}{\Yb}{\W}{\Hb}{}{RGB image}{}
+\begin{scope}[shift={($(r.south west)+(.115,.08)$)},xscale=\sx,yscale=\sy]
+  \ColourScene
+\end{scope}
+\node[draw=cLearn,fill=cLearn!16,line width=.8pt,rounded corners=3pt,minimum height=1.55cm,minimum width=\W cm+\G cm,align=center,font=\fontsize{7}{8.5}\selectfont\sffamily,anchor=west] (det) at (\Xb+.2,\Yb-\Hb/2)
+  {\textbf{Instance detector}\\the only learned stage; any instance segmentation model\\[1pt]\textit{runs at the same time as stages 2 to 4}};
+\Panel{m}{\Xd}{\Yb}{\W}{\Hb}{}{Masks $M_i$ and boxes}{}
+\begin{scope}[shift={($(m.south west)+(.115,.08)$)},xscale=\sx,yscale=\sy]
+  \fill[cSofa!70] \pSofa; \fill[cCab!70] \pCabF \pCabT; \fill[cCup!75] \pCup; \fill[cPic!70] \pPic;
+  \draw[black!65,dash pattern=on 1pt off .8pt,line width=.3pt] (.4,1.4) rectangle (3.6,4.2) (1.6,.5) rectangle (5,2.9) (3.6,2.65) rectangle (4.4,3.7) (6.4,4.2) rectangle (8.8,6.2);
+  \node[lbl] at (1,3.5) {sofa}; \node[lbl] at (3.1,1.5) {cabinet}; \node[lbl] at (5.3,3.4) {cup}; \node[lbl] at (7.6,5.2) {picture};
+\end{scope}
+\draw[flow] (r.east)--(det.west); \draw[flow] (det.east)--(m.west);
+
+% ---------- Result row ----------
+\def\Yc{-6.0}\def\Hc{4.1}\def\Wa{4.5}\def\Wb{4.8}\def\Wc{5.72}\def\Gc{.42}
+\pgfmathsetmacro{\Xe}{\Xa}\pgfmathsetmacro{\Xf}{\Wa+\Gc}\pgfmathsetmacro{\Xg}{\Wa+\Wb+2*\Gc}
+
+\Panel{p5}{\Xe}{\Yc}{\Wa}{\Hc}{5}{Regions and object points (\ref{sec:points})}{A cell has at most one region. An object keeps its own depth layer, not what lies behind it.}
+\begin{scope}[shift={($(p5.south west)+(.09,.08)$)},xscale=.43,yscale=.42]
+  \foreach \x in {.125,.375,...,9.9} \foreach \y in {.125,.375,...,6.9}{%
+    \pgfmathtruncatemacro{\c}{%
+      (\x>3.75 && \x<4.25 && \y>2.8 && \y<3.55) ? 1 :
+      ((\x>1.75 && \x<4.85 && \y>.65 && \y<2.8) ? 2 :
+      ((\x>6.55 && \x<8.65 && \y>4.35 && \y<6.05) ? 3 :
+      ((\x>.55 && \x<3.45 && \y>1.55 && \y<4.05 && !(\x>1.45 && \y<2.95)) ? 4 :
+      (((\x>3.45 && \x<3.75 && \y>2.7) || (\x>5 && \x<5.45 && \y>2 && \y<3.3) || (\x>.3 && \x<.55 && \y>1.3 && \y<4.3) || (\x>1.45 && \x<5.05 && \y<3 && \y>.4) || (\x>3.5 && \x<4.5 && \y>2.6 && \y<3.8) || (\x>6.3 && \x<8.9 && \y>4.1 && \y<6.3) || (\x>.3 && \x<3.7 && \y>1.3 && \y<4.3)) ? 0 :
+      ((\y>2.1) ? 5 : ((\y<1.9) ? 6 : 0))))))}%
+    \ifcase\c\relax\or\fill[cCup] (\x,\y) circle (.092);\or\fill[cCab] (\x,\y) circle (.092);\or\fill[cPic] (\x,\y) circle (.092);\or\fill[cSofa] (\x,\y) circle (.092);\or\fill[cWall!85!black] (\x,\y) circle (.07);\or\fill[cFloor!85!black] (\x,\y) circle (.07);\fi}
+  \node[lbl,fill=white,fill opacity=.85,text opacity=1] at (8.3,1) {ground};
+  \node[lbl,fill=white,fill opacity=.85,text opacity=1] at (8.3,3.2) {wall};
+\end{scope}
+
+\Panel{p6}{\Xf}{\Yc}{\Wb}{\Hc}{6}{Support forest (\ref{sec:forest})}{Each object's holder, and how it is known.}
+\begin{scope}[shift={($(p6.south west)+(0,0)$)}]
+  \tikzset{nd/.style={draw=black!60,rounded corners=2pt,font=\fontsize{6.2}{7}\selectfont\sffamily,inner xsep=2.5pt,inner ysep=1.8pt,line width=.4pt,minimum height=3.6mm},
+    em/.style={line width=.9pt,black!80},inf/.style={line width=.9pt,black!80,dash pattern=on 2pt off 1.6pt},
+    te/.style={font=\fontsize{5.2}{5.6}\selectfont\sffamily,text=black!70,inner sep=.5pt,fill=white,align=center}}
+  \node[nd,fill=cFloor,minimum width=4.2cm] (gF) at (2.4,.72) {floor (the ground, root of every chain)};
+  \node[nd,fill=cSofa!45] (gS) at (.75,1.85) {sofa};
+  \node[nd,fill=cCab!45] (gC) at (2.4,1.85) {cabinet};
+  \node[nd,fill=cWall] (gW) at (4.05,1.85) {wall};
+  \node[nd,fill=cCup!40] (gU) at (2.4,2.85) {cup};
+  \node[nd,fill=cPic!40] (gP) at (4.05,2.85) {picture};
+  \draw[inf] (gS.south)--(gS.south|-gF.north) node[midway,te]{size prior};
+  \draw[em] (gC.south)--(gC.south|-gF.north) node[midway,te]{ground\\[-1pt]contact};
+  \draw[em] (gW.south)--(gW.south|-gF.north) node[midway,te]{ground\\[-1pt]contact};
+  \draw[em] (gU)--(gC) node[midway,te]{contact};
+  \draw[em] (gP)--(gW) node[midway,te]{attached};
+  \draw[em] (.3,.27)--(.8,.27) node[right,te,fill=none]{measured in the depth};
+  \draw[inf] (2.75,.27)--(3.25,.27) node[right,te,fill=none]{inferred by a prior};
+\end{scope}
+
+\Panel{p7}{\Xg}{\Yc}{\Wc}{\Hc}{7}{13 relations, each in one of 3 states (\ref{sec:relations})}{For every ordered pair of objects.}
+\begin{scope}[shift={($(p7.south west)+(.12,0)$)}]
+  \tikzset{gh/.style={font=\fontsize{5.8}{6.4}\selectfont\sffamily\bfseries,anchor=west,inner sep=0pt}}
+  \node[gh] at (0,3.28) {Direction and distance (7)};
+  \node[chip] (a1) at (0,3.07) {left of}; \node[chip,right=.5mm of a1] (a2) {right of}; \node[chip,right=.5mm of a2] (a3) {above}; \node[chip,right=.5mm of a3] (a4) {below};
+  \node[chip,right=.5mm of a4] (a5) {in front of}; \node[chip,right=.5mm of a5] (a6) {behind}; \node[chip,right=.5mm of a6] (a7) {near};
+  \node[gh] at (0,2.8) {Contact and support (3)};
+  \node[chip] (b1) at (0,2.59) {on}; \node[chip,right=.5mm of b1] (b2) {attached to}; \node[chip,right=.5mm of b2] (b3) {coplanar};
+  \node[gh] at (2.62,2.8) {Visibility (3)};
+  \node[chip] (c1) at (2.62,2.59) {occludes}; \node[chip,right=.5mm of c1] (c2) {occluded by}; \node[chip,right=.5mm of c2] (c3) {overlap};
+  \draw[black!25,line width=.3pt] (0,2.34)--(5.48,2.34);
+  \tikzset{qq/.style={font=\fontsize{6.2}{7}\selectfont\sffamily,anchor=west,inner sep=0pt},why/.style={font=\fontsize{5.6}{6.4}\selectfont\sffamily,text=black!70,anchor=west,inner sep=0pt}}
+  \node[qq] at (0,2.08) {cup \textit{on} cabinet};
+  \node[st,fill=cTrue,anchor=west] at (1.72,2.08) {TRUE};
+  \node[why] at (2.95,2.08) {the contact was measured};
+  \node[qq] at (0,1.62) {picture \textit{on} cabinet};
+  \node[st,fill=cFalse,text=black,anchor=west] at (1.72,1.62) {FALSE};
+  \node[why] at (2.95,1.62) {measured: the wall holds it};
+  \node[qq] at (0,1.14) {sofa \textit{on} floor};
+  \node[st,fill=cUnk,text=black,anchor=west] at (1.72,1.14) {UNKNOWN};
+  \node[why,align=left] at (2.95,1.14) {bottom edge hidden,\\holder only inferred};
+  \draw[black!25,line width=.3pt] (0,.72)--(5.48,.72); \node[font=\fontsize{6.4}{7.4}\selectfont\sffamily\bfseries,anchor=west,inner sep=0pt] at (0,.42) {Output: scene graph and support records};
+\end{scope}
+
+% wrap from the two lanes into the result row
+\coordinate (busY) at (0,\Yc+.21);
+\draw[line width=.9pt,black!75,rounded corners=3pt] (m.south)--(m.south|-busY) ;
+\draw[line width=.9pt,black!75,rounded corners=3pt] (p4.east)--++(.13,0)|-(m.south|-busY);
+\draw[flow,rounded corners=3pt] (m.south)--(m.south|-busY)-|($(p5.north)+(0,0)$);
+\draw[flow] (p5.east)--(p6.west);
+\draw[flow] (p6.east)--(p7.west);
+\end{tikzpicture}

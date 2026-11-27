@@ -1,0 +1,25 @@
+# Frames of every experiment.  NYU Depth V2 frames are 0-based indices into the labelled set
+# (nyu_depth_v2_labeled.mat, 1,449 frames); the official test split is splits.mat testNdxs minus one (654 frames).
+
+E1, E4 (Tables V, S3, S4; Fig. 4)
+    support_frames_test454.txt: the 454 index-verified test frames, the frames whose support labels name the floor
+    (a type-0 row) and put every such row on a floor instance (support.py run --split test --verified).
+
+E3 (Tables VI, S5)
+    The 654 test frames, as listed in test_iids.txt of NYUv2-OR (occlusion.py run reads it).
+
+E2 (Tables IV, S2)
+    bench_images.txt: the 554 benchmark frames the questions use (239 SUN RGB-D, 315 Hypersim), as written by
+    benchmarks.py images; the questions are every relation question of SpatialRGPT-Bench and CV-Bench's 3-D Depth
+    and Distance tasks, on SUN RGB-D and Hypersim frames.
+
+E7 (Table S7)
+    The first 200 test frames in index order (latency.py --frames 200).
+
+E8 (Fig. S1)
+    557 (a), 1146 (b), 966 (c): three of the 454 index-verified test frames (figure_support.py --frames 557 1146 966).
+
+E9 (Fig. 1)
+    Frame 400 of the NYU Depth V2 raw scene reception_room_0003, converted with every synchronised frame kept:
+        python -m cognitus_sim.nyu_raw <raw scene-group archive> --scene reception_room_0003 --fps 0 --out <sequences>
+    The run covers frames 0 to 2000 in steps of 40 (figure_scene.py run --frames 0:2000:40); the figure draws 400.

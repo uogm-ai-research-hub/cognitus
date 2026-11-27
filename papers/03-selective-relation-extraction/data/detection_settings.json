@@ -1,0 +1,16 @@
+{
+ "detector": "YOLOE-26s-seg prompt-free",
+ "weights": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yoloe-26s-seg-pf.pt",
+ "weights_sha256": "01605da3f2e0e5325df45d5f5eef8e40b5b5c7d085399be3c33ac638258b150a",
+ "weights_path": "models/yolo/yoloe-26s-seg-pf.pt",
+ "confidence": 0.25,
+ "nms_iou": 0.5,
+ "image_size": 640,
+ "backend": "TensorRT FP16 engine built from the weights (tools/detector/build_detector_engine.py)",
+ "hardware": "NVIDIA Jetson Orin Nano 8 GB, JetPack 6.2.1, 15 W power mode",
+ "input_stage": "cognitus_spatial.detection.relation_objects (the product's detector-to-engine stage)",
+ "sensor_profile_nyu": "nyu_kinect",
+ "engines": ["srm-v4", "srm-v3"],
+ "match_iou": 0.5,
+ "match_rule": "a detection to a labelled instance by mask IoU >= 0.5, greedily from the best pair (measure.py match)"
+}

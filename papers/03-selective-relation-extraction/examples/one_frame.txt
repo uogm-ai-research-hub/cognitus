@@ -1,0 +1,24 @@
+NYU Depth V2 test frame 557 (home_office_0014): srm-v4 on the hand-drawn object masks, raw depth.
+
+Support edges (object -> holder, type; deciding test, provenance; human support label):
+  garbage bin -> floor, below; ground_contact, measured; agrees
+  table -> floor, below; ground_contact, measured; agrees
+  door -> floor, below; ground_contact, measured; agrees
+  computer -> floor, below; beneath, inferred; agrees
+  speaker -> window, below; contact, measured; agrees
+  speaker -> floor, below; ground_contact, measured; agrees
+  window -> floor, below; large, inferred; disagrees
+  printer -> table, below; contact, measured; agrees
+  printer -> floor, below; beneath, inferred; agrees
+  wire -> floor, below; ground_contact, measured; agrees
+  electrical outlet -> window, below; contact, measured; agrees
+  music stereo -> table, below; contact, measured; agrees
+
+Ordered object pairs left UNKNOWN: 96 (on 33, attached_to 33, coplanar 30).
+
+The computer's holder is the floor, chosen by the beneath test: inferred (the human label agrees).
+Its contact relations are therefore not stated:
+  on(computer, j): UNKNOWN for 11 objects j
+  attached_to(computer, j): UNKNOWN for 11 objects j
+  coplanar(computer, j): UNKNOWN for 11 objects j
+For example, on(computer, garbage bin) is UNKNOWN, not FALSE: no test measured what the computer rests on.

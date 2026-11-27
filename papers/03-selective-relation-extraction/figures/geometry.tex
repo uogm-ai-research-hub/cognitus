@@ -1,0 +1,43 @@
+% Fig. 3 (fig:geometry): geometry of a pair of objects.
+\tikzsetnextfilename{geometry}
+\begin{tikzpicture}[font=\scriptsize, >={Latex[length=1.4mm]}]
+  % (a) side view: an object resting on a table top
+  \begin{scope}[scale=0.8]
+    \fill[gray!25] (0,0) rectangle (4.2,0.25);
+    \draw (0,0.25) -- (4.2,0.25);
+    \node[below] at (2.1,0) {holder $j$ (table top)};
+    \foreach \x in {0.2,0.45,...,4.1} \fill[red!70!black] (\x,0.25) circle (0.9pt);
+    \draw[thick, fill=blue!10] (1.3,0.27) rectangle (2.6,1.9);
+    \node at (1.95,1.2) {object $i$};
+    \fill[blue!30] (1.31,0.28) rectangle (2.59,0.45);
+    \foreach \x in {1.4,1.6,...,2.55} \fill[blue!70!black] (\x,0.36) circle (0.9pt);
+    \draw[decorate, decoration={brace, amplitude=2pt}] (1.2,0.27) -- (1.2,0.45);
+    \node[left] at (1.15,0.5) {base $B_i$};
+    \draw[dashed] (1.3,1.9) -- (0.55,1.9) node[left] {$h_{95}$};
+    \draw[dotted, thick] (2.5,0.36) circle (0.32);
+    \draw (2.72,0.6) -- (3.15,0.85) node[right=-1pt] {reach $\rho$};
+    \draw[->, thick] (3.85,1.2) -- (3.85,2.0) node[above] {$\vect u$};
+  \end{scope}
+  \node at (1.68,-0.75) {(a) side view};
+  % (b) view from above: bearings about the vertical through the camera
+  \begin{scope}[xshift=6.15cm, scale=0.78]
+    \fill[green!15] (0,0) -- (75.1:4.5) arc (75.1:97.1:4.5) -- cycle;
+    \draw[thick, fill=red!10] (-1.2,3.0) -- (0.8,3.0) -- (0.8,3.6) -- (-1.2,3.6) -- cycle;
+    \node at (-0.2,3.3) {$j$};
+    \draw[thick, fill=blue!10] (-0.2,1.6) -- (0.7,1.6) -- (0.7,2.2) -- (-0.2,2.2) -- cycle;
+    \node at (0.25,1.9) {$i$};
+    \draw[dashed, blue!70!black] (0,0) -- (97.1:4.6);
+    \draw[dashed, blue!70!black] (0,0) -- (66.4:4.6);
+    \draw[dashed, red!70!black] (0,0) -- (111.8:4.6);
+    \draw[dashed, red!70!black] (0,0) -- (75.1:4.6);
+    \draw[dotted] (0,0) -- (90:1.3);
+    \draw[->] (0,0.9) arc (90:66.4:0.9);
+    \node at (78:1.2) {$\theta$};
+    \fill (0,0) circle (1.5pt);
+    \node[below] at (0,-0.02) {camera};
+    \node at (86:4.95) {shared column};
+    \draw[->, thick] (-2.1,0.1) -- (-2.1,0.9) node[above] {$\vect f$};
+    \draw[->, thick] (-2.1,0.1) -- (-1.3,0.1) node[right] {$\vect r$};
+  \end{scope}
+  \node at (6.15,-0.75) {(b) view from above};
+\end{tikzpicture}
