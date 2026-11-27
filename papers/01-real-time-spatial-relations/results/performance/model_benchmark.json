@@ -1,0 +1,56 @@
+{
+  "yolov8n": {
+    "avg_detection_ms": 225.18,
+    "avg_reasoning_ms": 0.12,
+    "avg_representation_ms": 0.25,
+    "avg_total_ms": 225.55,
+    "avg_fps": 4.4,
+    "avg_objects": 3.0,
+    "avg_relations": 20.0
+  },
+  "yolov8s": {
+    "avg_detection_ms": 454.36,
+    "avg_reasoning_ms": 0.41,
+    "avg_representation_ms": 0.77,
+    "avg_total_ms": 455.54,
+    "avg_fps": 2.2,
+    "avg_objects": 5.2,
+    "avg_relations": 92.0
+  },
+  "yolov8m": {
+    "avg_detection_ms": 905.43,
+    "avg_reasoning_ms": 0.66,
+    "avg_representation_ms": 1.27,
+    "avg_total_ms": 907.36,
+    "avg_fps": 1.1,
+    "avg_objects": 6.2,
+    "avg_relations": 151.2
+  },
+  "yolov8l": {
+    "avg_detection_ms": 1448.05,
+    "avg_reasoning_ms": 0.39,
+    "avg_representation_ms": 0.73,
+    "avg_total_ms": 1449.17,
+    "avg_fps": 0.7,
+    "avg_objects": 6.0,
+    "avg_relations": 123.0
+  },
+  "fasterrcnn": {
+    "avg_detection_ms": 3164.71,
+    "avg_reasoning_ms": 2.95,
+    "avg_representation_ms": 2.57,
+    "avg_total_ms": 3170.23,
+    "avg_fps": 0.3,
+    "avg_objects": 11.0,
+    "avg_relations": 461.5
+  },
+  "ssd": {
+    "avg_detection_ms": 543.27,
+    "avg_reasoning_ms": 0.1,
+    "avg_representation_ms": 0.19,
+    "avg_total_ms": 543.56,
+    "avg_fps": 1.8,
+    "avg_objects": 3.0,
+    "avg_relations": 17.0
+  }
+}

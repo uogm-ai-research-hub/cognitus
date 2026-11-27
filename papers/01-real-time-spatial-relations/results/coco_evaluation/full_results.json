@@ -1,0 +1,542 @@
+{
+  "yolov8n": {
+    "model": "yolov8n",
+    "images_processed": 1000,
+    "errors": 0,
+    "total_gt_objects": 5169,
+    "total_det_objects": 3236,
+    "total_matched": 2352,
+    "match_rate": 0.455,
+    "total_gt_relations": 12287,
+    "total_det_relations": 29967,
+    "avg_detection_ms": 204.25,
+    "avg_fps": 4.9,
+    "per_type": {
+      "left_of": {
+        "tp": 2206,
+        "fp": 3910,
+        "fn": 280,
+        "precision": 0.3607,
+        "recall": 0.8874,
+        "f1": 0.5129,
+        "gt_count": 2486,
+        "det_count": 6116
+      },
+      "right_of": {
+        "tp": 2206,
+        "fp": 3910,
+        "fn": 280,
+        "precision": 0.3607,
+        "recall": 0.8874,
+        "f1": 0.5129,
+        "gt_count": 2486,
+        "det_count": 6116
+      },
+      "above": {
+        "tp": 1525,
+        "fp": 2790,
+        "fn": 246,
+        "precision": 0.3534,
+        "recall": 0.8611,
+        "f1": 0.5012,
+        "gt_count": 1771,
+        "det_count": 4315
+      },
+      "below": {
+        "tp": 1525,
+        "fp": 2790,
+        "fn": 246,
+        "precision": 0.3534,
+        "recall": 0.8611,
+        "f1": 0.5012,
+        "gt_count": 1771,
+        "det_count": 4315
+      },
+      "near": {
+        "tp": 2578,
+        "fp": 4844,
+        "fn": 388,
+        "precision": 0.3473,
+        "recall": 0.8692,
+        "f1": 0.4963,
+        "gt_count": 2966,
+        "det_count": 7422
+      },
+      "overlap": {
+        "tp": 540,
+        "fp": 892,
+        "fn": 152,
+        "precision": 0.3771,
+        "recall": 0.7803,
+        "f1": 0.5085,
+        "gt_count": 692,
+        "det_count": 1432
+      },
+      "on": {
+        "tp": 62,
+        "fp": 189,
+        "fn": 53,
+        "precision": 0.247,
+        "recall": 0.5391,
+        "f1": 0.3388,
+        "gt_count": 115,
+        "det_count": 251
+      }
+    },
+    "overall": {
+      "precision": 0.3551,
+      "recall": 0.8661,
+      "f1": 0.5037
+    }
+  },
+  "yolov8s": {
+    "model": "yolov8s",
+    "images_processed": 1000,
+    "errors": 0,
+    "total_gt_objects": 5169,
+    "total_det_objects": 4252,
+    "total_matched": 3005,
+    "match_rate": 0.5814,
+    "total_gt_relations": 18515,
+    "total_det_relations": 51527,
+    "avg_detection_ms": 409.76,
+    "avg_fps": 2.4,
+    "per_type": {
+      "left_of": {
+        "tp": 3291,
+        "fp": 7253,
+        "fn": 432,
+        "precision": 0.3121,
+        "recall": 0.884,
+        "f1": 0.4613,
+        "gt_count": 3723,
+        "det_count": 10544
+      },
+      "right_of": {
+        "tp": 3291,
+        "fp": 7253,
+        "fn": 432,
+        "precision": 0.3121,
+        "recall": 0.884,
+        "f1": 0.4613,
+        "gt_count": 3723,
+        "det_count": 10544
+      },
+      "above": {
+        "tp": 2375,
+        "fp": 5251,
+        "fn": 336,
+        "precision": 0.3114,
+        "recall": 0.8761,
+        "f1": 0.4595,
+        "gt_count": 2711,
+        "det_count": 7626
+      },
+      "below": {
+        "tp": 2375,
+        "fp": 5251,
+        "fn": 336,
+        "precision": 0.3114,
+        "recall": 0.8761,
+        "f1": 0.4595,
+        "gt_count": 2711,
+        "det_count": 7626
+      },
+      "near": {
+        "tp": 3886,
+        "fp": 8656,
+        "fn": 568,
+        "precision": 0.3098,
+        "recall": 0.8725,
+        "f1": 0.4573,
+        "gt_count": 4454,
+        "det_count": 12542
+      },
+      "overlap": {
+        "tp": 780,
+        "fp": 1408,
+        "fn": 236,
+        "precision": 0.3565,
+        "recall": 0.7677,
+        "f1": 0.4869,
+        "gt_count": 1016,
+        "det_count": 2188
+      },
+      "on": {
+        "tp": 108,
+        "fp": 349,
+        "fn": 69,
+        "precision": 0.2363,
+        "recall": 0.6102,
+        "f1": 0.3407,
+        "gt_count": 177,
+        "det_count": 457
+      }
+    },
+    "overall": {
+      "precision": 0.3126,
+      "recall": 0.8699,
+      "f1": 0.4599
+    }
+  },
+  "yolov8m": {
+    "model": "yolov8m",
+    "images_processed": 1000,
+    "errors": 0,
+    "total_gt_objects": 5169,
+    "total_det_objects": 4759,
+    "total_matched": 3348,
+    "match_rate": 0.6477,
+    "total_gt_relations": 22605,
+    "total_det_relations": 65752,
+    "avg_detection_ms": 647.17,
+    "avg_fps": 1.5,
+    "per_type": {
+      "left_of": {
+        "tp": 3998,
+        "fp": 9608,
+        "fn": 535,
+        "precision": 0.2938,
+        "recall": 0.882,
+        "f1": 0.4408,
+        "gt_count": 4533,
+        "det_count": 13606
+      },
+      "right_of": {
+        "tp": 3998,
+        "fp": 9608,
+        "fn": 535,
+        "precision": 0.2938,
+        "recall": 0.882,
+        "f1": 0.4408,
+        "gt_count": 4533,
+        "det_count": 13606
+      },
+      "above": {
+        "tp": 2932,
+        "fp": 6871,
+        "fn": 440,
+        "precision": 0.2991,
+        "recall": 0.8695,
+        "f1": 0.4451,
+        "gt_count": 3372,
+        "det_count": 9803
+      },
+      "below": {
+        "tp": 2932,
+        "fp": 6871,
+        "fn": 440,
+        "precision": 0.2991,
+        "recall": 0.8695,
+        "f1": 0.4451,
+        "gt_count": 3372,
+        "det_count": 9803
+      },
+      "near": {
+        "tp": 4666,
+        "fp": 11260,
+        "fn": 682,
+        "precision": 0.293,
+        "recall": 0.8725,
+        "f1": 0.4387,
+        "gt_count": 5348,
+        "det_count": 15926
+      },
+      "overlap": {
+        "tp": 950,
+        "fp": 1440,
+        "fn": 264,
+        "precision": 0.3975,
+        "recall": 0.7825,
+        "f1": 0.5272,
+        "gt_count": 1214,
+        "det_count": 2390
+      },
+      "on": {
+        "tp": 143,
+        "fp": 475,
+        "fn": 90,
+        "precision": 0.2314,
+        "recall": 0.6137,
+        "f1": 0.3361,
+        "gt_count": 233,
+        "det_count": 618
+      }
+    },
+    "overall": {
+      "precision": 0.2984,
+      "recall": 0.8679,
+      "f1": 0.4441
+    }
+  },
+  "yolov8l": {
+    "model": "yolov8l",
+    "images_processed": 1000,
+    "errors": 0,
+    "total_gt_objects": 5169,
+    "total_det_objects": 4856,
+    "total_matched": 3455,
+    "match_rate": 0.6684,
+    "total_gt_relations": 24210,
+    "total_det_relations": 68980,
+    "avg_detection_ms": 404.8,
+    "avg_fps": 2.5,
+    "per_type": {
+      "left_of": {
+        "tp": 4284,
+        "fp": 9860,
+        "fn": 562,
+        "precision": 0.3029,
+        "recall": 0.884,
+        "f1": 0.4512,
+        "gt_count": 4846,
+        "det_count": 14144
+      },
+      "right_of": {
+        "tp": 4284,
+        "fp": 9860,
+        "fn": 562,
+        "precision": 0.3029,
+        "recall": 0.884,
+        "f1": 0.4512,
+        "gt_count": 4846,
+        "det_count": 14144
+      },
+      "above": {
+        "tp": 3130,
+        "fp": 7099,
+        "fn": 460,
+        "precision": 0.306,
+        "recall": 0.8719,
+        "f1": 0.453,
+        "gt_count": 3590,
+        "det_count": 10229
+      },
+      "below": {
+        "tp": 3130,
+        "fp": 7099,
+        "fn": 460,
+        "precision": 0.306,
+        "recall": 0.8719,
+        "f1": 0.453,
+        "gt_count": 3590,
+        "det_count": 10229
+      },
+      "near": {
+        "tp": 5034,
+        "fp": 11876,
+        "fn": 706,
+        "precision": 0.2977,
+        "recall": 0.877,
+        "f1": 0.4445,
+        "gt_count": 5740,
+        "det_count": 16910
+      },
+      "overlap": {
+        "tp": 1050,
+        "fp": 1598,
+        "fn": 288,
+        "precision": 0.3965,
+        "recall": 0.7848,
+        "f1": 0.5268,
+        "gt_count": 1338,
+        "det_count": 2648
+      },
+      "on": {
+        "tp": 164,
+        "fp": 512,
+        "fn": 96,
+        "precision": 0.2426,
+        "recall": 0.6308,
+        "f1": 0.3504,
+        "gt_count": 260,
+        "det_count": 676
+      }
+    },
+    "overall": {
+      "precision": 0.3055,
+      "recall": 0.8705,
+      "f1": 0.4523
+    }
+  },
+  "fasterrcnn": {
+    "model": "fasterrcnn",
+    "images_processed": 1000,
+    "errors": 0,
+    "total_gt_objects": 5169,
+    "total_det_objects": 10867,
+    "total_matched": 4030,
+    "match_rate": 0.7796,
+    "total_gt_relations": 32136,
+    "total_det_relations": 426479,
+    "avg_detection_ms": 1476.17,
+    "avg_fps": 0.7,
+    "per_type": {
+      "left_of": {
+        "tp": 5563,
+        "fp": 76915,
+        "fn": 787,
+        "precision": 0.0674,
+        "recall": 0.8761,
+        "f1": 0.1253,
+        "gt_count": 6350,
+        "det_count": 82478
+      },
+      "right_of": {
+        "tp": 5563,
+        "fp": 76915,
+        "fn": 787,
+        "precision": 0.0674,
+        "recall": 0.8761,
+        "f1": 0.1253,
+        "gt_count": 6350,
+        "det_count": 82478
+      },
+      "above": {
+        "tp": 4222,
+        "fp": 60741,
+        "fn": 694,
+        "precision": 0.065,
+        "recall": 0.8588,
+        "f1": 0.1208,
+        "gt_count": 4916,
+        "det_count": 64963
+      },
+      "below": {
+        "tp": 4222,
+        "fp": 60741,
+        "fn": 694,
+        "precision": 0.065,
+        "recall": 0.8588,
+        "f1": 0.1208,
+        "gt_count": 4916,
+        "det_count": 64963
+      },
+      "near": {
+        "tp": 6654,
+        "fp": 105614,
+        "fn": 972,
+        "precision": 0.0593,
+        "recall": 0.8725,
+        "f1": 0.111,
+        "gt_count": 7626,
+        "det_count": 112268
+      },
+      "overlap": {
+        "tp": 1210,
+        "fp": 14246,
+        "fn": 400,
+        "precision": 0.0783,
+        "recall": 0.7516,
+        "f1": 0.1418,
+        "gt_count": 1610,
+        "det_count": 15456
+      },
+      "on": {
+        "tp": 227,
+        "fp": 3646,
+        "fn": 141,
+        "precision": 0.0586,
+        "recall": 0.6168,
+        "f1": 0.1071,
+        "gt_count": 368,
+        "det_count": 3873
+      }
+    },
+    "overall": {
+      "precision": 0.0649,
+      "recall": 0.8607,
+      "f1": 0.1206
+    }
+  },
+  "ssd": {
+    "model": "ssd",
+    "images_processed": 1000,
+    "errors": 0,
+    "total_gt_objects": 5169,
+    "total_det_objects": 2830,
+    "total_matched": 2141,
+    "match_rate": 0.4142,
+    "total_gt_relations": 9977,
+    "total_det_relations": 19079,
+    "avg_detection_ms": 212.19,
+    "avg_fps": 4.7,
+    "per_type": {
+      "left_of": {
+        "tp": 1759,
+        "fp": 1955,
+        "fn": 190,
+        "precision": 0.4736,
+        "recall": 0.9025,
+        "f1": 0.6212,
+        "gt_count": 1949,
+        "det_count": 3714
+      },
+      "right_of": {
+        "tp": 1759,
+        "fp": 1955,
+        "fn": 190,
+        "precision": 0.4736,
+        "recall": 0.9025,
+        "f1": 0.6212,
+        "gt_count": 1949,
+        "det_count": 3714
+      },
+      "above": {
+        "tp": 1294,
+        "fp": 1483,
+        "fn": 196,
+        "precision": 0.466,
+        "recall": 0.8685,
+        "f1": 0.6065,
+        "gt_count": 1490,
+        "det_count": 2777
+      },
+      "below": {
+        "tp": 1294,
+        "fp": 1483,
+        "fn": 196,
+        "precision": 0.466,
+        "recall": 0.8685,
+        "f1": 0.6065,
+        "gt_count": 1490,
+        "det_count": 2777
+      },
+      "near": {
+        "tp": 2028,
+        "fp": 2506,
+        "fn": 258,
+        "precision": 0.4473,
+        "recall": 0.8871,
+        "f1": 0.5947,
+        "gt_count": 2286,
+        "det_count": 4534
+      },
+      "overlap": {
+        "tp": 576,
+        "fp": 820,
+        "fn": 136,
+        "precision": 0.4126,
+        "recall": 0.809,
+        "f1": 0.5465,
+        "gt_count": 712,
+        "det_count": 1396
+      },
+      "on": {
+        "tp": 54,
+        "fp": 113,
+        "fn": 47,
+        "precision": 0.3234,
+        "recall": 0.5347,
+        "f1": 0.403,
+        "gt_count": 101,
+        "det_count": 167
+      }
+    },
+    "overall": {
+      "precision": 0.4594,
+      "recall": 0.8784,
+      "f1": 0.6032
+    }
+  }
+}
