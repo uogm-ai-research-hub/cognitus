@@ -1,0 +1,1355 @@
+{
+ "all": {
+  "counts": {
+   "scenes": 29,
+   "scenes_with_labelled_frames": 29,
+   "labelled_frames": 100,
+   "found": 100,
+   "objects": 2517,
+   "truth": {
+    "label": 1690,
+    "unknown": 354,
+    "unplaced": 282,
+    "word": 186,
+    "ambiguous": 5
+   },
+   "placed": 1876,
+   "matched": 999,
+   "matched_any_truth": 1134,
+   "confirmed": 774
+  },
+  "not_placed": {
+   "ambiguous": {
+    "column": 4,
+    "sign": 1
+   },
+   "unknown": {
+    "floor": 103,
+    "unknown": 36,
+    "ceiling": 32,
+    "night stand": 10,
+    "placemat": 10,
+    "refridgerator": 10,
+    "garbage bin": 8,
+    "drying rack": 6,
+    "plastic crate": 5,
+    "piece of wood": 4,
+    "stuffed animal": 4,
+    "dish scrubber": 4,
+    "tea kettle": 4,
+    "tape dispenser": 4,
+    "towel rod": 3,
+    "window shelf": 3,
+    "tissue box": 3,
+    "soccer ball": 3,
+    "baby chair": 3,
+    "wall decoration": 3,
+    "poster case": 3,
+    "doll house": 3,
+    "faucet handle": 3,
+    "plant pot": 3,
+    "cork board": 3,
+    "electric box": 2,
+    "clothing drying rack": 2,
+    "plastic box": 2,
+    "toilet brush": 2,
+    "dvd player": 2,
+    "necklace holder": 2,
+    "door knob": 2,
+    "hand weight": 2,
+    "napkin dispenser": 2,
+    "mail shelf": 2,
+    "flower pot": 2,
+    "toy sofa": 2,
+    "scissor": 2,
+    "sink protector": 2,
+    "vegetable peeler": 2,
+    "air vent": 2,
+    "mouse pad": 2,
+    "hand sanitizer dispenser": 2,
+    "hole puncher": 2,
+    "cloth drying stand": 1,
+    "squeeze tube": 1,
+    "furnace": 1,
+    "wooden pillar": 1,
+    "drying stand": 1,
+    "clothing dryer": 1,
+    "iron box": 1,
+    "excercise machine": 1,
+    "door way": 1,
+    "karate belts": 1,
+    "medal": 1,
+    "table runner": 1,
+    "inkwell": 1,
+    "coat hanger": 1,
+    "magic 8ball": 1,
+    "rolled carpet": 1,
+    "plastic tub": 1,
+    "napkin holder": 1,
+    "hot water heater": 1,
+    "lunch bag": 1,
+    "package of bottled water": 1,
+    "toy chair": 1,
+    "plastic chair": 1,
+    "toy house": 1,
+    "child carrier": 1,
+    "cloth bag": 1,
+    "chart roll": 1,
+    "toys box": 1,
+    "banana peel": 1,
+    "bag of oreo": 1,
+    "collander": 1,
+    "baking dish": 1,
+    "heating tray": 1,
+    "garbage bag": 1,
+    "piano bench": 1,
+    "pen stand": 1,
+    "show piece": 1,
+    "soap holder": 1,
+    "water dispenser": 1,
+    "fax machine": 1,
+    "paper bundle": 1,
+    "fiberglass case": 1,
+    "framed certificate": 1
+   },
+   "unplaced": {
+    "wall": 245,
+    "clothes": 13,
+    "crib": 4,
+    "range hood": 4,
+    "toaster oven": 3,
+    "menorah": 2,
+    "trivet": 2,
+    "light switch": 2,
+    "boomerang": 1,
+    "wallet": 1,
+    "rug": 1,
+    "coffee grinder": 1,
+    "globe": 1,
+    "stairs": 1,
+    "fruit stand": 1
+   }
+  },
+  "names": {
+   "frame": {
+    "wrong": {
+     "k": 477,
+     "n": 977,
+     "share": 0.4882,
+     "low": 0.457,
+     "high": 0.5196
+    },
+    "finer": 63,
+    "silent": 0,
+    "no_sense": 22
+   },
+   "committed": {
+    "wrong": {
+     "k": 362,
+     "n": 755,
+     "share": 0.4795,
+     "low": 0.444,
+     "high": 0.5151
+    },
+    "finer": 53,
+    "silent": 225,
+    "no_sense": 19
+   },
+   "category": {
+    "wrong": {
+     "k": 137,
+     "n": 490,
+     "share": 0.2796,
+     "low": 0.2417,
+     "high": 0.3209
+    },
+    "finer": 12,
+    "silent": 509,
+    "no_sense": 0
+   }
+  },
+  "back_off": {
+   "frame": {
+    "right_one_level_up": {
+     "k": 96,
+     "n": 477,
+     "share": 0.2013,
+     "low": 0.1677,
+     "high": 0.2396
+    },
+    "silent_one_level_up": 2,
+    "right_one_level_up_of_strictly_wrong": {
+     "k": 51,
+     "n": 414,
+     "share": 0.1232,
+     "low": 0.095,
+     "high": 0.1584
+    },
+    "category_right": {
+     "k": 95,
+     "n": 477,
+     "share": 0.1992,
+     "low": 0.1658,
+     "high": 0.2373
+    },
+    "category_silent": 256
+   },
+   "committed": {
+    "right_one_level_up": {
+     "k": 81,
+     "n": 362,
+     "share": 0.2238,
+     "low": 0.1839,
+     "high": 0.2695
+    },
+    "silent_one_level_up": 0,
+    "right_one_level_up_of_strictly_wrong": {
+     "k": 39,
+     "n": 309,
+     "share": 0.1262,
+     "low": 0.0937,
+     "high": 0.1679
+    },
+    "category_right": {
+     "k": 79,
+     "n": 362,
+     "share": 0.2182,
+     "low": 0.1788,
+     "high": 0.2636
+    },
+    "category_silent": 152
+   }
+  },
+  "separation": {
+   "same_names": {
+    "n": 977,
+    "right": [
+     500,
+     500
+    ],
+    "auc": [
+     0.5736,
+     0.6842
+    ],
+    "difference": 0.1106,
+    "over_objects": {
+     "clusters": 977,
+     "auc": [
+      [
+       0.5367,
+       0.6088
+      ],
+      [
+       0.6514,
+       0.7179
+      ]
+     ],
+     "difference": [
+      0.07,
+      0.1506
+     ]
+    },
+    "over_scenes": {
+     "clusters": 29,
+     "auc": [
+      [
+       0.5321,
+       0.6119
+      ],
+      [
+       0.6434,
+       0.7229
+      ]
+     ],
+     "difference": [
+      0.0515,
+      0.1751
+     ]
+    }
+   },
+   "own_names": {
+    "n": 748,
+    "right": [
+     387,
+     393
+    ],
+    "auc": [
+     0.5726,
+     0.6947
+    ],
+    "difference": 0.1221,
+    "over_objects": {
+     "clusters": 748,
+     "auc": [
+      [
+       0.5318,
+       0.6131
+      ],
+      [
+       0.6576,
+       0.7321
+      ]
+     ],
+     "difference": [
+      0.07,
+      0.1745
+     ]
+    },
+    "over_scenes": {
+     "clusters": 29,
+     "auc": [
+      [
+       0.514,
+       0.6261
+      ],
+      [
+       0.6406,
+       0.7484
+      ]
+     ],
+     "difference": [
+      0.0325,
+      0.2174
+     ]
+    }
+   },
+   "same_names_finer_right": {
+    "n": 977,
+    "right": [
+     563,
+     563
+    ],
+    "auc": [
+     0.5927,
+     0.6612
+    ],
+    "difference": 0.0686,
+    "over_objects": {
+     "clusters": 977,
+     "auc": [
+      [
+       0.5561,
+       0.6274
+      ],
+      [
+       0.6284,
+       0.6954
+      ]
+     ],
+     "difference": [
+      0.0254,
+      0.1116
+     ]
+    },
+    "over_scenes": {
+     "clusters": 29,
+     "auc": [
+      [
+       0.5504,
+       0.6312
+      ],
+      [
+       0.6181,
+       0.7055
+      ]
+     ],
+     "difference": [
+      0.0114,
+      0.1377
+     ]
+    }
+   },
+   "own_names_finer_right": {
+    "n": 748,
+    "right": [
+     442,
+     445
+    ],
+    "auc": [
+     0.5902,
+     0.6651
+    ],
+    "difference": 0.0749,
+    "over_objects": {
+     "clusters": 748,
+     "auc": [
+      [
+       0.547,
+       0.6321
+      ],
+      [
+       0.6244,
+       0.7049
+      ]
+     ],
+     "difference": [
+      0.019,
+      0.1297
+     ]
+    },
+    "over_scenes": {
+     "clusters": 29,
+     "auc": [
+      [
+       0.5308,
+       0.6457
+      ],
+      [
+       0.6002,
+       0.7333
+      ]
+     ],
+     "difference": [
+      -0.0186,
+      0.1805
+     ]
+    }
+   }
+  }
+ },
+ "demo": {
+  "counts": {
+   "scenes": 7,
+   "scenes_with_labelled_frames": 7,
+   "labelled_frames": 27,
+   "found": 27,
+   "objects": 690,
+   "truth": {
+    "label": 502,
+    "unplaced": 72,
+    "ambiguous": 5,
+    "unknown": 72,
+    "word": 39
+   },
+   "placed": 541,
+   "matched": 291,
+   "matched_any_truth": 327,
+   "confirmed": 251
+  },
+  "not_placed": {
+   "ambiguous": {
+    "column": 4,
+    "sign": 1
+   },
+   "unknown": {
+    "floor": 25,
+    "unknown": 5,
+    "placemat": 4,
+    "dish scrubber": 4,
+    "garbage bin": 3,
+    "ceiling": 3,
+    "refridgerator": 3,
+    "napkin dispenser": 2,
+    "mail shelf": 2,
+    "scissor": 2,
+    "sink protector": 2,
+    "vegetable peeler": 2,
+    "hand sanitizer dispenser": 2,
+    "plastic tub": 1,
+    "napkin holder": 1,
+    "flower pot": 1,
+    "hot water heater": 1,
+    "lunch bag": 1,
+    "baby chair": 1,
+    "package of bottled water": 1,
+    "window shelf": 1,
+    "soap holder": 1,
+    "cork board": 1,
+    "water dispenser": 1,
+    "fiberglass case": 1,
+    "framed certificate": 1
+   },
+   "unplaced": {
+    "wall": 67,
+    "menorah": 2,
+    "coffee grinder": 1,
+    "clothes": 1,
+    "toaster oven": 1
+   }
+  },
+  "names": {
+   "frame": {
+    "wrong": {
+     "k": 135,
+     "n": 284,
+     "share": 0.4754,
+     "low": 0.418,
+     "high": 0.5334
+    },
+    "finer": 30,
+    "silent": 0,
+    "no_sense": 7
+   },
+   "committed": {
+    "wrong": {
+     "k": 121,
+     "n": 246,
+     "share": 0.4919,
+     "low": 0.43,
+     "high": 0.554
+    },
+    "finer": 23,
+    "silent": 40,
+    "no_sense": 5
+   },
+   "category": {
+    "wrong": {
+     "k": 48,
+     "n": 165,
+     "share": 0.2909,
+     "low": 0.227,
+     "high": 0.3643
+    },
+    "finer": 10,
+    "silent": 126,
+    "no_sense": 0
+   }
+  },
+  "back_off": {
+   "frame": {
+    "right_one_level_up": {
+     "k": 38,
+     "n": 135,
+     "share": 0.2815,
+     "low": 0.2125,
+     "high": 0.3626
+    },
+    "silent_one_level_up": 0,
+    "right_one_level_up_of_strictly_wrong": {
+     "k": 16,
+     "n": 105,
+     "share": 0.1524,
+     "low": 0.096,
+     "high": 0.2333
+    },
+    "category_right": {
+     "k": 27,
+     "n": 135,
+     "share": 0.2,
+     "low": 0.1412,
+     "high": 0.2754
+    },
+    "category_silent": 64
+   },
+   "committed": {
+    "right_one_level_up": {
+     "k": 37,
+     "n": 121,
+     "share": 0.3058,
+     "low": 0.2307,
+     "high": 0.3928
+    },
+    "silent_one_level_up": 0,
+    "right_one_level_up_of_strictly_wrong": {
+     "k": 17,
+     "n": 98,
+     "share": 0.1735,
+     "low": 0.1112,
+     "high": 0.2604
+    },
+    "category_right": {
+     "k": 25,
+     "n": 121,
+     "share": 0.2066,
+     "low": 0.144,
+     "high": 0.2872
+    },
+    "category_silent": 50
+   }
+  },
+  "separation": {
+   "same_names": {
+    "n": 284,
+    "right": [
+     149,
+     149
+    ],
+    "auc": [
+     0.5204,
+     0.7176
+    ],
+    "difference": 0.1971,
+    "over_objects": {
+     "clusters": 284,
+     "auc": [
+      [
+       0.4548,
+       0.5873
+      ],
+      [
+       0.6546,
+       0.7731
+      ]
+     ],
+     "difference": [
+      0.1169,
+      0.2785
+     ]
+    },
+    "over_scenes": {
+     "clusters": 7,
+     "auc": [
+      [
+       0.4469,
+       0.5892
+      ],
+      [
+       0.6479,
+       0.7579
+      ]
+     ],
+     "difference": [
+      0.0911,
+      0.282
+     ]
+    }
+   },
+   "own_names": {
+    "n": 244,
+    "right": [
+     127,
+     125
+    ],
+    "auc": [
+     0.5132,
+     0.7421
+    ],
+    "difference": 0.2289,
+    "over_objects": {
+     "clusters": 244,
+     "auc": [
+      [
+       0.4415,
+       0.5838
+      ],
+      [
+       0.6768,
+       0.8026
+      ]
+     ],
+     "difference": [
+      0.1314,
+      0.3219
+     ]
+    },
+    "over_scenes": {
+     "clusters": 7,
+     "auc": [
+      [
+       0.4211,
+       0.5954
+      ],
+      [
+       0.6823,
+       0.7839
+      ]
+     ],
+     "difference": [
+      0.1067,
+      0.3338
+     ]
+    }
+   },
+   "same_names_finer_right": {
+    "n": 284,
+    "right": [
+     179,
+     179
+    ],
+    "auc": [
+     0.5451,
+     0.6873
+    ],
+    "difference": 0.1423,
+    "over_objects": {
+     "clusters": 284,
+     "auc": [
+      [
+       0.4748,
+       0.6158
+      ],
+      [
+       0.624,
+       0.7499
+      ]
+     ],
+     "difference": [
+      0.0554,
+      0.2268
+     ]
+    },
+    "over_scenes": {
+     "clusters": 7,
+     "auc": [
+      [
+       0.4349,
+       0.6381
+      ],
+      [
+       0.6297,
+       0.7359
+      ]
+     ],
+     "difference": [
+      0.03,
+      0.2448
+     ]
+    }
+   },
+   "own_names_finer_right": {
+    "n": 244,
+    "right": [
+     153,
+     148
+    ],
+    "auc": [
+     0.5403,
+     0.728
+    ],
+    "difference": 0.1877,
+    "over_objects": {
+     "clusters": 244,
+     "auc": [
+      [
+       0.4683,
+       0.6147
+      ],
+      [
+       0.6634,
+       0.796
+      ]
+     ],
+     "difference": [
+      0.0946,
+      0.2884
+     ]
+    },
+    "over_scenes": {
+     "clusters": 7,
+     "auc": [
+      [
+       0.4178,
+       0.6386
+      ],
+      [
+       0.6735,
+       0.7896
+      ]
+     ],
+     "difference": [
+      0.0604,
+      0.32
+     ]
+    }
+   }
+  }
+ },
+ "other": {
+  "counts": {
+   "scenes": 22,
+   "scenes_with_labelled_frames": 22,
+   "labelled_frames": 73,
+   "found": 73,
+   "objects": 1827,
+   "truth": {
+    "label": 1188,
+    "unknown": 282,
+    "unplaced": 210,
+    "word": 147
+   },
+   "placed": 1335,
+   "matched": 708,
+   "matched_any_truth": 807,
+   "confirmed": 523
+  },
+  "not_placed": {
+   "unknown": {
+    "floor": 78,
+    "unknown": 31,
+    "ceiling": 29,
+    "night stand": 10,
+    "refridgerator": 7,
+    "drying rack": 6,
+    "placemat": 6,
+    "garbage bin": 5,
+    "plastic crate": 5,
+    "piece of wood": 4,
+    "stuffed animal": 4,
+    "tea kettle": 4,
+    "tape dispenser": 4,
+    "towel rod": 3,
+    "tissue box": 3,
+    "soccer ball": 3,
+    "wall decoration": 3,
+    "poster case": 3,
+    "doll house": 3,
+    "faucet handle": 3,
+    "plant pot": 3,
+    "electric box": 2,
+    "clothing drying rack": 2,
+    "plastic box": 2,
+    "toilet brush": 2,
+    "dvd player": 2,
+    "window shelf": 2,
+    "necklace holder": 2,
+    "door knob": 2,
+    "hand weight": 2,
+    "toy sofa": 2,
+    "baby chair": 2,
+    "air vent": 2,
+    "mouse pad": 2,
+    "cork board": 2,
+    "hole puncher": 2,
+    "cloth drying stand": 1,
+    "squeeze tube": 1,
+    "furnace": 1,
+    "wooden pillar": 1,
+    "drying stand": 1,
+    "clothing dryer": 1,
+    "iron box": 1,
+    "excercise machine": 1,
+    "door way": 1,
+    "karate belts": 1,
+    "medal": 1,
+    "table runner": 1,
+    "inkwell": 1,
+    "coat hanger": 1,
+    "magic 8ball": 1,
+    "rolled carpet": 1,
+    "toy chair": 1,
+    "plastic chair": 1,
+    "toy house": 1,
+    "child carrier": 1,
+    "cloth bag": 1,
+    "chart roll": 1,
+    "toys box": 1,
+    "banana peel": 1,
+    "bag of oreo": 1,
+    "collander": 1,
+    "baking dish": 1,
+    "heating tray": 1,
+    "flower pot": 1,
+    "garbage bag": 1,
+    "piano bench": 1,
+    "pen stand": 1,
+    "show piece": 1,
+    "fax machine": 1,
+    "paper bundle": 1
+   },
+   "unplaced": {
+    "wall": 178,
+    "clothes": 12,
+    "crib": 4,
+    "range hood": 4,
+    "toaster oven": 2,
+    "trivet": 2,
+    "light switch": 2,
+    "boomerang": 1,
+    "wallet": 1,
+    "rug": 1,
+    "globe": 1,
+    "stairs": 1,
+    "fruit stand": 1
+   }
+  },
+  "names": {
+   "frame": {
+    "wrong": {
+     "k": 342,
+     "n": 693,
+     "share": 0.4935,
+     "low": 0.4564,
+     "high": 0.5307
+    },
+    "finer": 33,
+    "silent": 0,
+    "no_sense": 15
+   },
+   "committed": {
+    "wrong": {
+     "k": 241,
+     "n": 509,
+     "share": 0.4735,
+     "low": 0.4305,
+     "high": 0.5169
+    },
+    "finer": 30,
+    "silent": 185,
+    "no_sense": 14
+   },
+   "category": {
+    "wrong": {
+     "k": 89,
+     "n": 325,
+     "share": 0.2738,
+     "low": 0.2282,
+     "high": 0.3248
+    },
+    "finer": 2,
+    "silent": 383,
+    "no_sense": 0
+   }
+  },
+  "back_off": {
+   "frame": {
+    "right_one_level_up": {
+     "k": 58,
+     "n": 342,
+     "share": 0.1696,
+     "low": 0.1335,
+     "high": 0.213
+    },
+    "silent_one_level_up": 2,
+    "right_one_level_up_of_strictly_wrong": {
+     "k": 35,
+     "n": 309,
+     "share": 0.1133,
+     "low": 0.0826,
+     "high": 0.1535
+    },
+    "category_right": {
+     "k": 68,
+     "n": 342,
+     "share": 0.1988,
+     "low": 0.16,
+     "high": 0.2444
+    },
+    "category_silent": 192
+   },
+   "committed": {
+    "right_one_level_up": {
+     "k": 44,
+     "n": 241,
+     "share": 0.1826,
+     "low": 0.1389,
+     "high": 0.2362
+    },
+    "silent_one_level_up": 0,
+    "right_one_level_up_of_strictly_wrong": {
+     "k": 22,
+     "n": 211,
+     "share": 0.1043,
+     "low": 0.0699,
+     "high": 0.1528
+    },
+    "category_right": {
+     "k": 54,
+     "n": 241,
+     "share": 0.2241,
+     "low": 0.176,
+     "high": 0.2808
+    },
+    "category_silent": 102
+   }
+  },
+  "separation": {
+   "same_names": {
+    "n": 693,
+    "right": [
+     351,
+     351
+    ],
+    "auc": [
+     0.5964,
+     0.6723
+    ],
+    "difference": 0.0759,
+    "over_objects": {
+     "clusters": 693,
+     "auc": [
+      [
+       0.5523,
+       0.6411
+      ],
+      [
+       0.6312,
+       0.7118
+      ]
+     ],
+     "difference": [
+      0.0234,
+      0.1267
+     ]
+    },
+    "over_scenes": {
+     "clusters": 22,
+     "auc": [
+      [
+       0.5531,
+       0.6414
+      ],
+      [
+       0.624,
+       0.7231
+      ]
+     ],
+     "difference": [
+      0.013,
+      0.1533
+     ]
+    }
+   },
+   "own_names": {
+    "n": 504,
+    "right": [
+     260,
+     268
+    ],
+    "auc": [
+     0.602,
+     0.6727
+    ],
+    "difference": 0.0707,
+    "over_objects": {
+     "clusters": 504,
+     "auc": [
+      [
+       0.5508,
+       0.6507
+      ],
+      [
+       0.6259,
+       0.7187
+      ]
+     ],
+     "difference": [
+      0.0055,
+      0.1335
+     ]
+    },
+    "over_scenes": {
+     "clusters": 22,
+     "auc": [
+      [
+       0.5353,
+       0.6584
+      ],
+      [
+       0.6092,
+       0.7581
+      ]
+     ],
+     "difference": [
+      -0.0257,
+      0.1997
+     ]
+    }
+   },
+   "same_names_finer_right": {
+    "n": 693,
+    "right": [
+     384,
+     384
+    ],
+    "auc": [
+     0.614,
+     0.6499
+    ],
+    "difference": 0.0359,
+    "over_objects": {
+     "clusters": 693,
+     "auc": [
+      [
+       0.5719,
+       0.658
+      ],
+      [
+       0.6064,
+       0.6896
+      ]
+     ],
+     "difference": [
+      -0.0158,
+      0.0861
+     ]
+    },
+    "over_scenes": {
+     "clusters": 22,
+     "auc": [
+      [
+       0.5727,
+       0.6523
+      ],
+      [
+       0.5987,
+       0.7126
+      ]
+     ],
+     "difference": [
+      -0.0292,
+      0.122
+     ]
+    }
+   },
+   "own_names_finer_right": {
+    "n": 504,
+    "right": [
+     289,
+     297
+    ],
+    "auc": [
+     0.6176,
+     0.6349
+    ],
+    "difference": 0.0173,
+    "over_objects": {
+     "clusters": 504,
+     "auc": [
+      [
+       0.5673,
+       0.6671
+      ],
+      [
+       0.5839,
+       0.6854
+      ]
+     ],
+     "difference": [
+      -0.0504,
+      0.0843
+     ]
+    },
+    "over_scenes": {
+     "clusters": 22,
+     "auc": [
+      [
+       0.5578,
+       0.6706
+      ],
+      [
+       0.5624,
+       0.734
+      ]
+     ],
+     "difference": [
+      -0.082,
+      0.154
+     ]
+    }
+   }
+  }
+ },
+ "per_scene": {
+  "basement_0001a": {
+   "demo": false,
+   "labelled": 5,
+   "found": 5,
+   "objects": 144,
+   "matched": 43
+  },
+  "bathroom_0026": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 54,
+   "matched": 20
+  },
+  "bedroom_0028": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 81,
+   "matched": 33
+  },
+  "bedroom_0034": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 72,
+   "matched": 34
+  },
+  "bedroom_0089": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 63,
+   "matched": 30
+  },
+  "bedroom_0096": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 50,
+   "matched": 20
+  },
+  "bedroom_0113": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 85,
+   "matched": 29
+  },
+  "bedroom_0133a": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 55,
+   "matched": 14
+  },
+  "bedroom_0138": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 36,
+   "matched": 14
+  },
+  "cafe_0001c": {
+   "demo": true,
+   "labelled": 3,
+   "found": 3,
+   "objects": 101,
+   "matched": 26
+  },
+  "dining_room_0003": {
+   "demo": true,
+   "labelled": 3,
+   "found": 3,
+   "objects": 90,
+   "matched": 45
+  },
+  "furniture_store_0001a": {
+   "demo": true,
+   "labelled": 4,
+   "found": 4,
+   "objects": 113,
+   "matched": 34
+  },
+  "furniture_store_0002c": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 87,
+   "matched": 37
+  },
+  "home_storage_0001": {
+   "demo": false,
+   "labelled": 5,
+   "found": 5,
+   "objects": 162,
+   "matched": 54
+  },
+  "kitchen_0010": {
+   "demo": true,
+   "labelled": 4,
+   "found": 4,
+   "objects": 82,
+   "matched": 35
+  },
+  "kitchen_0023": {
+   "demo": false,
+   "labelled": 5,
+   "found": 5,
+   "objects": 152,
+   "matched": 70
+  },
+  "kitchen_0030b": {
+   "demo": false,
+   "labelled": 4,
+   "found": 4,
+   "objects": 142,
+   "matched": 41
+  },
+  "kitchen_0037": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 92,
+   "matched": 33
+  },
+  "kitchen_0042": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 74,
+   "matched": 32
+  },
+  "kitchen_0054": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 98,
+   "matched": 42
+  },
+  "living_room_0034a": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 65,
+   "matched": 27
+  },
+  "living_room_0062": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 59,
+   "matched": 20
+  },
+  "living_room_0083": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 58,
+   "matched": 33
+  },
+  "office_0019": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 67,
+   "matched": 36
+  },
+  "office_kitchen_0002": {
+   "demo": true,
+   "labelled": 4,
+   "found": 4,
+   "objects": 106,
+   "matched": 48
+  },
+  "printer_room_0001": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 60,
+   "matched": 23
+  },
+  "reception_room_0003": {
+   "demo": true,
+   "labelled": 5,
+   "found": 5,
+   "objects": 85,
+   "matched": 57
+  },
+  "study_0001a": {
+   "demo": false,
+   "labelled": 3,
+   "found": 3,
+   "objects": 71,
+   "matched": 23
+  },
+  "study_0002": {
+   "demo": true,
+   "labelled": 4,
+   "found": 4,
+   "objects": 113,
+   "matched": 46
+  }
+ },
+ "settings": {
+  "profile": "nyu_kinect",
+  "every_s": 0.3,
+  "draws": 2000,
+  "seed": 0,
+  "min_iou": 0.5,
+  "same_image": 8.0,
+  "threshold": {
+   "value": 0.78,
+   "run": "final_e2_wsr.json",
+   "bound": "wsr",
+   "alpha": 0.1,
+   "delta": 0.1,
+   "calibration_homes": 200
+  },
+  "prior": 1.5,
+  "half_life_s": 4.0
+ }
+}

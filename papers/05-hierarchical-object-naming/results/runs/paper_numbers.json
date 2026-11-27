@@ -1,0 +1,1815 @@
+{
+ "log2_senses": 11.179287104646004,
+ "runs": {
+  "final_e1_wsr": {
+   "experiment": "E1",
+   "bound": "wsr",
+   "alpha": 0.1,
+   "delta": 0.1,
+   "draws": 2000,
+   "seed": 0,
+   "test_homes": 100,
+   "tracks": 1864,
+   "median_decision_frames": 20.0,
+   "area_up_to_coverage": 0.30241703268699965,
+   "lowest_risk": [
+    {
+     "method": "ours",
+     "from": 0.0001,
+     "to": 0.1727
+    },
+    {
+     "method": "ours_weighted",
+     "from": 0.1728,
+     "to": 0.1892
+    },
+    {
+     "method": "ours",
+     "from": 0.1893,
+     "to": 0.3024
+    }
+   ],
+   "methods": {
+    "ours": {
+     "tracks": 1864,
+     "named": 1216,
+     "named_wrongly": 199,
+     "wrong_among_named": 0.16365131578947367,
+     "silent": 0.3476394849785408,
+     "home_risk": 0.1013187800443643,
+     "home_risk_low": 0.08306181935611126,
+     "home_risk_high": 0.11992343822064752,
+     "homes": 100,
+     "homes_above_alpha": 49,
+     "first_names": {
+      "fine": 946,
+      "coarse": 270,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        297
+       ],
+       [
+        "instrumentality.n.03",
+        223
+       ],
+       [
+        "furniture.n.01",
+        85
+       ],
+       [
+        "container.n.01",
+        68
+       ],
+       [
+        "pillow.n.01",
+        53
+       ],
+       [
+        "seat.n.03",
+        33
+       ],
+       [
+        "desk.n.01",
+        32
+       ],
+       [
+        "table.n.02",
+        31
+       ],
+       [
+        "door.n.01",
+        27
+       ],
+       [
+        "shelf.n.01",
+        24
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 3.1069921416701014
+    },
+    "ours_no_tree": {
+     "tracks": 1864,
+     "named": 815,
+     "named_wrongly": 206,
+     "wrong_among_named": 0.252760736196319,
+     "silent": 0.5627682403433476,
+     "home_risk": 0.11216684637720506,
+     "home_risk_low": 0.09175259252595949,
+     "home_risk_high": 0.13413215083522692,
+     "homes": 100,
+     "homes_above_alpha": 44,
+     "first_names": {
+      "fine": 815,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        335
+       ],
+       [
+        "pillow.n.01",
+        53
+       ],
+       [
+        "desk.n.01",
+        46
+       ],
+       [
+        "door.n.01",
+        32
+       ],
+       [
+        "shelf.n.01",
+        24
+       ],
+       [
+        "sink.n.01",
+        23
+       ],
+       [
+        "sofa.n.01",
+        19
+       ],
+       [
+        "can.n.01",
+        17
+       ],
+       [
+        "box.n.01",
+        16
+       ],
+       [
+        "paper_towel.n.01",
+        14
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 2.6364309139624043
+    },
+    "ours_no_commitment": {
+     "tracks": 1864,
+     "named": 1092,
+     "named_wrongly": 200,
+     "wrong_among_named": 0.18315018315018314,
+     "silent": 0.4141630901287554,
+     "home_risk": 0.10366957603527989,
+     "home_risk_low": 0.0848425475454535,
+     "home_risk_high": 0.12396060803343348,
+     "homes": 100,
+     "homes_above_alpha": 47,
+     "first_names": {
+      "fine": 833,
+      "coarse": 259,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        276
+       ],
+       [
+        "instrumentality.n.03",
+        219
+       ],
+       [
+        "furniture.n.01",
+        73
+       ],
+       [
+        "container.n.01",
+        64
+       ],
+       [
+        "pillow.n.01",
+        48
+       ],
+       [
+        "seat.n.03",
+        30
+       ],
+       [
+        "table.n.02",
+        29
+       ],
+       [
+        "desk.n.01",
+        28
+       ],
+       [
+        "door.n.01",
+        25
+       ],
+       [
+        "sink.n.01",
+        21
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.7266493463320978
+    },
+    "ours_weighted": {
+     "tracks": 1864,
+     "named": 1133,
+     "named_wrongly": 188,
+     "wrong_among_named": 0.16593115622241836,
+     "silent": 0.39216738197424894,
+     "home_risk": 0.09769309216709648,
+     "home_risk_low": 0.07873361159009187,
+     "home_risk_high": 0.11745228186512763,
+     "homes": 100,
+     "homes_above_alpha": 42,
+     "first_names": {
+      "fine": 892,
+      "coarse": 241,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        271
+       ],
+       [
+        "instrumentality.n.03",
+        196
+       ],
+       [
+        "furniture.n.01",
+        75
+       ],
+       [
+        "container.n.01",
+        64
+       ],
+       [
+        "pillow.n.01",
+        49
+       ],
+       [
+        "table.n.02",
+        29
+       ],
+       [
+        "seat.n.03",
+        29
+       ],
+       [
+        "sink.n.01",
+        23
+       ],
+       [
+        "desk.n.01",
+        23
+       ],
+       [
+        "door.n.01",
+        23
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 2.895475755918473
+    },
+    "frame_argmax": {
+     "tracks": 1864,
+     "named": 187,
+     "named_wrongly": 123,
+     "wrong_among_named": 0.6577540106951871,
+     "silent": 0.8996781115879828,
+     "home_risk": 0.07383179592609887,
+     "home_risk_low": 0.05468029973010847,
+     "home_risk_high": 0.09710461584059712,
+     "homes": 100,
+     "homes_above_alpha": 22,
+     "first_names": {
+      "fine": 187,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "heater.n.01",
+        9
+       ],
+       [
+        "ottoman.n.03",
+        8
+       ],
+       [
+        "fan.n.01",
+        7
+       ],
+       [
+        "stool.n.01",
+        7
+       ],
+       [
+        "door.n.01",
+        6
+       ],
+       [
+        "curtain.n.01",
+        6
+       ],
+       [
+        "pillow.n.01",
+        6
+       ],
+       [
+        "window_screen.n.01",
+        6
+       ],
+       [
+        "paper_towel.n.01",
+        5
+       ],
+       [
+        "bed.n.01",
+        5
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 0.11120492170589337
+    },
+    "frame_climb": {
+     "tracks": 1864,
+     "named": 0,
+     "named_wrongly": 0,
+     "wrong_among_named": null,
+     "silent": 1.0,
+     "home_risk": 0.0,
+     "home_risk_low": 0.0,
+     "home_risk_high": 0.0,
+     "homes": 100,
+     "homes_above_alpha": 0,
+     "first_names": {
+      "fine": 0,
+      "coarse": 0,
+      "most_frequent": []
+     },
+     "bits_per_decision_frame": 0.0
+    },
+    "track_vote": {
+     "tracks": 1864,
+     "named": 0,
+     "named_wrongly": 0,
+     "wrong_among_named": null,
+     "silent": 1.0,
+     "home_risk": 0.0,
+     "home_risk_low": 0.0,
+     "home_risk_high": 0.0,
+     "homes": 100,
+     "homes_above_alpha": 0,
+     "first_names": {
+      "fine": 0,
+      "coarse": 0,
+      "most_frequent": []
+     },
+     "bits_per_decision_frame": 0.0
+    },
+    "multiview_argmax": {
+     "tracks": 1864,
+     "named": 426,
+     "named_wrongly": 178,
+     "wrong_among_named": 0.41784037558685444,
+     "silent": 0.7714592274678111,
+     "home_risk": 0.10295816563640439,
+     "home_risk_low": 0.08013142979811627,
+     "home_risk_high": 0.13031871134970163,
+     "homes": 100,
+     "homes_above_alpha": 40,
+     "first_names": {
+      "fine": 426,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        107
+       ],
+       [
+        "desk.n.01",
+        31
+       ],
+       [
+        "bed.n.01",
+        18
+       ],
+       [
+        "pillow.n.01",
+        17
+       ],
+       [
+        "sofa.n.01",
+        15
+       ],
+       [
+        "shelf.n.01",
+        14
+       ],
+       [
+        "chest_of_drawers.n.01",
+        13
+       ],
+       [
+        "can.n.01",
+        9
+       ],
+       [
+        "door.n.01",
+        9
+       ],
+       [
+        "sink.n.01",
+        8
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 0.5972354562759825
+    }
+   },
+   "file": "final_e1_wsr.json"
+  },
+  "final_e1_hb": {
+   "experiment": "E1",
+   "bound": "hb",
+   "alpha": 0.1,
+   "delta": 0.1,
+   "draws": 2000,
+   "seed": 0,
+   "test_homes": 100,
+   "tracks": 1864,
+   "median_decision_frames": 20.0,
+   "area_up_to_coverage": 0.30241703268699965,
+   "lowest_risk": [
+    {
+     "method": "ours",
+     "from": 0.0001,
+     "to": 0.1727
+    },
+    {
+     "method": "ours_weighted",
+     "from": 0.1728,
+     "to": 0.1892
+    },
+    {
+     "method": "ours",
+     "from": 0.1893,
+     "to": 0.3024
+    }
+   ],
+   "methods": {
+    "ours": {
+     "tracks": 1864,
+     "named": 1034,
+     "named_wrongly": 146,
+     "wrong_among_named": 0.14119922630560927,
+     "silent": 0.4452789699570815,
+     "home_risk": 0.073191490223416,
+     "home_risk_low": 0.05831741481282435,
+     "home_risk_high": 0.08944210021264154,
+     "homes": 100,
+     "homes_above_alpha": 35,
+     "first_names": {
+      "fine": 781,
+      "coarse": 253,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        257
+       ],
+       [
+        "instrumentality.n.03",
+        214
+       ],
+       [
+        "furniture.n.01",
+        70
+       ],
+       [
+        "container.n.01",
+        63
+       ],
+       [
+        "pillow.n.01",
+        43
+       ],
+       [
+        "seat.n.03",
+        33
+       ],
+       [
+        "table.n.02",
+        28
+       ],
+       [
+        "desk.n.01",
+        28
+       ],
+       [
+        "door.n.01",
+        22
+       ],
+       [
+        "sink.n.01",
+        21
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 2.3595742948222105
+    },
+    "ours_no_tree": {
+     "tracks": 1864,
+     "named": 652,
+     "named_wrongly": 145,
+     "wrong_among_named": 0.2223926380368098,
+     "silent": 0.650214592274678,
+     "home_risk": 0.07351176834041476,
+     "home_risk_low": 0.057715007382656926,
+     "home_risk_high": 0.09014790730690857,
+     "homes": 100,
+     "homes_above_alpha": 30,
+     "first_names": {
+      "fine": 652,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        291
+       ],
+       [
+        "pillow.n.01",
+        43
+       ],
+       [
+        "desk.n.01",
+        40
+       ],
+       [
+        "door.n.01",
+        25
+       ],
+       [
+        "sink.n.01",
+        21
+       ],
+       [
+        "shelf.n.01",
+        20
+       ],
+       [
+        "sofa.n.01",
+        16
+       ],
+       [
+        "table.n.02",
+        11
+       ],
+       [
+        "can.n.01",
+        11
+       ],
+       [
+        "box.n.01",
+        11
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.9654198108392011
+    },
+    "ours_no_commitment": {
+     "tracks": 1864,
+     "named": 925,
+     "named_wrongly": 147,
+     "wrong_among_named": 0.1589189189189189,
+     "silent": 0.5037553648068669,
+     "home_risk": 0.07309324623949427,
+     "home_risk_low": 0.05854504559418591,
+     "home_risk_high": 0.08915236228809927,
+     "homes": 100,
+     "homes_above_alpha": 33,
+     "first_names": {
+      "fine": 704,
+      "coarse": 221,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        225
+       ],
+       [
+        "instrumentality.n.03",
+        185
+       ],
+       [
+        "furniture.n.01",
+        73
+       ],
+       [
+        "container.n.01",
+        54
+       ],
+       [
+        "seat.n.03",
+        40
+       ],
+       [
+        "pillow.n.01",
+        37
+       ],
+       [
+        "table.n.02",
+        27
+       ],
+       [
+        "desk.n.01",
+        23
+       ],
+       [
+        "sink.n.01",
+        18
+       ],
+       [
+        "door.n.01",
+        17
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.2173510106802454
+    },
+    "ours_weighted": {
+     "tracks": 1864,
+     "named": 901,
+     "named_wrongly": 120,
+     "wrong_among_named": 0.13318534961154274,
+     "silent": 0.5166309012875536,
+     "home_risk": 0.06293894266777246,
+     "home_risk_low": 0.04753162709848649,
+     "home_risk_high": 0.07952409994721216,
+     "homes": 100,
+     "homes_above_alpha": 23,
+     "first_names": {
+      "fine": 703,
+      "coarse": 198,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        224
+       ],
+       [
+        "instrumentality.n.03",
+        164
+       ],
+       [
+        "furniture.n.01",
+        71
+       ],
+       [
+        "container.n.01",
+        52
+       ],
+       [
+        "pillow.n.01",
+        42
+       ],
+       [
+        "seat.n.03",
+        33
+       ],
+       [
+        "table.n.02",
+        23
+       ],
+       [
+        "sink.n.01",
+        20
+       ],
+       [
+        "desk.n.01",
+        18
+       ],
+       [
+        "curtain.n.01",
+        17
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 2.06610448163953
+    },
+    "frame_argmax": {
+     "tracks": 1864,
+     "named": 132,
+     "named_wrongly": 93,
+     "wrong_among_named": 0.7045454545454546,
+     "silent": 0.9291845493562232,
+     "home_risk": 0.056975885058727645,
+     "home_risk_low": 0.03926183710275009,
+     "home_risk_high": 0.07984531223,
+     "homes": 100,
+     "homes_above_alpha": 20,
+     "first_names": {
+      "fine": 132,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "heater.n.01",
+        10
+       ],
+       [
+        "fan.n.01",
+        7
+       ],
+       [
+        "ottoman.n.03",
+        6
+       ],
+       [
+        "window_screen.n.01",
+        6
+       ],
+       [
+        "door.n.01",
+        5
+       ],
+       [
+        "print.n.02",
+        4
+       ],
+       [
+        "paper_towel.n.01",
+        4
+       ],
+       [
+        "stool.n.01",
+        3
+       ],
+       [
+        "printer.n.03",
+        3
+       ],
+       [
+        "dishwasher.n.01",
+        3
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 0.06957201059014242
+    },
+    "frame_climb": {
+     "tracks": 1864,
+     "named": 0,
+     "named_wrongly": 0,
+     "wrong_among_named": null,
+     "silent": 1.0,
+     "home_risk": 0.0,
+     "home_risk_low": 0.0,
+     "home_risk_high": 0.0,
+     "homes": 100,
+     "homes_above_alpha": 0,
+     "first_names": {
+      "fine": 0,
+      "coarse": 0,
+      "most_frequent": []
+     },
+     "bits_per_decision_frame": 0.0
+    },
+    "track_vote": {
+     "tracks": 1864,
+     "named": 0,
+     "named_wrongly": 0,
+     "wrong_among_named": null,
+     "silent": 1.0,
+     "home_risk": 0.0,
+     "home_risk_low": 0.0,
+     "home_risk_high": 0.0,
+     "homes": 100,
+     "homes_above_alpha": 0,
+     "first_names": {
+      "fine": 0,
+      "coarse": 0,
+      "most_frequent": []
+     },
+     "bits_per_decision_frame": 0.0
+    },
+    "multiview_argmax": {
+     "tracks": 1864,
+     "named": 332,
+     "named_wrongly": 132,
+     "wrong_among_named": 0.39759036144578314,
+     "silent": 0.8218884120171674,
+     "home_risk": 0.07911642639707131,
+     "home_risk_low": 0.058606672542283994,
+     "home_risk_high": 0.10472517405568091,
+     "homes": 100,
+     "homes_above_alpha": 29,
+     "first_names": {
+      "fine": 332,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        81
+       ],
+       [
+        "desk.n.01",
+        26
+       ],
+       [
+        "bed.n.01",
+        16
+       ],
+       [
+        "sofa.n.01",
+        15
+       ],
+       [
+        "pillow.n.01",
+        14
+       ],
+       [
+        "shelf.n.01",
+        9
+       ],
+       [
+        "curtain.n.01",
+        8
+       ],
+       [
+        "chest_of_drawers.n.01",
+        8
+       ],
+       [
+        "sink.n.01",
+        7
+       ],
+       [
+        "backpack.n.01",
+        7
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 0.4379474873572037
+    }
+   },
+   "file": "final_e1_hb.json"
+  },
+  "final_e2_wsr": {
+   "experiment": "E2",
+   "bound": "wsr",
+   "alpha": 0.1,
+   "delta": 0.1,
+   "draws": 2000,
+   "seed": 0,
+   "test_homes": 100,
+   "tracks": 3757,
+   "median_decision_frames": 11,
+   "area_up_to_coverage": 0.24163816584237552,
+   "lowest_risk": [
+    {
+     "method": "ours",
+     "from": 0.0001,
+     "to": 0.0152
+    },
+    {
+     "method": "ours_weighted",
+     "from": 0.0153,
+     "to": 0.0161
+    },
+    {
+     "method": "ours",
+     "from": 0.0162,
+     "to": 0.044
+    },
+    {
+     "method": "ours_weighted",
+     "from": 0.0441,
+     "to": 0.0577
+    },
+    {
+     "method": "ours",
+     "from": 0.0578,
+     "to": 0.069
+    },
+    {
+     "method": "track_vote",
+     "from": 0.0691,
+     "to": 0.2312
+    },
+    {
+     "method": "ours",
+     "from": 0.2313,
+     "to": 0.2416
+    }
+   ],
+   "methods": {
+    "ours": {
+     "tracks": 3757,
+     "named": 2109,
+     "named_wrongly": 332,
+     "wrong_among_named": 0.15742057847321006,
+     "silent": 0.4386478573329784,
+     "home_risk": 0.0845214898054511,
+     "home_risk_low": 0.0700178798024419,
+     "home_risk_high": 0.09926628984346564,
+     "homes": 100,
+     "homes_above_alpha": 30,
+     "first_names": {
+      "fine": 1615,
+      "coarse": 494,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        529
+       ],
+       [
+        "instrumentality.n.03",
+        422
+       ],
+       [
+        "furniture.n.01",
+        195
+       ],
+       [
+        "container.n.01",
+        93
+       ],
+       [
+        "pillow.n.01",
+        83
+       ],
+       [
+        "seat.n.03",
+        75
+       ],
+       [
+        "desk.n.01",
+        51
+       ],
+       [
+        "table.n.02",
+        46
+       ],
+       [
+        "shelf.n.01",
+        44
+       ],
+       [
+        "sink.n.01",
+        36
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.9230861201154223
+    },
+    "ours_no_tree": {
+     "tracks": 3757,
+     "named": 1270,
+     "named_wrongly": 310,
+     "wrong_among_named": 0.2440944881889764,
+     "silent": 0.6619643332446101,
+     "home_risk": 0.0783626868433624,
+     "home_risk_low": 0.0632880671491406,
+     "home_risk_high": 0.09353417936631,
+     "homes": 100,
+     "homes_above_alpha": 27,
+     "first_names": {
+      "fine": 1270,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        587
+       ],
+       [
+        "pillow.n.01",
+        83
+       ],
+       [
+        "desk.n.01",
+        62
+       ],
+       [
+        "shelf.n.01",
+        47
+       ],
+       [
+        "sink.n.01",
+        37
+       ],
+       [
+        "door.n.01",
+        33
+       ],
+       [
+        "sofa.n.01",
+        29
+       ],
+       [
+        "table.n.02",
+        21
+       ],
+       [
+        "counter.n.01",
+        18
+       ],
+       [
+        "paper_towel.n.01",
+        17
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.5359484661507372
+    },
+    "ours_no_commitment": {
+     "tracks": 3757,
+     "named": 2056,
+     "named_wrongly": 373,
+     "wrong_among_named": 0.181420233463035,
+     "silent": 0.45275485759914824,
+     "home_risk": 0.09596262488469426,
+     "home_risk_low": 0.0796339605982974,
+     "home_risk_high": 0.11241248914348487,
+     "homes": 100,
+     "homes_above_alpha": 37,
+     "first_names": {
+      "fine": 1583,
+      "coarse": 473,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        526
+       ],
+       [
+        "instrumentality.n.03",
+        404
+       ],
+       [
+        "furniture.n.01",
+        186
+       ],
+       [
+        "container.n.01",
+        92
+       ],
+       [
+        "pillow.n.01",
+        80
+       ],
+       [
+        "seat.n.03",
+        72
+       ],
+       [
+        "desk.n.01",
+        51
+       ],
+       [
+        "table.n.02",
+        46
+       ],
+       [
+        "shelf.n.01",
+        44
+       ],
+       [
+        "sink.n.01",
+        35
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.6237585445284088
+    },
+    "ours_weighted": {
+     "tracks": 3757,
+     "named": 1949,
+     "named_wrongly": 332,
+     "wrong_among_named": 0.17034376603386353,
+     "silent": 0.4812350279478307,
+     "home_risk": 0.08813735483464011,
+     "home_risk_low": 0.07481013434730432,
+     "home_risk_high": 0.10173025075160415,
+     "homes": 100,
+     "homes_above_alpha": 34,
+     "first_names": {
+      "fine": 1535,
+      "coarse": 414,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        492
+       ],
+       [
+        "instrumentality.n.03",
+        344
+       ],
+       [
+        "furniture.n.01",
+        157
+       ],
+       [
+        "container.n.01",
+        90
+       ],
+       [
+        "pillow.n.01",
+        79
+       ],
+       [
+        "seat.n.03",
+        65
+       ],
+       [
+        "table.n.02",
+        42
+       ],
+       [
+        "sink.n.01",
+        39
+       ],
+       [
+        "desk.n.01",
+        38
+       ],
+       [
+        "curtain.n.01",
+        27
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.8813940356453123
+    },
+    "frame_argmax": {
+     "tracks": 3757,
+     "named": 332,
+     "named_wrongly": 213,
+     "wrong_among_named": 0.641566265060241,
+     "silent": 0.9116316209741815,
+     "home_risk": 0.058811069952855684,
+     "home_risk_low": 0.04403133221480617,
+     "home_risk_high": 0.07486219145581184,
+     "homes": 100,
+     "homes_above_alpha": 19,
+     "first_names": {
+      "fine": 332,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "heater.n.01",
+        15
+       ],
+       [
+        "fan.n.01",
+        13
+       ],
+       [
+        "table.n.02",
+        10
+       ],
+       [
+        "stool.n.01",
+        10
+       ],
+       [
+        "computer_keyboard.n.01",
+        10
+       ],
+       [
+        "ottoman.n.03",
+        9
+       ],
+       [
+        "window_screen.n.01",
+        9
+       ],
+       [
+        "curtain.n.01",
+        8
+       ],
+       [
+        "chair.n.01",
+        8
+       ],
+       [
+        "door.n.01",
+        7
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 0.13377527438825684
+    },
+    "frame_climb": {
+     "tracks": 3757,
+     "named": 0,
+     "named_wrongly": 0,
+     "wrong_among_named": null,
+     "silent": 1.0,
+     "home_risk": 0.0,
+     "home_risk_low": 0.0,
+     "home_risk_high": 0.0,
+     "homes": 100,
+     "homes_above_alpha": 0,
+     "first_names": {
+      "fine": 0,
+      "coarse": 0,
+      "most_frequent": []
+     },
+     "bits_per_decision_frame": 0.0
+    },
+    "track_vote": {
+     "tracks": 3757,
+     "named": 2193,
+     "named_wrongly": 308,
+     "wrong_among_named": 0.1404468764249886,
+     "silent": 0.41628959276018096,
+     "home_risk": 0.08622666601426462,
+     "home_risk_low": 0.07060266140423328,
+     "home_risk_high": 0.10167698342936395,
+     "homes": 100,
+     "homes_above_alpha": 36,
+     "first_names": {
+      "fine": 1537,
+      "coarse": 656,
+      "most_frequent": [
+       [
+        "instrumentality.n.03",
+        477
+       ],
+       [
+        "furniture.n.01",
+        372
+       ],
+       [
+        "chair.n.01",
+        364
+       ],
+       [
+        "container.n.01",
+        159
+       ],
+       [
+        "seat.n.03",
+        73
+       ],
+       [
+        "table.n.02",
+        66
+       ],
+       [
+        "cushion.n.03",
+        47
+       ],
+       [
+        "sink.n.01",
+        40
+       ],
+       [
+        "window.n.01",
+        33
+       ],
+       [
+        "device.n.01",
+        30
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.9520597308694536
+    },
+    "multiview_argmax": {
+     "tracks": 3757,
+     "named": 773,
+     "named_wrongly": 343,
+     "wrong_among_named": 0.44372574385511,
+     "silent": 0.7942507319669949,
+     "home_risk": 0.0996132073463367,
+     "home_risk_low": 0.08044713924786913,
+     "home_risk_high": 0.12146043393080487,
+     "homes": 100,
+     "homes_above_alpha": 32,
+     "first_names": {
+      "fine": 773,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        212
+       ],
+       [
+        "desk.n.01",
+        53
+       ],
+       [
+        "bed.n.01",
+        30
+       ],
+       [
+        "sofa.n.01",
+        25
+       ],
+       [
+        "shelf.n.01",
+        22
+       ],
+       [
+        "pillow.n.01",
+        21
+       ],
+       [
+        "door.n.01",
+        19
+       ],
+       [
+        "sink.n.01",
+        18
+       ],
+       [
+        "counter.n.01",
+        16
+       ],
+       [
+        "curtain.n.01",
+        16
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 0.5972869147877233
+    }
+   },
+   "file": "final_e2_wsr.json"
+  },
+  "final_e2_hb": {
+   "experiment": "E2",
+   "bound": "hb",
+   "alpha": 0.1,
+   "delta": 0.1,
+   "draws": 2000,
+   "seed": 0,
+   "test_homes": 100,
+   "tracks": 3757,
+   "median_decision_frames": 11,
+   "area_up_to_coverage": 0.24163816584237552,
+   "lowest_risk": [
+    {
+     "method": "ours",
+     "from": 0.0001,
+     "to": 0.0152
+    },
+    {
+     "method": "ours_weighted",
+     "from": 0.0153,
+     "to": 0.0161
+    },
+    {
+     "method": "ours",
+     "from": 0.0162,
+     "to": 0.044
+    },
+    {
+     "method": "ours_weighted",
+     "from": 0.0441,
+     "to": 0.0577
+    },
+    {
+     "method": "ours",
+     "from": 0.0578,
+     "to": 0.069
+    },
+    {
+     "method": "track_vote",
+     "from": 0.0691,
+     "to": 0.2312
+    },
+    {
+     "method": "ours",
+     "from": 0.2313,
+     "to": 0.2416
+    }
+   ],
+   "methods": {
+    "ours": {
+     "tracks": 3757,
+     "named": 1753,
+     "named_wrongly": 243,
+     "wrong_among_named": 0.13861950941243584,
+     "silent": 0.5334043119510248,
+     "home_risk": 0.059778304518419756,
+     "home_risk_low": 0.0476676952628772,
+     "home_risk_high": 0.071137931414914,
+     "homes": 100,
+     "homes_above_alpha": 22,
+     "first_names": {
+      "fine": 1337,
+      "coarse": 416,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        448
+       ],
+       [
+        "instrumentality.n.03",
+        356
+       ],
+       [
+        "furniture.n.01",
+        175
+       ],
+       [
+        "container.n.01",
+        87
+       ],
+       [
+        "seat.n.03",
+        68
+       ],
+       [
+        "pillow.n.01",
+        66
+       ],
+       [
+        "desk.n.01",
+        42
+       ],
+       [
+        "table.n.02",
+        37
+       ],
+       [
+        "shelf.n.01",
+        35
+       ],
+       [
+        "sink.n.01",
+        31
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.4954524410310714
+    },
+    "ours_no_tree": {
+     "tracks": 3757,
+     "named": 1061,
+     "named_wrongly": 240,
+     "wrong_among_named": 0.22620169651272384,
+     "silent": 0.7175938248602609,
+     "home_risk": 0.05824457701486107,
+     "home_risk_low": 0.044564905923867096,
+     "home_risk_high": 0.07236202772888715,
+     "homes": 100,
+     "homes_above_alpha": 19,
+     "first_names": {
+      "fine": 1061,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        508
+       ],
+       [
+        "pillow.n.01",
+        69
+       ],
+       [
+        "desk.n.01",
+        51
+       ],
+       [
+        "shelf.n.01",
+        38
+       ],
+       [
+        "sink.n.01",
+        32
+       ],
+       [
+        "sofa.n.01",
+        26
+       ],
+       [
+        "door.n.01",
+        23
+       ],
+       [
+        "table.n.02",
+        19
+       ],
+       [
+        "counter.n.01",
+        16
+       ],
+       [
+        "lamp.n.02",
+        16
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.2219260244858203
+    },
+    "ours_no_commitment": {
+     "tracks": 3757,
+     "named": 1568,
+     "named_wrongly": 238,
+     "wrong_among_named": 0.15178571428571427,
+     "silent": 0.5826457279744477,
+     "home_risk": 0.059556103881920223,
+     "home_risk_low": 0.04790001901666865,
+     "home_risk_high": 0.07203671955957149,
+     "homes": 100,
+     "homes_above_alpha": 18,
+     "first_names": {
+      "fine": 1193,
+      "coarse": 375,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        408
+       ],
+       [
+        "instrumentality.n.03",
+        319
+       ],
+       [
+        "furniture.n.01",
+        147
+       ],
+       [
+        "container.n.01",
+        79
+       ],
+       [
+        "seat.n.03",
+        69
+       ],
+       [
+        "pillow.n.01",
+        60
+       ],
+       [
+        "table.n.02",
+        35
+       ],
+       [
+        "desk.n.01",
+        34
+       ],
+       [
+        "shelf.n.01",
+        32
+       ],
+       [
+        "sink.n.01",
+        31
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.062945881367828
+    },
+    "ours_weighted": {
+     "tracks": 3757,
+     "named": 1467,
+     "named_wrongly": 194,
+     "wrong_among_named": 0.13224267211997273,
+     "silent": 0.6095288794250733,
+     "home_risk": 0.05103719356526686,
+     "home_risk_low": 0.041091881983411724,
+     "home_risk_high": 0.06164960226599369,
+     "homes": 100,
+     "homes_above_alpha": 15,
+     "first_names": {
+      "fine": 1146,
+      "coarse": 321,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        391
+       ],
+       [
+        "instrumentality.n.03",
+        274
+       ],
+       [
+        "furniture.n.01",
+        116
+       ],
+       [
+        "container.n.01",
+        73
+       ],
+       [
+        "pillow.n.01",
+        65
+       ],
+       [
+        "seat.n.03",
+        54
+       ],
+       [
+        "sink.n.01",
+        34
+       ],
+       [
+        "table.n.02",
+        32
+       ],
+       [
+        "desk.n.01",
+        24
+       ],
+       [
+        "curtain.n.01",
+        24
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.281711007777649
+    },
+    "frame_argmax": {
+     "tracks": 3757,
+     "named": 227,
+     "named_wrongly": 151,
+     "wrong_among_named": 0.6651982378854625,
+     "silent": 0.9395794516901783,
+     "home_risk": 0.04000248061972715,
+     "home_risk_low": 0.02959681707811954,
+     "home_risk_high": 0.051663058817396634,
+     "homes": 100,
+     "homes_above_alpha": 8,
+     "first_names": {
+      "fine": 227,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "heater.n.01",
+        14
+       ],
+       [
+        "fan.n.01",
+        10
+       ],
+       [
+        "ottoman.n.03",
+        8
+       ],
+       [
+        "window_screen.n.01",
+        8
+       ],
+       [
+        "tissue.n.02",
+        7
+       ],
+       [
+        "door.n.01",
+        6
+       ],
+       [
+        "stool.n.01",
+        6
+       ],
+       [
+        "pillow.n.01",
+        6
+       ],
+       [
+        "paper_towel.n.01",
+        5
+       ],
+       [
+        "curtain.n.01",
+        5
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 0.0875925037619019
+    },
+    "frame_climb": {
+     "tracks": 3757,
+     "named": 0,
+     "named_wrongly": 0,
+     "wrong_among_named": null,
+     "silent": 1.0,
+     "home_risk": 0.0,
+     "home_risk_low": 0.0,
+     "home_risk_high": 0.0,
+     "homes": 100,
+     "homes_above_alpha": 0,
+     "first_names": {
+      "fine": 0,
+      "coarse": 0,
+      "most_frequent": []
+     },
+     "bits_per_decision_frame": 0.0
+    },
+    "track_vote": {
+     "tracks": 3757,
+     "named": 1821,
+     "named_wrongly": 224,
+     "wrong_among_named": 0.12300933552992861,
+     "silent": 0.5153047644397125,
+     "home_risk": 0.06245221765892901,
+     "home_risk_low": 0.050513037771018274,
+     "home_risk_high": 0.07483117082286593,
+     "homes": 100,
+     "homes_above_alpha": 23,
+     "first_names": {
+      "fine": 1290,
+      "coarse": 531,
+      "most_frequent": [
+       [
+        "instrumentality.n.03",
+        390
+       ],
+       [
+        "furniture.n.01",
+        335
+       ],
+       [
+        "chair.n.01",
+        294
+       ],
+       [
+        "container.n.01",
+        144
+       ],
+       [
+        "seat.n.03",
+        71
+       ],
+       [
+        "table.n.02",
+        54
+       ],
+       [
+        "sink.n.01",
+        36
+       ],
+       [
+        "device.n.01",
+        30
+       ],
+       [
+        "cushion.n.03",
+        29
+       ],
+       [
+        "window.n.01",
+        26
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 1.5355609860523396
+    },
+    "multiview_argmax": {
+     "tracks": 3757,
+     "named": 563,
+     "named_wrongly": 245,
+     "wrong_among_named": 0.4351687388987567,
+     "silent": 0.8501463933989886,
+     "home_risk": 0.06950688830291572,
+     "home_risk_low": 0.05522884142634218,
+     "home_risk_high": 0.08541938830965562,
+     "homes": 100,
+     "homes_above_alpha": 19,
+     "first_names": {
+      "fine": 563,
+      "coarse": 0,
+      "most_frequent": [
+       [
+        "chair.n.01",
+        158
+       ],
+       [
+        "desk.n.01",
+        43
+       ],
+       [
+        "sofa.n.01",
+        20
+       ],
+       [
+        "door.n.01",
+        18
+       ],
+       [
+        "bed.n.01",
+        18
+       ],
+       [
+        "pillow.n.01",
+        18
+       ],
+       [
+        "shelf.n.01",
+        16
+       ],
+       [
+        "sink.n.01",
+        16
+       ],
+       [
+        "counter.n.01",
+        12
+       ],
+       [
+        "chest_of_drawers.n.01",
+        12
+       ]
+      ]
+     },
+     "bits_per_decision_frame": 0.3996141344341117
+    }
+   },
+   "file": "final_e2_hb.json"
+  }
+ }
+}

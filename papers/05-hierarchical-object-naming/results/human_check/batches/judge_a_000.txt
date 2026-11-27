@@ -1,0 +1,331 @@
+### n001
+Object (annotated): trash can
+Word said: container
+
+### n002
+Object (annotated): door
+Word said: structure
+
+### n003
+Object (annotated): picture
+Word said: picture frame
+
+### n004
+Object (annotated): pillow
+Word said: pillow
+
+### n005
+Object (annotated): whiteboard
+Word said: board
+
+### n006
+Object (annotated): monitor
+Word said: instrumentality
+
+### n007
+Object (annotated): shower curtain
+Word said: instrumentality
+
+### n008
+Object (annotated): shelf
+Word said: instrumentality
+
+### n009
+Object (annotated): chair
+Word said: chair
+
+### n010
+Object (annotated): cabinet
+Word said: structure
+
+### n011
+Object (annotated): trash can
+Word said: can
+
+### n012
+Object (annotated): cabinet
+Word said: instrumentality
+
+### n013
+Object (annotated): chair
+Word said: chair
+
+### n014
+Object (annotated): trash can
+Word said: container
+
+### n015
+Object (annotated): chair
+Word said: seat
+
+### n016
+Object (annotated): telephone
+Word said: instrumentality
+
+### n017
+Object (annotated): chair
+Word said: chair
+
+### n018
+Object (annotated): chair
+Word said: instrumentality
+
+### n019
+Object (annotated): lamp
+Word said: lamp
+
+### n020
+Object (annotated): shelf
+Word said: instrumentality
+
+### n021
+Object (annotated): bed
+Word said: bed
+
+### n022
+Object (annotated): mailboxes
+Word said: window screen
+
+### n023
+Object (annotated): chair
+Word said: chair
+
+### n024
+Object (annotated): box
+Word said: instrumentality
+
+### n025
+Object (annotated): sofa chair
+Word said: couch
+
+### n026
+Object (annotated): chair
+Word said: chair
+
+### n027
+Object (annotated): blackboard
+Word said: sheet
+
+### n028
+Object (annotated): shelf
+Word said: shelf
+
+### n029
+Object (annotated): nightstand
+Word said: instrumentality
+
+### n030
+Object (annotated): bottle
+Word said: instrumentality
+
+### n031
+Object (annotated): shelf
+Word said: instrumentality
+
+### n032
+Object (annotated): dresser
+Word said: instrumentality
+
+### n033
+Object (annotated): chair
+Word said: instrumentality
+
+### n034
+Object (annotated): desk
+Word said: furniture
+
+### n035
+Object (annotated): chair
+Word said: furniture
+
+### n036
+Object (annotated): chair
+Word said: instrumentality
+
+### n037
+Object (annotated): trash can
+Word said: instrumentality
+
+### n038
+Object (annotated): chair
+Word said: chair
+
+### n039
+Object (annotated): picture
+Word said: creation
+
+### n040
+Object (annotated): chair
+Word said: chair
+
+### n041
+Object (annotated): laundry basket
+Word said: instrumentality
+
+### n042
+Object (annotated): sink
+Word said: sink
+
+### n043
+Object (annotated): monitor
+Word said: instrumentality
+
+### n044
+Object (annotated): table
+Word said: instrumentality
+
+### n045
+Object (annotated): table
+Word said: furniture
+
+### n046
+Object (annotated): chair
+Word said: instrumentality
+
+### n047
+Object (annotated): kitchen cabinets
+Word said: instrumentality
+
+### n048
+Object (annotated): armchair
+Word said: instrumentality
+
+### n049
+Object (annotated): trash can
+Word said: instrumentality
+
+### n050
+Object (annotated): pillow
+Word said: pillow
+
+### n051
+Object (annotated): computer tower
+Word said: instrumentality
+
+### n052
+Object (annotated): trash can
+Word said: instrumentality
+
+### n053
+Object (annotated): shelf
+Word said: instrumentality
+
+### n054
+Object (annotated): cabinet
+Word said: instrumentality
+
+### n055
+Object (annotated): cabinets
+Word said: instrumentality
+
+### n056
+Object (annotated): shelf
+Word said: instrumentality
+
+### n057
+Object (annotated): chair
+Word said: chair
+
+### n058
+Object (annotated): recycling bin
+Word said: container
+
+### n059
+Object (annotated): chair
+Word said: instrumentality
+
+### n060
+Object (annotated): door
+Word said: structure
+
+### n061
+Object (annotated): door
+Word said: door
+
+### n062
+Object (annotated): chair
+Word said: chair
+
+### n063
+Object (annotated): chair
+Word said: instrumentality
+
+### n064
+Object (annotated): shelf
+Word said: instrumentality
+
+### n065
+Object (annotated): door
+Word said: instrumentality
+
+### n066
+Object (annotated): bookshelf
+Word said: instrumentality
+
+### n067
+Object (annotated): kitchen cabinet
+Word said: shelf
+
+### n068
+Object (annotated): mirror
+Word said: instrumentality
+
+### n069
+Object (annotated): plate
+Word said: instrumentality
+
+### n070
+Object (annotated): bed
+Word said: instrumentality
+
+### n071
+Object (annotated): cabinet
+Word said: instrumentality
+
+### n072
+Object (annotated): papers
+Word said: stack
+
+### n073
+Object (annotated): chair
+Word said: chair
+
+### n074
+Object (annotated): washing machines
+Word said: cabinet
+
+### n075
+Object (annotated): door
+Word said: area
+
+### n076
+Object (annotated): couch
+Word said: couch
+
+### n077
+Object (annotated): couch
+Word said: hassock
+
+### n078
+Object (annotated): chair
+Word said: instrumentality
+
+### n079
+Object (annotated): chair
+Word said: instrumentality
+
+### n080
+Object (annotated): door
+Word said: structure
+
+### n081
+Object (annotated): towel
+Word said: piece of cloth
+
+### n082
+Object (annotated): monitor
+Word said: instrumentality
+
+### n083
+Object (annotated): bed
+Word said: furniture

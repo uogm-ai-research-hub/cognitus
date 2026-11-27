@@ -1,0 +1,8 @@
+{
+ "judge": "claude-opus-5-5",
+ "calls": 660,
+ "answered": 660,
+ "unanswered": {},
+ "unreadable_lines": {},
+ "sheet": "<outputs>/e5/owner_review.csv"
+}

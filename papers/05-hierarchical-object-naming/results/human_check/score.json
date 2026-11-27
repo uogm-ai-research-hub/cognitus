@@ -1,0 +1,269 @@
+{
+ "judge": "claude-opus-5-5",
+ "strata_weights": {
+  "fine": 0.7779605263157895,
+  "coarse": 0.22203947368421054
+ },
+ "passes": {
+  "judge_a": {
+   "items": 300,
+   "correct": {
+    "all": {
+     "n": 300,
+     "share": 0.9467,
+     "low": 0.92,
+     "high": 0.9694,
+     "kappa": 0.6864,
+     "kappa_low": 0.5241,
+     "kappa_high": 0.8217
+    },
+    "not_finer": {
+     "n": 296,
+     "share": 0.9595,
+     "low": 0.9375,
+     "high": 0.9787,
+     "kappa": 0.7476,
+     "kappa_low": 0.5819,
+     "kappa_high": 0.8686
+    },
+    "by_stratum": {
+     "fine": {
+      "n": 150,
+      "share": 0.9267,
+      "low": 0.8816,
+      "high": 0.965,
+      "kappa": 0.6305,
+      "kappa_low": 0.371,
+      "kappa_high": 0.8177
+     },
+     "coarse": {
+      "n": 150,
+      "share": 0.9667,
+      "low": 0.9363,
+      "high": 0.993,
+      "kappa": 0.7646,
+      "kappa_low": 0.5059,
+      "kappa_high": 0.9306
+     }
+    },
+    "weighted_agreement": 0.9356,
+    "by_relation": {
+     "same": {
+      "n": 100,
+      "share": 1.0,
+      "low": 1.0,
+      "high": 1.0
+     },
+     "coarser": {
+      "n": 166,
+      "share": 0.988,
+      "low": 0.9684,
+      "high": 1.0
+     },
+     "finer": {
+      "n": 4,
+      "share": 1.0,
+      "low": 1.0,
+      "high": 1.0
+     },
+     "wrong": {
+      "n": 30,
+      "share": 0.3333,
+      "low": 0.1765,
+      "high": 0.5172
+     }
+    }
+   },
+   "useful": {
+    "fine": {
+     "n": 150,
+     "share": 0.8067,
+     "low": 0.7313,
+     "high": 0.8741
+    },
+    "coarse": {
+     "n": 150,
+     "share": 0.0133,
+     "low": 0.0,
+     "high": 0.0317
+    },
+    "by_relation": {
+     "same": {
+      "n": 100,
+      "share": 1.0,
+      "low": 1.0,
+      "high": 1.0
+     },
+     "coarser": {
+      "n": 166,
+      "share": 0.0783,
+      "low": 0.0392,
+      "high": 0.1264
+     },
+     "finer": {
+      "n": 4,
+      "share": 1.0,
+      "low": 1.0,
+      "high": 1.0
+     },
+     "wrong": {
+      "n": 30,
+      "share": 0.2,
+      "low": 0.069,
+      "high": 0.3549
+     }
+    }
+   },
+   "self_agreement": {
+    "correct": {
+     "pairs": 30,
+     "same": 0.9667
+    },
+    "useful": {
+     "pairs": 30,
+     "same": 0.9667
+    }
+   }
+  },
+  "judge_b": {
+   "items": 300,
+   "correct": {
+    "all": {
+     "n": 300,
+     "share": 0.9467,
+     "low": 0.9195,
+     "high": 0.9692,
+     "kappa": 0.6864,
+     "kappa_low": 0.5214,
+     "kappa_high": 0.8187
+    },
+    "not_finer": {
+     "n": 296,
+     "share": 0.9561,
+     "low": 0.9336,
+     "high": 0.9759,
+     "kappa": 0.7219,
+     "kappa_low": 0.5668,
+     "kappa_high": 0.8524
+    },
+    "by_stratum": {
+     "fine": {
+      "n": 150,
+      "share": 0.9267,
+      "low": 0.8849,
+      "high": 0.9658,
+      "kappa": 0.6305,
+      "kappa_low": 0.4005,
+      "kappa_high": 0.8253
+     },
+     "coarse": {
+      "n": 150,
+      "share": 0.9667,
+      "low": 0.9362,
+      "high": 0.993,
+      "kappa": 0.7646,
+      "kappa_low": 0.4934,
+      "kappa_high": 0.9436
+     }
+    },
+    "weighted_agreement": 0.9356,
+    "by_relation": {
+     "same": {
+      "n": 100,
+      "share": 1.0,
+      "low": 1.0,
+      "high": 1.0
+     },
+     "coarser": {
+      "n": 166,
+      "share": 0.988,
+      "low": 0.9683,
+      "high": 1.0
+     },
+     "finer": {
+      "n": 4,
+      "share": 0.75,
+      "low": 0.0,
+      "high": 1.0
+     },
+     "wrong": {
+      "n": 30,
+      "share": 0.3667,
+      "low": 0.2069,
+      "high": 0.5357
+     }
+    }
+   },
+   "useful": {
+    "fine": {
+     "n": 150,
+     "share": 0.8,
+     "low": 0.7297,
+     "high": 0.8654
+    },
+    "coarse": {
+     "n": 150,
+     "share": 0.0133,
+     "low": 0.0,
+     "high": 0.0338
+    },
+    "by_relation": {
+     "same": {
+      "n": 100,
+      "share": 1.0,
+      "low": 1.0,
+      "high": 1.0
+     },
+     "coarser": {
+      "n": 166,
+      "share": 0.0663,
+      "low": 0.0299,
+      "high": 0.1084
+     },
+     "finer": {
+      "n": 4,
+      "share": 0.75,
+      "low": 0.0,
+      "high": 1.0
+     },
+     "wrong": {
+      "n": 30,
+      "share": 0.2667,
+      "low": 0.1379,
+      "high": 0.4075
+     }
+    }
+   },
+   "self_agreement": {
+    "correct": {
+     "pairs": 30,
+     "same": 1.0
+    },
+    "useful": {
+     "pairs": 30,
+     "same": 1.0
+    }
+   }
+  }
+ },
+ "between_passes": {
+  "correct": {
+   "n": 300,
+   "share": 0.98,
+   "low": 0.9639,
+   "high": 0.9935,
+   "kappa": 0.8528,
+   "kappa_low": 0.7047,
+   "kappa_high": 0.9547
+  },
+  "useful": {
+   "n": 300,
+   "share": 0.9833,
+   "low": 0.9692,
+   "high": 0.9964,
+   "kappa": 0.9655,
+   "kappa_low": 0.9356,
+   "kappa_high": 0.9926
+  }
+ }
+}

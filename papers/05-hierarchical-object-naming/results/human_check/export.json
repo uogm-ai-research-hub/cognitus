@@ -1,0 +1,66 @@
+{
+ "names": "<outputs>/final_e1_wsr.names.jsonl",
+ "method": "ours",
+ "seed": 0,
+ "pass_seeds": {
+  "judge_a": 1,
+  "judge_b": 2
+ },
+ "repeat_share": 0.1,
+ "batch_size": 100,
+ "tracks_named": 1216,
+ "population": {
+  "coarse": 270,
+  "fine": 946
+ },
+ "items": {
+  "fine": 150,
+  "coarse": 150
+ },
+ "relations": {
+  "same": 100,
+  "wrong": 30,
+  "coarser": 166,
+  "finer": 4
+ },
+ "batches": [
+  [
+   "judge_a_000",
+   83
+  ],
+  [
+   "judge_a_001",
+   83
+  ],
+  [
+   "judge_a_002",
+   82
+  ],
+  [
+   "judge_a_003",
+   82
+  ],
+  [
+   "judge_b_000",
+   83
+  ],
+  [
+   "judge_b_001",
+   83
+  ],
+  [
+   "judge_b_002",
+   82
+  ],
+  [
+   "judge_b_003",
+   82
+  ]
+ ],
+ "calls": {
+  "judge_a main": 300,
+  "judge_a repeat": 30,
+  "judge_b main": 300,
+  "judge_b repeat": 30
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "detector": {
+  "model": "models/yolo/yoloe-26s-seg-pf.pt",
+  "vocabulary": [
+   ""
+  ],
+  "confidence": 0.25,
+  "image_size": 640,
+  "device": "auto"
+ },
+ "relation_engine": "srm-v4",
+ "tracker": {
+  "min_hits": 3,
+  "max_age_s": 2.0
+ },
+ "profile": "scannet_structure",
+ "stride": 10,
+ "top": 5,
+ "ultralytics": "8.4.173",
+ "torch": "2.8.0+cu128",
+ "device": {
+  "test_scenes": "NVIDIA A40",
+  "calibration_scenes": "NVIDIA A100-SXM4-80GB"
+ }
+}

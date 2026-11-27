@@ -1,0 +1,300 @@
+{"item": "e001", "scene": "scene0500_00", "track": "scene0500_00/19", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e002", "scene": "scene0435_00", "track": "scene0435_00/13", "label": "door", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e003", "scene": "scene0496_00", "track": "scene0496_00/22", "label": "blackboard", "word": "blackboard", "sense": "blackboard.n.01", "stratum": "fine"}
+{"item": "e004", "scene": "scene0458_00", "track": "scene0458_00/30", "label": "trash can", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e005", "scene": "scene0412_00", "track": "scene0412_00/14", "label": "trash can", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e006", "scene": "scene0609_00", "track": "scene0609_00/1", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e007", "scene": "scene0697_00", "track": "scene0697_00/9", "label": "bed", "word": "bed", "sense": "bed.n.01", "stratum": "fine"}
+{"item": "e008", "scene": "scene0015_00", "track": "scene0015_00/33", "label": "table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e009", "scene": "scene0251_00", "track": "scene0251_00/7", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e010", "scene": "scene0249_00", "track": "scene0249_00/45", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e011", "scene": "scene0670_00", "track": "scene0670_00/27", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e012", "scene": "scene0651_00", "track": "scene0651_00/20", "label": "kitchen cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e013", "scene": "scene0231_00", "track": "scene0231_00/73", "label": "sink", "word": "sink", "sense": "sink.n.01", "stratum": "fine"}
+{"item": "e014", "scene": "scene0207_00", "track": "scene0207_00/27", "label": "plate", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e015", "scene": "scene0500_00", "track": "scene0500_00/44", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e016", "scene": "scene0019_00", "track": "scene0019_00/23", "label": "chair", "word": "seat", "sense": "seat.n.03", "stratum": "fine"}
+{"item": "e017", "scene": "scene0351_00", "track": "scene0351_00/2", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e018", "scene": "scene0231_00", "track": "scene0231_00/48", "label": "stove", "word": "oven", "sense": "oven.n.01", "stratum": "fine"}
+{"item": "e019", "scene": "scene0149_00", "track": "scene0149_00/15", "label": "water pitcher", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e020", "scene": "scene0277_00", "track": "scene0277_00/13", "label": "recycling bin", "word": "container", "sense": "container.n.01", "stratum": "fine"}
+{"item": "e021", "scene": "scene0651_00", "track": "scene0651_00/9", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e022", "scene": "scene0257_00", "track": "scene0257_00/27", "label": "fire extinguisher", "word": "extinguisher", "sense": "fire_extinguisher.n.01", "stratum": "fine"}
+{"item": "e023", "scene": "scene0222_00", "track": "scene0222_00/34", "label": "trash can", "word": "container", "sense": "container.n.01", "stratum": "fine"}
+{"item": "e024", "scene": "scene0699_00", "track": "scene0699_00/22", "label": "window", "word": "window", "sense": "window.n.01", "stratum": "fine"}
+{"item": "e025", "scene": "scene0580_00", "track": "scene0580_00/3", "label": "curtain", "word": "organism", "sense": "organism.n.01", "stratum": "coarse"}
+{"item": "e026", "scene": "scene0621_00", "track": "scene0621_00/29", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e027", "scene": "scene0441_00", "track": "scene0441_00/21", "label": "door", "word": "door", "sense": "door.n.01", "stratum": "fine"}
+{"item": "e028", "scene": "scene0496_00", "track": "scene0496_00/17", "label": "table", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e029", "scene": "scene0144_00", "track": "scene0144_00/16", "label": "printer", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e030", "scene": "scene0645_00", "track": "scene0645_00/3", "label": "backpack", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e031", "scene": "scene0474_00", "track": "scene0474_00/40", "label": "computer tower", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e032", "scene": "scene0207_00", "track": "scene0207_00/60", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e033", "scene": "scene0406_00", "track": "scene0406_00/5", "label": "bathtub", "word": "vessel", "sense": "vessel.n.03", "stratum": "coarse"}
+{"item": "e034", "scene": "scene0660_00", "track": "scene0660_00/8", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e035", "scene": "scene0378_00", "track": "scene0378_00/41", "label": "office chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e036", "scene": "scene0462_00", "track": "scene0462_00/9", "label": "printer", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e037", "scene": "scene0406_00", "track": "scene0406_00/8", "label": "picture", "word": "creation", "sense": "creation.n.02", "stratum": "coarse"}
+{"item": "e038", "scene": "scene0699_00", "track": "scene0699_00/0", "label": "nightstand", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e039", "scene": "scene0351_00", "track": "scene0351_00/18", "label": "keyboard", "word": "computer keyboard", "sense": "computer_keyboard.n.01", "stratum": "fine"}
+{"item": "e040", "scene": "scene0645_00", "track": "scene0645_00/64", "label": "pillow", "word": "pillow", "sense": "pillow.n.01", "stratum": "fine"}
+{"item": "e041", "scene": "scene0046_00", "track": "scene0046_00/36", "label": "towel", "word": "piece of cloth", "sense": "piece_of_cloth.n.01", "stratum": "coarse"}
+{"item": "e042", "scene": "scene0231_00", "track": "scene0231_00/67", "label": "kitchen cabinet", "word": "shelf", "sense": "shelf.n.01", "stratum": "fine"}
+{"item": "e043", "scene": "scene0015_00", "track": "scene0015_00/47", "label": "whiteboard", "word": "board", "sense": "board.n.03", "stratum": "fine"}
+{"item": "e044", "scene": "scene0704_00", "track": "scene0704_00/9", "label": "trash can", "word": "container", "sense": "container.n.01", "stratum": "fine"}
+{"item": "e045", "scene": "scene0621_00", "track": "scene0621_00/1", "label": "table", "word": "desk", "sense": "desk.n.01", "stratum": "fine"}
+{"item": "e046", "scene": "scene0608_00", "track": "scene0608_00/0", "label": "guitar", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e047", "scene": "scene0246_00", "track": "scene0246_00/28", "label": "shower curtain", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e048", "scene": "scene0217_00", "track": "scene0217_00/53", "label": "dresser", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e049", "scene": "scene0678_00", "track": "scene0678_00/9", "label": "clothes dryers", "word": "washing machine", "sense": "washer.n.03", "stratum": "fine"}
+{"item": "e050", "scene": "scene0678_00", "track": "scene0678_00/29", "label": "picture", "word": "creation", "sense": "creation.n.02", "stratum": "coarse"}
+{"item": "e051", "scene": "scene0343_00", "track": "scene0343_00/8", "label": "cart", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e052", "scene": "scene0088_00", "track": "scene0088_00/10", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e053", "scene": "scene0599_00", "track": "scene0599_00/6", "label": "door", "word": "door", "sense": "door.n.01", "stratum": "fine"}
+{"item": "e054", "scene": "scene0651_00", "track": "scene0651_00/3", "label": "kitchen cabinets", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e055", "scene": "scene0648_00", "track": "scene0648_00/17", "label": "bookshelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e056", "scene": "scene0257_00", "track": "scene0257_00/22", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e057", "scene": "scene0474_00", "track": "scene0474_00/10", "label": "monitor", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e058", "scene": "scene0558_00", "track": "scene0558_00/10", "label": "armchair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e059", "scene": "scene0423_00", "track": "scene0423_00/5", "label": "end table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e060", "scene": "scene0553_00", "track": "scene0553_00/11", "label": "door", "word": "structure", "sense": "structure.n.01", "stratum": "coarse"}
+{"item": "e061", "scene": "scene0665_00", "track": "scene0665_00/9", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e062", "scene": "scene0458_00", "track": "scene0458_00/27", "label": "box", "word": "container", "sense": "container.n.01", "stratum": "fine"}
+{"item": "e063", "scene": "scene0382_00", "track": "scene0382_00/1", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e064", "scene": "scene0011_00", "track": "scene0011_00/8", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e065", "scene": "scene0660_00", "track": "scene0660_00/2", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e066", "scene": "scene0599_00", "track": "scene0599_00/15", "label": "backpack", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e067", "scene": "scene0665_00", "track": "scene0665_00/8", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e068", "scene": "scene0351_00", "track": "scene0351_00/1", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e069", "scene": "scene0354_00", "track": "scene0354_00/1", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e070", "scene": "scene0704_00", "track": "scene0704_00/22", "label": "picture", "word": "picture frame", "sense": "picture_frame.n.01", "stratum": "fine"}
+{"item": "e071", "scene": "scene0231_00", "track": "scene0231_00/62", "label": "kitchen cabinets", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e072", "scene": "scene0665_00", "track": "scene0665_00/19", "label": "table", "word": "desk", "sense": "desk.n.01", "stratum": "fine"}
+{"item": "e073", "scene": "scene0663_00", "track": "scene0663_00/14", "label": "telephone", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e074", "scene": "scene0496_00", "track": "scene0496_00/12", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e075", "scene": "scene0357_00", "track": "scene0357_00/13", "label": "cabinet", "word": "structure", "sense": "structure.n.01", "stratum": "coarse"}
+{"item": "e076", "scene": "scene0621_00", "track": "scene0621_00/3", "label": "table", "word": "desk", "sense": "desk.n.01", "stratum": "fine"}
+{"item": "e077", "scene": "scene0389_00", "track": "scene0389_00/25", "label": "curtain", "word": "protective covering", "sense": "protective_covering.n.01", "stratum": "coarse"}
+{"item": "e078", "scene": "scene0575_00", "track": "scene0575_00/11", "label": "trash can", "word": "can", "sense": "can.n.01", "stratum": "fine"}
+{"item": "e079", "scene": "scene0700_00", "track": "scene0700_00/19", "label": "file cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e080", "scene": "scene0084_00", "track": "scene0084_00/33", "label": "radiator", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e081", "scene": "scene0084_00", "track": "scene0084_00/24", "label": "sink", "word": "sink", "sense": "sink.n.01", "stratum": "fine"}
+{"item": "e082", "scene": "scene0414_00", "track": "scene0414_00/9", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e083", "scene": "scene0011_00", "track": "scene0011_00/11", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e084", "scene": "scene0685_00", "track": "scene0685_00/17", "label": "box", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e085", "scene": "scene0430_00", "track": "scene0430_00/5", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e086", "scene": "scene0565_00", "track": "scene0565_00/24", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e087", "scene": "scene0435_00", "track": "scene0435_00/44", "label": "pillow", "word": "pillow", "sense": "pillow.n.01", "stratum": "fine"}
+{"item": "e088", "scene": "scene0300_00", "track": "scene0300_00/2", "label": "monitor", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e089", "scene": "scene0633_00", "track": "scene0633_00/28", "label": "picture", "word": "picture frame", "sense": "picture_frame.n.01", "stratum": "fine"}
+{"item": "e090", "scene": "scene0685_00", "track": "scene0685_00/16", "label": "box", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e091", "scene": "scene0441_00", "track": "scene0441_00/9", "label": "trash can", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e092", "scene": "scene0207_00", "track": "scene0207_00/10", "label": "chair", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e093", "scene": "scene0426_00", "track": "scene0426_00/8", "label": "dresser", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e094", "scene": "scene0599_00", "track": "scene0599_00/21", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e095", "scene": "scene0651_00", "track": "scene0651_00/5", "label": "kitchen cabinets", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e096", "scene": "scene0217_00", "track": "scene0217_00/37", "label": "bed", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e097", "scene": "scene0222_00", "track": "scene0222_00/18", "label": "nightstand", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e098", "scene": "scene0599_00", "track": "scene0599_00/25", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e099", "scene": "scene0606_00", "track": "scene0606_00/12", "label": "cabinets", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e100", "scene": "scene0426_00", "track": "scene0426_00/14", "label": "window", "word": "protective covering", "sense": "protective_covering.n.01", "stratum": "coarse"}
+{"item": "e101", "scene": "scene0081_00", "track": "scene0081_00/1", "label": "ottoman", "word": "seat", "sense": "seat.n.03", "stratum": "fine"}
+{"item": "e102", "scene": "scene0663_00", "track": "scene0663_00/1", "label": "door", "word": "structure", "sense": "structure.n.01", "stratum": "coarse"}
+{"item": "e103", "scene": "scene0664_00", "track": "scene0664_00/22", "label": "trash can", "word": "bin", "sense": "bin.n.01", "stratum": "fine"}
+{"item": "e104", "scene": "scene0196_00", "track": "scene0196_00/10", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e105", "scene": "scene0249_00", "track": "scene0249_00/41", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e106", "scene": "scene0046_00", "track": "scene0046_00/0", "label": "picture", "word": "creation", "sense": "creation.n.02", "stratum": "coarse"}
+{"item": "e107", "scene": "scene0645_00", "track": "scene0645_00/16", "label": "desk", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e108", "scene": "scene0670_00", "track": "scene0670_00/1", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e109", "scene": "scene0222_00", "track": "scene0222_00/20", "label": "pillow", "word": "pillow", "sense": "pillow.n.01", "stratum": "fine"}
+{"item": "e110", "scene": "scene0423_00", "track": "scene0423_00/3", "label": "armchair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e111", "scene": "scene0580_00", "track": "scene0580_00/17", "label": "pillow", "word": "pillow", "sense": "pillow.n.01", "stratum": "fine"}
+{"item": "e112", "scene": "scene0222_00", "track": "scene0222_00/0", "label": "bed", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e113", "scene": "scene0607_00", "track": "scene0607_00/6", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e114", "scene": "scene0565_00", "track": "scene0565_00/12", "label": "desk", "word": "desk", "sense": "desk.n.01", "stratum": "fine"}
+{"item": "e115", "scene": "scene0088_00", "track": "scene0088_00/5", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e116", "scene": "scene0670_00", "track": "scene0670_00/14", "label": "towel", "word": "piece of cloth", "sense": "piece_of_cloth.n.01", "stratum": "coarse"}
+{"item": "e117", "scene": "scene0490_00", "track": "scene0490_00/4", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e118", "scene": "scene0696_00", "track": "scene0696_00/9", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e119", "scene": "scene0231_00", "track": "scene0231_00/84", "label": "shelf", "word": "shelf", "sense": "shelf.n.01", "stratum": "fine"}
+{"item": "e120", "scene": "scene0663_00", "track": "scene0663_00/0", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e121", "scene": "scene0699_00", "track": "scene0699_00/27", "label": "backpack", "word": "container", "sense": "container.n.01", "stratum": "fine"}
+{"item": "e122", "scene": "scene0046_00", "track": "scene0046_00/1", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e123", "scene": "scene0196_00", "track": "scene0196_00/31", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e124", "scene": "scene0249_00", "track": "scene0249_00/7", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e125", "scene": "scene0343_00", "track": "scene0343_00/17", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e126", "scene": "scene0697_00", "track": "scene0697_00/10", "label": "dresser", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e127", "scene": "scene0665_00", "track": "scene0665_00/5", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e128", "scene": "scene0593_00", "track": "scene0593_00/19", "label": "mailboxes", "word": "window screen", "sense": "window_screen.n.01", "stratum": "fine"}
+{"item": "e129", "scene": "scene0077_00", "track": "scene0077_00/6", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e130", "scene": "scene0300_00", "track": "scene0300_00/19", "label": "trash can", "word": "can", "sense": "can.n.01", "stratum": "fine"}
+{"item": "e131", "scene": "scene0568_00", "track": "scene0568_00/19", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e132", "scene": "scene0389_00", "track": "scene0389_00/26", "label": "radiator", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e133", "scene": "scene0088_00", "track": "scene0088_00/20", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e134", "scene": "scene0144_00", "track": "scene0144_00/6", "label": "shelf", "word": "shelf", "sense": "shelf.n.01", "stratum": "fine"}
+{"item": "e135", "scene": "scene0700_00", "track": "scene0700_00/31", "label": "radiator", "word": "device", "sense": "device.n.01", "stratum": "fine"}
+{"item": "e136", "scene": "scene0663_00", "track": "scene0663_00/6", "label": "office chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e137", "scene": "scene0568_00", "track": "scene0568_00/1", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e138", "scene": "scene0207_00", "track": "scene0207_00/66", "label": "bottle", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e139", "scene": "scene0246_00", "track": "scene0246_00/10", "label": "dresser", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e140", "scene": "scene0593_00", "track": "scene0593_00/22", "label": "printer", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e141", "scene": "scene0696_00", "track": "scene0696_00/1", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e142", "scene": "scene0670_00", "track": "scene0670_00/32", "label": "refrigerator", "word": "refrigerator", "sense": "refrigerator.n.01", "stratum": "fine"}
+{"item": "e143", "scene": "scene0664_00", "track": "scene0664_00/8", "label": "door", "word": "door", "sense": "door.n.01", "stratum": "fine"}
+{"item": "e144", "scene": "scene0088_00", "track": "scene0088_00/3", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e145", "scene": "scene0249_00", "track": "scene0249_00/38", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e146", "scene": "scene0019_00", "track": "scene0019_00/0", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e147", "scene": "scene0458_00", "track": "scene0458_00/18", "label": "bottle", "word": "matter", "sense": "matter.n.03", "stratum": "coarse"}
+{"item": "e148", "scene": "scene0426_00", "track": "scene0426_00/38", "label": "monitor", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e149", "scene": "scene0550_00", "track": "scene0550_00/10", "label": "radiator", "word": "device", "sense": "device.n.01", "stratum": "fine"}
+{"item": "e150", "scene": "scene0500_00", "track": "scene0500_00/0", "label": "blackboard", "word": "sheet", "sense": "sheet.n.06", "stratum": "coarse"}
+{"item": "e151", "scene": "scene0427_00", "track": "scene0427_00/8", "label": "door", "word": "structure", "sense": "structure.n.01", "stratum": "coarse"}
+{"item": "e152", "scene": "scene0355_00", "track": "scene0355_00/3", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e153", "scene": "scene0575_00", "track": "scene0575_00/8", "label": "office chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e154", "scene": "scene0559_00", "track": "scene0559_00/3", "label": "couch", "word": "couch", "sense": "sofa.n.01", "stratum": "fine"}
+{"item": "e155", "scene": "scene0430_00", "track": "scene0430_00/9", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e156", "scene": "scene0196_00", "track": "scene0196_00/3", "label": "table", "word": "table", "sense": "table.n.02", "stratum": "fine"}
+{"item": "e157", "scene": "scene0699_00", "track": "scene0699_00/12", "label": "bed", "word": "bed", "sense": "bed.n.01", "stratum": "fine"}
+{"item": "e158", "scene": "scene0651_00", "track": "scene0651_00/4", "label": "kitchen cabinets", "word": "cabinet", "sense": "cabinet.n.01", "stratum": "fine"}
+{"item": "e159", "scene": "scene0580_00", "track": "scene0580_00/22", "label": "mirror", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e160", "scene": "scene0432_00", "track": "scene0432_00/2", "label": "sofa chair", "word": "seat", "sense": "seat.n.03", "stratum": "fine"}
+{"item": "e161", "scene": "scene0700_00", "track": "scene0700_00/7", "label": "bookshelf", "word": "structure", "sense": "structure.n.01", "stratum": "coarse"}
+{"item": "e162", "scene": "scene0553_00", "track": "scene0553_00/1", "label": "backpack", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e163", "scene": "scene0015_00", "track": "scene0015_00/16", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e164", "scene": "scene0231_00", "track": "scene0231_00/77", "label": "kitchen cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e165", "scene": "scene0648_00", "track": "scene0648_00/24", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e166", "scene": "scene0580_00", "track": "scene0580_00/4", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e167", "scene": "scene0187_00", "track": "scene0187_00/10", "label": "coffee table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e168", "scene": "scene0651_00", "track": "scene0651_00/8", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e169", "scene": "scene0378_00", "track": "scene0378_00/1", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e170", "scene": "scene0518_00", "track": "scene0518_00/1", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e171", "scene": "scene0196_00", "track": "scene0196_00/8", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e172", "scene": "scene0088_00", "track": "scene0088_00/1", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e173", "scene": "scene0608_00", "track": "scene0608_00/2", "label": "table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e174", "scene": "scene0608_00", "track": "scene0608_00/8", "label": "ottoman", "word": "container", "sense": "container.n.01", "stratum": "fine"}
+{"item": "e175", "scene": "scene0490_00", "track": "scene0490_00/3", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e176", "scene": "scene0695_00", "track": "scene0695_00/16", "label": "trash can", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e177", "scene": "scene0354_00", "track": "scene0354_00/7", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e178", "scene": "scene0518_00", "track": "scene0518_00/10", "label": "pillow", "word": "pillow", "sense": "pillow.n.01", "stratum": "fine"}
+{"item": "e179", "scene": "scene0300_00", "track": "scene0300_00/1", "label": "monitor", "word": "monitor", "sense": "monitor.n.04", "stratum": "fine"}
+{"item": "e180", "scene": "scene0081_00", "track": "scene0081_00/2", "label": "ottoman", "word": "seat", "sense": "seat.n.03", "stratum": "fine"}
+{"item": "e181", "scene": "scene0553_00", "track": "scene0553_00/3", "label": "sink", "word": "sink", "sense": "sink.n.01", "stratum": "fine"}
+{"item": "e182", "scene": "scene0593_00", "track": "scene0593_00/24", "label": "couch", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e183", "scene": "scene0222_00", "track": "scene0222_00/9", "label": "fan", "word": "fan", "sense": "fan.n.01", "stratum": "fine"}
+{"item": "e184", "scene": "scene0500_00", "track": "scene0500_00/12", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e185", "scene": "scene0665_00", "track": "scene0665_00/6", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e186", "scene": "scene0357_00", "track": "scene0357_00/10", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e187", "scene": "scene0568_00", "track": "scene0568_00/16", "label": "picture", "word": "picture", "sense": "picture.n.01", "stratum": "fine"}
+{"item": "e188", "scene": "scene0316_00", "track": "scene0316_00/3", "label": "ottoman", "word": "seat", "sense": "seat.n.03", "stratum": "fine"}
+{"item": "e189", "scene": "scene0427_00", "track": "scene0427_00/0", "label": "trash can", "word": "container", "sense": "container.n.01", "stratum": "fine"}
+{"item": "e190", "scene": "scene0222_00", "track": "scene0222_00/11", "label": "shoes", "word": "animal", "sense": "animal.n.01", "stratum": "coarse"}
+{"item": "e191", "scene": "scene0695_00", "track": "scene0695_00/6", "label": "lamp", "word": "lamp", "sense": "lamp.n.02", "stratum": "fine"}
+{"item": "e192", "scene": "scene0414_00", "track": "scene0414_00/33", "label": "backpack", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e193", "scene": "scene0633_00", "track": "scene0633_00/22", "label": "curtain", "word": "curtain", "sense": "curtain.n.01", "stratum": "fine"}
+{"item": "e194", "scene": "scene0100_00", "track": "scene0100_00/2", "label": "sink", "word": "sink", "sense": "sink.n.01", "stratum": "fine"}
+{"item": "e195", "scene": "scene0606_00", "track": "scene0606_00/18", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e196", "scene": "scene0300_00", "track": "scene0300_00/11", "label": "window", "word": "sheet", "sense": "sheet.n.06", "stratum": "coarse"}
+{"item": "e197", "scene": "scene0304_00", "track": "scene0304_00/9", "label": "cabinet", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e198", "scene": "scene0217_00", "track": "scene0217_00/43", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e199", "scene": "scene0609_00", "track": "scene0609_00/2", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e200", "scene": "scene0696_00", "track": "scene0696_00/5", "label": "monitor", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e201", "scene": "scene0490_00", "track": "scene0490_00/16", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e202", "scene": "scene0423_00", "track": "scene0423_00/2", "label": "armchair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e203", "scene": "scene0494_00", "track": "scene0494_00/11", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e204", "scene": "scene0430_00", "track": "scene0430_00/1", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e205", "scene": "scene0015_00", "track": "scene0015_00/49", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e206", "scene": "scene0015_00", "track": "scene0015_00/25", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e207", "scene": "scene0474_00", "track": "scene0474_00/29", "label": "monitor", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e208", "scene": "scene0088_00", "track": "scene0088_00/9", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e209", "scene": "scene0077_00", "track": "scene0077_00/13", "label": "trash can", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e210", "scene": "scene0300_00", "track": "scene0300_00/5", "label": "table", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e211", "scene": "scene0607_00", "track": "scene0607_00/10", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e212", "scene": "scene0088_00", "track": "scene0088_00/32", "label": "trash can", "word": "can", "sense": "can.n.01", "stratum": "fine"}
+{"item": "e213", "scene": "scene0458_00", "track": "scene0458_00/13", "label": "sink", "word": "sink", "sense": "sink.n.01", "stratum": "fine"}
+{"item": "e214", "scene": "scene0496_00", "track": "scene0496_00/3", "label": "chair", "word": "seat", "sense": "seat.n.03", "stratum": "fine"}
+{"item": "e215", "scene": "scene0355_00", "track": "scene0355_00/16", "label": "table", "word": "table", "sense": "table.n.02", "stratum": "fine"}
+{"item": "e216", "scene": "scene0084_00", "track": "scene0084_00/37", "label": "window", "word": "window", "sense": "window.n.01", "stratum": "fine"}
+{"item": "e217", "scene": "scene0652_00", "track": "scene0652_00/1", "label": "couch", "word": "hassock", "sense": "ottoman.n.03", "stratum": "fine"}
+{"item": "e218", "scene": "scene0354_00", "track": "scene0354_00/6", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e219", "scene": "scene0606_00", "track": "scene0606_00/28", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e220", "scene": "scene0535_00", "track": "scene0535_00/30", "label": "box", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e221", "scene": "scene0251_00", "track": "scene0251_00/8", "label": "trash can", "word": "bin", "sense": "bin.n.01", "stratum": "fine"}
+{"item": "e222", "scene": "scene0599_00", "track": "scene0599_00/19", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e223", "scene": "scene0500_00", "track": "scene0500_00/48", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e224", "scene": "scene0412_00", "track": "scene0412_00/4", "label": "table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e225", "scene": "scene0633_00", "track": "scene0633_00/5", "label": "lamp", "word": "lamp", "sense": "lamp.n.02", "stratum": "fine"}
+{"item": "e226", "scene": "scene0704_00", "track": "scene0704_00/5", "label": "cabinets", "word": "shelf", "sense": "shelf.n.01", "stratum": "fine"}
+{"item": "e227", "scene": "scene0356_00", "track": "scene0356_00/22", "label": "telephone", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e228", "scene": "scene0222_00", "track": "scene0222_00/6", "label": "chair", "word": "seat", "sense": "seat.n.03", "stratum": "fine"}
+{"item": "e229", "scene": "scene0593_00", "track": "scene0593_00/12", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e230", "scene": "scene0593_00", "track": "scene0593_00/25", "label": "trash can", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e231", "scene": "scene0621_00", "track": "scene0621_00/25", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e232", "scene": "scene0063_00", "track": "scene0063_00/10", "label": "kitchen cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e233", "scene": "scene0593_00", "track": "scene0593_00/15", "label": "table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e234", "scene": "scene0684_00", "track": "scene0684_00/15", "label": "telephone", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e235", "scene": "scene0144_00", "track": "scene0144_00/30", "label": "box", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e236", "scene": "scene0064_00", "track": "scene0064_00/3", "label": "coffee table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e237", "scene": "scene0249_00", "track": "scene0249_00/30", "label": "trash can", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e238", "scene": "scene0426_00", "track": "scene0426_00/25", "label": "box", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e239", "scene": "scene0222_00", "track": "scene0222_00/3", "label": "door", "word": "area", "sense": "area.n.05", "stratum": "coarse"}
+{"item": "e240", "scene": "scene0575_00", "track": "scene0575_00/4", "label": "office chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e241", "scene": "scene0222_00", "track": "scene0222_00/42", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e242", "scene": "scene0355_00", "track": "scene0355_00/5", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e243", "scene": "scene0462_00", "track": "scene0462_00/16", "label": "door", "word": "structure", "sense": "structure.n.01", "stratum": "coarse"}
+{"item": "e244", "scene": "scene0663_00", "track": "scene0663_00/9", "label": "keyboard", "word": "computer keyboard", "sense": "computer_keyboard.n.01", "stratum": "fine"}
+{"item": "e245", "scene": "scene0663_00", "track": "scene0663_00/11", "label": "monitor", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e246", "scene": "scene0046_00", "track": "scene0046_00/19", "label": "table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e247", "scene": "scene0500_00", "track": "scene0500_00/43", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e248", "scene": "scene0664_00", "track": "scene0664_00/20", "label": "picture", "word": "creation", "sense": "creation.n.02", "stratum": "coarse"}
+{"item": "e249", "scene": "scene0660_00", "track": "scene0660_00/7", "label": "table", "word": "desk", "sense": "desk.n.01", "stratum": "fine"}
+{"item": "e250", "scene": "scene0435_00", "track": "scene0435_00/10", "label": "bed", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e251", "scene": "scene0695_00", "track": "scene0695_00/7", "label": "bed", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e252", "scene": "scene0355_00", "track": "scene0355_00/4", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e253", "scene": "scene0490_00", "track": "scene0490_00/1", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e254", "scene": "scene0221_00", "track": "scene0221_00/6", "label": "table", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e255", "scene": "scene0665_00", "track": "scene0665_00/13", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e256", "scene": "scene0568_00", "track": "scene0568_00/20", "label": "shelf", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e257", "scene": "scene0599_00", "track": "scene0599_00/20", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e258", "scene": "scene0670_00", "track": "scene0670_00/31", "label": "kitchen cabinet", "word": "shelf", "sense": "shelf.n.01", "stratum": "fine"}
+{"item": "e259", "scene": "scene0645_00", "track": "scene0645_00/33", "label": "lamp", "word": "lamp", "sense": "lamp.n.02", "stratum": "fine"}
+{"item": "e260", "scene": "scene0664_00", "track": "scene0664_00/13", "label": "bathtub", "word": "vessel", "sense": "vessel.n.03", "stratum": "coarse"}
+{"item": "e261", "scene": "scene0249_00", "track": "scene0249_00/13", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e262", "scene": "scene0670_00", "track": "scene0670_00/13", "label": "towel", "word": "towel", "sense": "towel.n.01", "stratum": "fine"}
+{"item": "e263", "scene": "scene0144_00", "track": "scene0144_00/0", "label": "bed", "word": "bed", "sense": "bed.n.01", "stratum": "fine"}
+{"item": "e264", "scene": "scene0670_00", "track": "scene0670_00/33", "label": "picture", "word": "creation", "sense": "creation.n.02", "stratum": "coarse"}
+{"item": "e265", "scene": "scene0207_00", "track": "scene0207_00/65", "label": "bathtub", "word": "vessel", "sense": "vessel.n.03", "stratum": "coarse"}
+{"item": "e266", "scene": "scene0695_00", "track": "scene0695_00/0", "label": "box", "word": "box", "sense": "box.n.01", "stratum": "fine"}
+{"item": "e267", "scene": "scene0565_00", "track": "scene0565_00/1", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e268", "scene": "scene0580_00", "track": "scene0580_00/8", "label": "pillow", "word": "pillow", "sense": "pillow.n.01", "stratum": "fine"}
+{"item": "e269", "scene": "scene0696_00", "track": "scene0696_00/21", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e270", "scene": "scene0231_00", "track": "scene0231_00/47", "label": "kitchen counter", "word": "counter", "sense": "counter.n.01", "stratum": "fine"}
+{"item": "e271", "scene": "scene0670_00", "track": "scene0670_00/35", "label": "picture", "word": "picture frame", "sense": "picture_frame.n.01", "stratum": "fine"}
+{"item": "e272", "scene": "scene0559_00", "track": "scene0559_00/14", "label": "couch", "word": "couch", "sense": "sofa.n.01", "stratum": "fine"}
+{"item": "e273", "scene": "scene0435_00", "track": "scene0435_00/7", "label": "sofa chair", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e274", "scene": "scene0689_00", "track": "scene0689_00/9", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e275", "scene": "scene0670_00", "track": "scene0670_00/29", "label": "kitchen cabinets", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e276", "scene": "scene0011_00", "track": "scene0011_00/1", "label": "kitchen cabinets", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e277", "scene": "scene0583_00", "track": "scene0583_00/27", "label": "shower curtain", "word": "shower curtain", "sense": "shower_curtain.n.01", "stratum": "fine"}
+{"item": "e278", "scene": "scene0414_00", "track": "scene0414_00/16", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e279", "scene": "scene0426_00", "track": "scene0426_00/16", "label": "monitor", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e280", "scene": "scene0565_00", "track": "scene0565_00/5", "label": "monitor", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e281", "scene": "scene0231_00", "track": "scene0231_00/4", "label": "desk", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e282", "scene": "scene0500_00", "track": "scene0500_00/3", "label": "chair", "word": "chair", "sense": "chair.n.01", "stratum": "fine"}
+{"item": "e283", "scene": "scene0606_00", "track": "scene0606_00/23", "label": "sofa chair", "word": "couch", "sense": "sofa.n.01", "stratum": "fine"}
+{"item": "e284", "scene": "scene0378_00", "track": "scene0378_00/33", "label": "papers", "word": "stack", "sense": "stack.n.01", "stratum": "fine"}
+{"item": "e285", "scene": "scene0678_00", "track": "scene0678_00/4", "label": "laundry basket", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e286", "scene": "scene0187_00", "track": "scene0187_00/4", "label": "backpack", "word": "container", "sense": "container.n.01", "stratum": "fine"}
+{"item": "e287", "scene": "scene0423_00", "track": "scene0423_00/4", "label": "armchair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e288", "scene": "scene0663_00", "track": "scene0663_00/8", "label": "cabinet", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e289", "scene": "scene0593_00", "track": "scene0593_00/18", "label": "cabinet", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e290", "scene": "scene0474_00", "track": "scene0474_00/15", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e291", "scene": "scene0648_00", "track": "scene0648_00/45", "label": "pillow", "word": "placental", "sense": "placental.n.01", "stratum": "coarse"}
+{"item": "e292", "scene": "scene0607_00", "track": "scene0607_00/3", "label": "refrigerator", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e293", "scene": "scene0196_00", "track": "scene0196_00/22", "label": "trash can", "word": "can", "sense": "can.n.01", "stratum": "fine"}
+{"item": "e294", "scene": "scene0678_00", "track": "scene0678_00/10", "label": "washing machines", "word": "cabinet", "sense": "cabinet.n.01", "stratum": "fine"}
+{"item": "e295", "scene": "scene0426_00", "track": "scene0426_00/26", "label": "box", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e296", "scene": "scene0609_00", "track": "scene0609_00/3", "label": "chair", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e297", "scene": "scene0187_00", "track": "scene0187_00/5", "label": "seat", "word": "instrumentality", "sense": "instrumentality.n.03", "stratum": "coarse"}
+{"item": "e298", "scene": "scene0550_00", "track": "scene0550_00/4", "label": "door", "word": "structure", "sense": "structure.n.01", "stratum": "coarse"}
+{"item": "e299", "scene": "scene0249_00", "track": "scene0249_00/24", "label": "table", "word": "furniture", "sense": "furniture.n.01", "stratum": "fine"}
+{"item": "e300", "scene": "scene0633_00", "track": "scene0633_00/1", "label": "picture", "word": "picture", "sense": "picture.n.01", "stratum": "fine"}
