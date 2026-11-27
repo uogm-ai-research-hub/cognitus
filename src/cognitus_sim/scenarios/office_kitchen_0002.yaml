@@ -1,0 +1,14 @@
+# Office kitchen, NYU Depth V2 raw: a table with chairs, a refrigerator, a sink
+# and countertop appliances, filmed while walking around the table.
+# Question times come from a perception pass over the sequence, so each object
+# asked about is in view (or was just seen) when the question is asked.
+scene: office_kitchen_0002
+title: Office kitchen
+sequence: data/sequences_full/office_kitchen_0002
+source_zip: office_kitchens.zip   # NYU Depth V2 raw archive the scene is read from
+playback_rate: 0.25
+questions:
+  - {t: 28, text: "Is there a trash can in here?"}                            # locate
+  - {t: 66, text: "What is next to the toaster?"}                             # relate
+  - {t: 110, text: "Which is closer to you, the chair or the refrigerator?"}   # compare depths
+  - {t: 140, text: "Is there a laptop here?"}                                  # absent: should say no

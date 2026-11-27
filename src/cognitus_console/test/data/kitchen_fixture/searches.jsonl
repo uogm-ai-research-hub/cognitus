@@ -1,0 +1,2 @@
+{"t":6.7,"queries":["bowl"],"frames_searched":12,"elapsed_s":0.5,"found":[{"query":"bowl","label":"bowl","confidence":0.61,"bbox":[495.0,272.0,578.0,310.0],"captured":4.2,"distance":1.46,"position":[0.597,0.108,1.461],"bearing_deg":22.2,"relations":[["on","countertop"]]}],"similar":[]}
+{"t":12.6,"queries":["kettle"],"frames_searched":14,"elapsed_s":0.4,"found":[],"similar":[]}

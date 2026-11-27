@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>cognitus_perception</name>
+  <version>4.0.0</version>
+  <description>Depth-aware perception: RGB-D frames to typed, tracked scene graphs</description>
+  <maintainer email="erhanarslan.cse@gmail.com">Erhan Arslan</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>builtin_interfaces</exec_depend>
+  <exec_depend>message_filters</exec_depend>
+  <exec_depend>cognitus_msgs</exec_depend>
+  <exec_depend>cognitus_spatial</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <!-- registration_node reads the ORBBEC driver's factory extrinsics (vendor workspace on the LIMO Pro) -->
+  <exec_depend>orbbec_camera_msgs</exec_depend>
+
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,11 @@
+# Cafe counter, NYU Depth V2 raw: espresso bar, cups, plants, a sink and staff.
+scene: cafe_0001c
+title: Cafe counter
+sequence: data/sequences_full/cafe_0001c
+source_zip: cafe.zip   # NYU Depth V2 raw archive the scene is read from
+playback_rate: 0.25
+questions:
+  - {t: 22, text: "Is there a cup here?"}                           # locate
+  - {t: 48, text: "Is there a trash can?"}                          # locate
+  - {t: 74, text: "What is next to the potted plant?"}              # relate
+  - {t: 100, text: "Do you see a coffee machine?"}                   # locate, out of depth range

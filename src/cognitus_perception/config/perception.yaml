@@ -1,0 +1,47 @@
+# Depth-aware perception node.
+perception:
+  ros__parameters:
+    input: camera                 # what perception reads at start; /cognitus/input/select switches at run time
+    camera:                       # the robot's ORBBEC Dabai
+      color_topic: /camera/color/image_raw
+      depth_topic: /camera/depth/image_raw
+      camera_info_topic: /camera/color/camera_info
+      spatial_profile: ""         # calibrated thresholds + sensor range (cognitus_spatial/profiles.py); empty =
+                                  # the profile hardware discovery chose (/cognitus/platform), else limo_dabai
+      mount_file: ""              # the mount measured from the floor (pitch, roll, height, noise law); empty =
+                                  # measured at every start; the launch keeps it under data_dir
+    dataset:                      # recorded NYU Depth V2 raw scenes from cognitus_sim's dataset player
+      color_topic: /cognitus/dataset/color/image_raw
+      depth_topic: /cognitus/dataset/depth/image_raw
+      camera_info_topic: /cognitus/dataset/color/camera_info
+      spatial_profile: nyu_kinect
+    depth_scale: 0.001            # 16UC1 depth images carry millimetres
+    sync_slop_s: 0.04             # max stamp difference of a colour/depth pair
+    cpu_threads: 0                # PyTorch CPU threads (0 = default); set in sim so the LLM keeps cores
+    max_rate_hz: 0.0              # processed frames per second cap (0 = unlimited); 5 is plenty for speech
+    publish_debug_image: false
+
+    detector:
+      model: /models/yolo/yoloe-26s-seg-pf.pt  # prompt-free YOLOE: instance masks for 4,585 names, no word list;
+                                               # its TensorRT engine (<stem>_fp16.engine) is used when it exists
+      vocabulary: [""]            # word list of a text-prompt model (srm-v1/v2 baselines); ignored by prompt-free
+                                  # models; empty = cognitus_spatial.INDOOR_VOCABULARY
+      confidence: 0.25
+      image_size: 640
+      device: auto
+
+    colour_names: /models/colour_names/w2c.txt   # the colour-name table (van de Weijer et al.): an object's basic
+                                                 # colour terms over its mask; missing = colours never read
+    relation_engine: srm-v4       # srm-v4 (physical, default) | srm-v3 (frozen baseline) | srm-v2 | srm-v1; see engines.py
+    naming_engine: naming-v2      # naming-v2 (hierarchical naming, default) | naming-v1 (label vote); see tracking.py
+
+    tracker:
+      min_hits: 3
+      max_age_s: 2.0
+
+    search:
+      text_encoder: /models/yolo/mobileclip_blt.ts   # YOLOE's MobileCLIP: asked names -> the detector's labels
+      name_index: /models/yolo/name_index    # cached embeddings of the labels and reference names (installer)
+      encoder_idle_s: 30.0        # a preloaded encoder is released when no search follows in this time
+      buffer_s: 20.0              # keyframes kept for searches
+      every_s: 0.7

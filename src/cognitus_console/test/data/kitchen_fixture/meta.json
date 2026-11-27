@@ -1,0 +1,29 @@
+{
+ "scene": "kitchen_0010",
+ "title": "Kitchen",
+ "sequence": "sequence",
+ "playback_rate": 0.5,
+ "source": "fixture",
+ "llm": "qwen2.5:1.5b",
+ "detector": "yoloe-11s-seg-pf",
+ "relation_engine": "srm-v3",
+ "camera_matrix": [
+  [
+   518.8579011745019,
+   0.0,
+   324.58244941119034
+  ],
+  [
+   0.0,
+   519.4696111212749,
+   252.73616633400465
+  ],
+  [
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "sensor": "Microsoft Kinect v1",
+ "duration_s": 14.0
+}

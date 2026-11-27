@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fast DDS transport for COGNITUS on the robot (scripts/run_stack.sh) and in the
+     simulation container (docker-compose.yml).  The camera pair (colour 0.9 MB
+     plus depth 0.6 MB) goes from the camera registration or the dataset player to
+     perception, the Console and the recorder, each in its own process.  It is
+     larger than Fast DDS's default shared-memory segment, so with the default
+     transports frames fall back to fragmented UDP and most of them are lost.
+     A 32 MB segment carries every frame through shared memory; UDP keeps large
+     socket buffers (net.core.rmem_max / wmem_max are raised by install.sh) for
+     anything that still goes over it.  UDP stays on the robot (127.0.0.1): no
+     machine on the network reaches the robot's topics, the base's velocity input
+     among them, and a simulation on the same network cannot cross-talk with it;
+     nothing of the stack talks ROS between machines (the Console is HTTP).
+     scripts/run_stack.sh also sets ROS_LOCALHOST_ONLY=1, which the ROS command
+     line on the robot needs too to see the stack. -->
+<profiles xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+  <transport_descriptors>
+    <transport_descriptor>
+      <transport_id>shm_frames</transport_id>
+      <type>SHM</type>
+      <segment_size>33554432</segment_size>
+    </transport_descriptor>
+    <transport_descriptor>
+      <transport_id>udp_frames</transport_id>
+      <type>UDPv4</type>
+      <interfaceWhiteList>
+        <address>127.0.0.1</address>
+      </interfaceWhiteList>
+      <sendBufferSize>4194304</sendBufferSize>
+      <receiveBufferSize>4194304</receiveBufferSize>
+    </transport_descriptor>
+  </transport_descriptors>
+  <participant profile_name="cognitus" is_default_profile="true">
+    <rtps>
+      <userTransports>
+        <transport_id>shm_frames</transport_id>
+        <transport_id>udp_frames</transport_id>
+      </userTransports>
+      <useBuiltinTransports>false</useBuiltinTransports>
+    </rtps>
+  </participant>
+</profiles>

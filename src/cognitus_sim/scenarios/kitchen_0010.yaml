@@ -1,0 +1,11 @@
+# Home kitchen, NYU Depth V2 raw: microwave, oven, sink, coffee machine and a
+# kettle on the counter.  Question times follow tools/studio/probe_scene.py output.
+scene: kitchen_0010
+title: Home kitchen
+sequence: data/sequences_full/kitchen_0010
+source_zip: kitchens_part1.zip   # NYU Depth V2 raw archive the scene is read from
+playback_rate: 0.25
+questions:
+  - {t: 28, text: "Is there a coffee machine?"}                     # locate
+  - {t: 60, text: "What is next to the microwave?"}                 # relate
+  - {t: 100, text: "Where did you see the coffee machine?"}          # recall from episodic memory

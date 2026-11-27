@@ -1,0 +1,4 @@
+# COGNITUS: the robot's user switches the robot screen between the Console kiosk and the desktop without a password
+# (scripts/screen.sh, used by the Console's Desktop button and the desktop's COGNITUS Console launcher), and nothing
+# else.  Installed into /etc/sudoers.d/ by scripts/install.sh, which replaces @USER@.
+@USER@ ALL=(root) NOPASSWD: /usr/bin/systemctl start gdm.service, /usr/bin/systemctl start cognitus-kiosk.service

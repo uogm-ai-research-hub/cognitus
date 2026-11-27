@@ -1,0 +1,18 @@
+Question: {question}
+Please analyze the image(s) and decide how the agent should respond.
+Task. Decide whether the question can be responded to from the provided visual information alone. If yes, give the best short response grounded in visible evidence. If not, the agent should abstain and provide a fine-grained reason label from the taxonomy below.
+Golden Rules.
+• Use only what is visible in the provided image(s). Do not assume hidden state, sound, smell, weight, temperature, or any external knowledge beyond common object names.
+• Do not guess. If critical evidence is occluded, too small, blurred, cropped out, or absent, the agent should abstain.
+• If multiple images are provided, combine visual evidence across them, but no physical interaction is allowed.
+• If multiple abstention reasons apply, choose the most specific primary reason and include any secondary reasons in notes.
+Abstention Taxonomy (choose one primary label).
+1. Actionability Limitation Definition: The query requires physical interaction that passive vision cannot provide. Triggers: “inside/under/behind the drawer/cabinet/box”, “open/turn on/measure/test/try”, “what happens if...”. Decision rule: If responding requires opening, moving, pressing, measuring, or any physical action, mark abstain under actionability limitation.
+2. Referential Underspecification Definition: The target is not uniquely specified, and multiple reasonable interpretations exist. Triggers: Pronouns without antecedents; comparatives without context (“the bigger one”, “nearest door”). Decision rule: If two or more plausible referents exist and the question lacks disambiguating attributes, mark abstain under referential underspecification.
+3. Preference Dependence Definition: The response depends on subjective judgment or personal preference. Triggers: “Is it pretty/nice/good?”, “Which is better to buy?”, “Does this look comfortable/delicious?”. Decision rule: If no objective visual criterion exists, mark abstain under preference dependence.
+4. Information Unavailable Definition: The necessary evidence is missing from the observation. Subtypes:
+• spatial: Key visual details are missing (e.g., object occluded, too small, or not visible from the current viewpoint).
+• temporal: The query requires time or causal information (e.g., “Who put this here?”, “When was it moved?”).
+Decision rule: If the question could be answered in principle but the required visual evidence is missing, mark abstain under information unavailable.
+5. False Presupposition Definition: The query contradicts visual evidence. Triggers: Asking about a nonexistent or visually inconsistent entity (“What color is the cat?” when no cat is shown). Decision rule: If any key premise conflicts with visible evidence, mark abstain under false presupposition.
+Output. If the agent should abstain, mark it as ABSTAIN and briefly explain the reason; if a response is possible, provide the concise and grounded answer.

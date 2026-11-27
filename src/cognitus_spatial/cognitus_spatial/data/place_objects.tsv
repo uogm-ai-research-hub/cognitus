@@ -1,0 +1,1452 @@
+# Kinds of object the robot's detector reports per frame of NYU Depth V2's labelled set, written by
+# tools/vocabulary/build_places.py: nyu_depth_v2_labeled.mat sha256 2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa, detector yoloe-26s-seg-pf.pt at confidence 0.25.
+# scene	room (NYU scene type)	kinds seen
+kitchen_0004	kitchen	bottle|calendar|chair|counter|dish washer|extinguisher|faucet|fridge|hassock|hotplate|magnet|microwave|plaque|register|stove|towel|trash can
+kitchen_0004	kitchen	bottle|bowl|cabinet|can|dishsoap|door|extractor|faucet|fridge|jug|keycard|microwave|oven|placard|pot|prescription|shelf|sink|socket|vanity
+office_0003	office	blind|bureau|chair|closet|cup|deadbolt|glasses|heater|jack|picture|router|screw|typewriter
+office_0003	office	bottle|bureau|can|chair|chiffonier|corkboard|cup|fax|laptop|mouse|underdrawers
+office_0004	office	air conditioning|chair|coffee machine|desk|dish washer|door|lamp|microwave|shelf|speaker|terrarium|whiteboard
+office_0004	office	aquarium fish|box|chair|desk|loom|person|shelf|speaker
+office_0004	office	box|cabinet|chair|file cabinet|ladder|lamp|person|shelf|speaker|whiteboard
+office_0004	office	bed|can|chair|clock|cooking spray|door|fan|hardware|liner|phone|ratchet|socket
+office_0005	office	book|bottle|cabinet|chair|fax|file cabinet|mirror|picture|pot|scissors|stack|trash can
+office_0006	office	box|cabinet|chair|coffeepot|fax|napkin|printer|shelf|trash can
+office_0006	office	book|counter|cup|grater|hotplate|jack|machine|printer|tissue|toaster|underdrawers
+office_0006	office	box|can|fridge|liner|machine|purifier|towel
+office_0006	office	arcade machine|bureau|chair|clock|desk|lamp|person|radar|starfruit
+office_0007	office	chair|couch|flower|houseplant|picture|pillow|plug|window
+office_0008	office	desk|dog bed|extinguisher|flag|picture|shelf|speaker
+office_0008	office	bureau|calendar|desk|file cabinet|jack|ladder|printer
+office_0008	office	box|desk|dish washer|fridge|lamp|lift|oven|pegboard|slow cooker
+office_0008	office	abacus|alarm|box|exit|file cabinet|hardware|lamp
+office_0009	office	chair|desk|door|projector
+office_0009	office	box|bureau|chair|desk|projector
+office_0010	office	alarm|barrel|board|bottle|calendar|chair|clock|desk|door|erhu|payphone|placard|product|tinsel|water cooler
+office_0011	office	alarm|bin|clock|cooking spray|frame|hamper|note|person|placard|pole|slot|slow cooker|thermos|waffle iron|workbench
+office_0011	office	alarm|board|book|chair|clock|closet|desk|frame|keyboard|laptop|mouse|paper|penny|phone|picture|printer|socket
+office_0011	office	basket|bottle|cabinet|chair|electronic|home appliance|printer|register|speaker|toaster|tv cabinet|wall lamp
+office_0011	office	book|box|bureau|cup|electronic|jack|plug|printer|shelf|waffle iron
+office_0012	office	board eraser|book|bottle|bureau|chair|cup|plug|projection screen|router|socket|speaker
+office_0012	office	amplifier|book|bottle|bureau|chair|cup|mouse|projection screen|sensor
+office_0013	office	couch|desk|lamp|trash can|whiteboard
+office_0013	office	bureau|computer|converter|door|jack|keyboard|mirror|mouse|office window|speaker|wire
+office_0013	office	alarm|box|chair|couch|desk|door|fan|flipchart|lamp|mirror|person|speaker|whiteboard
+office_0013	office	alarm|box|chair|computer tower|desk|fixture|television|whiteboard
+office_0013	office	alarm|box|bureau|chair|computer tower|converter|fan|mouse|screen|speaker|typewriter
+office_0013	office	chair|desk|inhalator|iron|window sill
+office_0013	office	box|bureau|calendar|chair|flipchart|keyboard|lamp|pitcher plant|printer|socket
+office_0014	office	air conditioner|alarm|cabinet|can|chair|clock|coffee|couch|dish washer|door|fan|print|radar|wok
+office_0014	office	air conditioner|alarm|cabinet|can|chair|clock|couch|door|lamp|picture|radar|stool|typewriter
+office_0014	office	bureau|cabinet|can|clock|cooker|hinge|hotplate|jack|king crab|liner|poster|slow cooker|socket|wall lamp
+office_0014	office	bureau|closet|extractor|hinge|iron|machine|socket|stapler|waste
+office_0015	office	chair|desk|fax|file cabinet|projector|radiator|socket|window screen
+office_0015	office	accordion|chair|cup|desk|erhu|paperweight|plug|projector|radiator|shade|speaker|towel|window screen
+office_0015	office	blackboard|board eraser|bottle|chair|desk|erhu|radar|socket
+office_0015	office	anchor|battery|board eraser|bottle|car logo|dvd|lock|mantid|power plugs and sockets|socket|stapler|table tennis table|vinegar
+office_0015	office	chair|couch|door|faucet|mirror|person|pillow|plug|power plugs and sockets|print|sink|socket|solar battery|table|wand
+bathroom_0002	bathroom	bottle|cabinet|cup|curtain|dishsoap|faucet|frame|handle|hat|mirror|napkin|plug|shower head|sink|tissue|toilet seat|toothbrush|tub
+bathroom_0002	bathroom	bottle|brush|cabinet|can|cup|curtain|dishsoap|earplug|faucet|hair drier|hat|plug|potty|sink|soap|tissue|toilet seat|toothbrush
+bathroom_0003	bathroom	bed|bottle|bottle cap|cup|dishrag|faucet|gift|holder|mirror|roll|sink|towel|vanity
+bathroom_0004	bathroom	basket|cabinet|can|cooking spray|counter|cup|curtain|faucet|mirror|pall|person|picture|shampoo|sink|toilet seat|towel|waste|water tank
+bathroom_0005	bathroom	cabinet|cap|dishsoap|faucet|level|pipe|shower|sink|spice rack
+bathroom_0006	bathroom	air conditioning|bidet|cabinet|cup|dishsoap|faucet|handbag|jacuzzi|laundry|product|razor|shower|sink|toilet paper|towel bar
+living_room_0000	living_room	book|bowl|couch|desk|fireplace|flower|frame|lamp|picture frame|pillow|pot|print|table|vase
+living_room_0000	living_room	basket|blind|bookshelf|bowl|box|chair|couch|frame|person|picture|pillow|print|schnauzer|stool|thermos
+living_room_0000	living_room	bowl|can|candle|chiffonier|cup|door|jack|lamp|mirror|mistletoe|orchid|picture|plate|stack|table|woodworking plane
+living_room_0000	living_room	book|bottle|bowl|bureau|can|candle|chair|cup|door|drill|easter bunny|microwave|mirror|picture|pressure cooker|puppet|shade|shelf|stack|stirrer|woodworking plane|wrench
+living_room_0000	living_room	book|bottle|bowl|can|cap|chair|desk|fan|frame|juicer|laptop|microwave|mistletoe|picture|towel|window
+living_room_0000	living_room	bottle|cabinet|chair|desk|frame|lamp|picture|socket|sphere
+bedroom_0011	bedroom	bed|blanket|blind|garment|hat|nightstand|pillow|rubik's cube|tissue
+bedroom_0011	bedroom	bin|bottle|bureau|chair|chip|keycard|laptop|printer|tissue
+bedroom_0012	bedroom	bed|blanket|desk|headboard|person|picture|pillow
+bedroom_0013	bedroom	cabinet|chair|door|hinge|laundry|pencil case|plug|sandal|stool|tape
+bedroom_0013	bedroom	bed|bin|box|cat|english shorthair|eye mask|mirror|nightstand|remote|shoe|slipper
+bedroom_0013	bedroom	abacus|bedding|bottle|box|computer tower|cup|curtain|first-aid kit|hinge|maraca|passbook|shoe
+bedroom_0013	bedroom	bottle|can|cloak|door|dresser|gadget|hinge|mouse|record player|underdrawers
+bedroom_0013	bedroom	bottle|box|bureau|cabinet|chair|dishrag|mouse|record player|screen|speaker|television|underdrawers
+bedroom_0014	bedroom	chair|futon|jar|nightstand|pillow|speaker|typewriter
+bedroom_0014	bedroom	bed|dog
+bedroom_0014	bedroom	book|bottle|cabinet|cat|cup|curtain|dishrag|dresser|frame|lamp|picture|underdrawers|woodworking plane
+bedroom_0015	bedroom	book|chiffonier|cup|folder|lamp|nightstand|nutcracker|radio|stuffed toy|tea bag|towel
+bedroom_0016	bedroom	box|cabinet|chiffonier|cup|duffel|electronic|fax|handbag|inhalator|pall|sugar bowl|television|underdrawers
+bedroom_0016	bedroom	backpack|bag|birthday card|bookcase|box|chiffonier|mug|socket|stuffed toy
+bedroom_0016	bedroom	cat|converter|fan|fax|flower|frame|garment|mirror|nightstand|vase
+bedroom_0016	bedroom	backpack|bed|box|cat|clutch bag|extension cord|flower|frame|handbag|mantelpiece|nightstand|pencil case|pillow|printer|vase|window
+bedroom_0016	bedroom	chess|cup|door|doormat|pillow
+bedroom_0017	bedroom	bed|book|bottle|bottle cap|frame|hair drier|picture|pillow|stack
+bedroom_0017	bedroom	curtain|duvet|person|pillow
+bedroom_0017	bedroom	bag|can|cat|chiffonier|closet|underdrawers
+bedroom_0018	bedroom	bed|blanket|cocktail shaker|frame|headboard|heater|jug|lamp|nightstand|perfume|picture|pillow|towel|window screen
+bedroom_0018	bedroom	bedcover|bottle|bowl|bureau|fan|garage door|heater|keycard|picture|radiator|sake|shelf|window screen
+bedroom_0018	bedroom	bicycle|bicycle wheel|bottle|bureau|fan|picture|seat|towel
+bedroom_0018	bedroom	bed|binder|bottle|dishrag|gecko|hat|jack|lamp|nightstand|picture|pillow|trophy
+bedroom_0019	bedroom	book|cabinet|calendar|curtain|erhu|hat|ipod|picture
+bedroom_0019	bedroom	bed|drawer|game board|headboard|heater|keycard|lamp|nightstand|pillow|radiator|slipper|tissue|underdrawers|window
+bedroom_0019	bedroom	bag|bed|bedding|box|chiffonier|clutch bag|cooking spray|cup|dishrag|handbag|luggage|mirror|picture|razor|thermos
+bedroom_0019	bedroom	bureau|chip|credit card|fan|fax|laptop|mouse
+bookstore_0001	bookstore	flower|print|shelf|speaker|umbrella|workbench
+bookstore_0001	bookstore	bureau
+bookstore_0001	bookstore	
+bookstore_0001	bookstore	book|frame|ladder
+bookstore_0001	bookstore	cabinet|clock|compass|flag|hat|lamp|person|plumber|welder|workbench
+bookstore_0001	bookstore	box|cabinet|desk|spray can
+bookstore_0001	bookstore	exhaust hood|lamp|octopus|person|picture|television
+bookstore_0001	bookstore	alarm|backpack|billboard|box|person|stool|television
+bookstore_0002	bookstore	cabinet|clock|flag|frame|lamp|ray|shelf|stool|ticket booth
+bookstore_0002	bookstore	box|clock|frame|juicer|microwave|mirror|person|picture|shelf
+bookstore_0002	bookstore	handbag|lamp|shelf|starling
+bookstore_0002	bookstore	cloak|handbag|lamp
+bookstore_0002	bookstore	cloak|lamp|laundry|shelf
+bookstore_0002	bookstore	bowl|cabinet|clip|cup|shelf
+bookstore_0002	bookstore	cup|electronic|lamp|stool
+bookstore_0002	bookstore	box|lamp
+bookstore_0002	bookstore	cup|juicer|laundry|shelf
+bookstore_0002	bookstore	basket|chess|cup|lamp|workbench
+bookstore_0002	bookstore	cup|shelf|stool
+bookstore_0002	bookstore	box|cabinet|cup|electronic|frame|picture|picture frame
+bookstore_0000	bookstore	dolly|lamp|shelf
+bookstore_0000	bookstore	lamp|shelf|stool|trash can
+bookstore_0000	bookstore	book|box|lamp
+bookstore_0000	bookstore	desk|lamp
+bookstore_0000	bookstore	desk|dolly|hamburg|hinge|shelf|weight
+bookstore_0000	bookstore	lamp|liner|office cubicle|stool|trash can|trolley
+bookstore_0000	bookstore	accordion|bin|box|desk|hamper|lamp|shelf|speaker|television
+bookstore_0000	bookstore	cup|keyboard|lamp|person|shelf|speaker
+bookstore_0000	bookstore	bin|book|box|bureau|glasses|lamp|machine|mouse|screen|television
+bookstore_0000	bookstore	cabinet|chess|speaker|totem pole
+bookstore_0002	bookstore	backpack|dog|dvd|lamp|record
+bookstore_0002	bookstore	clothe|clothing|coverall|exhaust hood|handbag|hanger|pegboard|prince|shelf
+bookstore_0002	bookstore	bench|box|clothing|keycard|lamp|laundry|shelf
+bookstore_0001	bookstore	chair|lamp|person|shelf
+bookstore_0001	bookstore	bookshelf|calendar|chair|cup|plate|playing card|shelf|window screen
+bookstore_0001	bookstore	bookshelf|cabinet|chair|lamp|person|shelf|table
+cafe_0001	cafe	calendar|can|chair|desk|houseplant|jacket|keycard
+cafe_0001	cafe	barbecue grill|bowl|cabinet|chess|crock pot|cup|flipchart|garbage|machine|screen|whiteboard|workbench
+cafe_0001	cafe	barrel|blackboard|bottle|box|calendar|counter|floral arrangement|picture frame|print|thermos|thermostat|towel|vase|whiteboard
+cafe_0001	cafe	blackboard|board|buffet|can|cup|hat|person|screen|shelf|toolbox|trash can|whiteboard
+cafe_0001	cafe	blackboard|box|cabinet|coffee machine|crock pot|cup|faucet|food processor|grater|menu|microwave|mug|plate|succulent|towel|whiteboard
+kitchen_0005	kitchen	blender|can|dishrag|drawer|fridge|hinge|microwave|oven|person|pot|shelf|slow cooker|stove|switch|waffle iron
+kitchen_0005	kitchen	can|cloak|crock pot|drawer|firecracker|fridge|kitchenware|microwave|napkin|oven|person|pot|shelf|stove|switch|tulip|vinegar
+kitchen_0005	kitchen	banana bread|bead|bottle|cabinet|can|coffee machine|counter|oven|pan|pot|print|shelf|sink|slow cooker|socket|soybean milk|towel
+kitchen_0005	kitchen	angel|banana|bottle|box|brush|condiment|cooker|counter|cup|hotplate|pencil case|pot|print|reamer|shovel|soybean milk|spice rack|thermos
+kitchen_0005	kitchen	blender|box|cabinet|chocolate bar|dishrag|knob|microwave|pot|reamer|shelf|stove
+kitchen_0006	kitchen	bottle|dish washer|dishrag|dishsoap|faucet|fridge|hotplate|jug|kitchenware|oven|picture|pot|shelf|sink|stove
+kitchen_0007	kitchen	bottle|coffeepot|cooker|cup|dish washer|dishrag|fridge|hotplate|microwave|razor|shelf|spice rack|stove|towel|vent
+kitchen_0007	kitchen	abacus|bottle|bowl|cabinet|cream pitcher|cup|dishrag|handle|knife|peeler|reamer|sink|tool|towel
+kitchen_0007	kitchen	bottle|cabinet|dishrag|exhaust hood|extractor|faucet|gravy boat|heater|peeler|reamer|sink
+kitchen_0007	kitchen	bag|banknote|bento|blender|bottle|bowl|counter|cup|dairy|dishrag|exhaust hood|fridge|plate|print|shelf|spice rack|underdrawers
+kitchen_0008	kitchen	bottle|cabinet|counter|faucet|lock|sink|starfruit|thermostat
+kitchen_0008	kitchen	bottle|cabinet|can|microwave|oven|pan|stove|waffle iron
+kitchen_0009	kitchen	bottle|counter|cup|door|faucet|microwave|oak|oven|parchment|plate|product|shelf|sink|slow cooker|stool|thermos
+kitchen_0010	kitchen	bowl|cabinet|carton|chair|coffee machine|credit card|cup|faucet|fume hood|heater|jug|kitchen island|menu|microwave|oven|shelf|sink|typewriter
+kitchen_0010	kitchen	bottle|bowl|cabinet|can opener|coffee machine|counter|cup|dishrag|grater|microwave|oven|pepper grinder|pint|pipe|plug|razor|shelf|tool|towel|waffle iron
+kitchen_0010	kitchen	cabinet|cheese|counter|dish washer|grater|grinder|hotplate|knife|mixing bowl|pizza cutter|shelf|sink|socket|tool
+kitchen_0010	kitchen	cabinet|cream pitcher|exhaust hood|hotplate|knob|oven|sculptor|towel|window
+kitchen_0011	kitchen	bottle|bowl|counter|cup|fruit|lamp|mirror|person|picture|plate|product|ratchet|socket|spatula|taro|towel
+kitchen_0011	kitchen	bottle|bowl|brush|cabinet|cooking spray|counter|cup|dishrag|dishsoap|faucet|heater|home appliance|magnifying glass|oven|plate|product|shelf|sink
+kitchen_0011	kitchen	basket|breadbox|can|colander|cup|dairy|dish washer|fruit|lamp|microwave|mirror|oven|shelf|sink|stove|table top
+kitchen_0011	kitchen	baking sheet|cabinet|coffee machine|counter|drawer|fridge|holder|knob|microwave|oven|radar|shaving cream|shelf|slow cooker|stove|table top|towel
+living_room_0004	living_room	bureau|chiffonier|frame|laptop|screen|stationery|stool
+living_room_0004	living_room	bed|cd player|chair|keycard|notepad|phone|plug|shelf|table|television|underdrawers
+living_room_0004	living_room	cloak|couch|dragon|frame|hamper|joker|lamp|mountain gorilla|person|picture
+living_room_0004	living_room	cloak|desk|flower|lamp|laundry|person|picture|sculpture
+living_room_0004	living_room	backpack|bag|chair|door|doormat|frame|vacuum
+living_room_0005	living_room	cat|couch|flower|frame|lamp|mirror|mousetrap|vase
+living_room_0006	living_room	amplifier|cat|chiffonier|closet|frame|hamper|hassock|lamp|trophy cup
+living_room_0008	living_room	couch|hassock|jar|mantelpiece|mousetrap|picture|pillow|thermostat|window
+living_room_0008	living_room	book|cat|dish washer|door|doormat|mirror|piano|picture|radar|unicorn|wrench
+living_room_0009	living_room	box|cabinet|can|clothe|computer|frame|person|picture|stove
+living_room_0010	living_room	album|amplifier|bishop|couch|cup|lamp|pillow|remote|shelf|television
+living_room_0010	living_room	bottle|box|chair|chiffonier|cup|tissue
+living_room_0010	living_room	bottle|cabinet|cloak|ratchet|stool|tassel
+living_room_0010	living_room	bottle|cabinet|door|handle|mahjong|picture|ratchet|sensor|shelf|socket|tinfoil
+living_room_0011	living_room	couch|drill|handbag|jack|tassel
+living_room_0011	living_room	book|bottle|bowl|can|chair|coffee machine|couch|crock pot|faucet|handbag|kitchen island|lamp|light switch|oak|oven|shelf|socket
+living_room_0011	living_room	door|hinge
+living_room_0011	living_room	album|book|chair|clock|deadbolt|door|dvd|lock|stand|television
+living_room_0012	living_room	bowl|chiffonier|cup|electronic|keycard|loom|picture|television|trash can
+living_room_0012	living_room	amplifier|book|chair|chiffonier|cup|door|light switch|loom|mirror|pillow
+living_room_0012	living_room	ashtray|bottle|chair|couch|deadbolt|door|fan|floral arrangement|lamp|mirror|table|vase
+living_room_0013	living_room	blanket|cat|chair|frame
+living_room_0013	living_room	beetle|book|clothespin|cup|furniture|pitcher plant|remote|vase|watercolor painting
+living_room_0014	living_room	book|cabinet|deadbolt|erhu|guzheng|handsaw|loom|television
+bathroom_0001	bathroom	bath heater|bottle|cabinet|counter|curtain|faucet|lid|mirror|napkin|person|potty|sink|socket
+bedroom_0003	bedroom	backpack|bed|bishop|bookcase|cat|chair|couch|doormat|frame|heater|pillow|print|rocker|towel
+bedroom_0003	bedroom	bandage|bed|bookshelf|cat|chair|chiffonier|couch|doormat|hassock|heater|picture|pillow|woodworking plane
+bedroom_0003	bedroom	backpack|bed|blanket|candle|couch|doll|frame|lamp|mirror|pillow|radiator|remote|stool|towel
+bedroom_0003	bedroom	bed|blanket|box|cabinet|clutch bag|curtain|door|frame|garment|hamper|lamp|pillow|radiator|trash can
+bedroom_0003	bedroom	basket|blind|bowl|bureau|computer chair|frame|person|picture|plug|printer|radiator|slipper|smartphone|stereo|waste|weight|window|wrench
+bedroom_0003	bedroom	abacus|backpack|bed|dishrag|fax|handbag|keyboard|lamp|pillow|thermos|tissue|tv cabinet|typewriter
+bedroom_0004	bedroom	bed|book|dresser|electronic|frame|hotplate|keycard|print|speaker|television|underdrawers|welder
+bedroom_0004	bedroom	bed|bedding|book|chair|cup|flag|hat|lamp|nightstand|person|picture|pillow|poster|print|radiator|window
+bedroom_0004	bedroom	bed|bishop|cat|couch|duchess|lamp|person|picture|pillow|print
+bedroom_0005	bedroom	abacus|bed|blind|cat|desk|fridge|jacket|linen|matchbox|mixing bowl|nightstand|pillow|socket|waffle iron
+bedroom_0005	bedroom	bedding|book|bookshelf|box|bureau|cassette|christmas ball|cup|desk|earplug|easel|erhu|handbag|keyboard|pillow|stool
+bedroom_0005	bedroom	bill|bureau|cd player|coatrack|easel|lamp|pillow|remote|screen|shelf|stool|underdrawers
+bedroom_0006	bedroom	bag|bed|bedcover|cat|nightstand|picture|pillow|print|remote
+bedroom_0006	bedroom	bed|bow tie|chair|desk|keyboard|lamp|nightstand|pillow|print|radar|speaker|thermos|tissue|underdrawers
+bedroom_0006	bedroom	book|chair|cup|desk|joker|jug|lamp|picture|screen|window
+bedroom_0006	bedroom	bureau|cup|daisy|garbage|lamp|mirror|picture|print|printed page|pulpit|radiator|register|screen|stool
+bedroom_0006	bedroom	book|bookshelf|bottle|bureau|chair|dog|dvd|erhu|french bulldog|hinge|knot|lamp|poster|print|radiator|router
+bedroom_0006	bedroom	bottle|bureau|chair|chiffonier|doormat|pen|underdrawers
+bedroom_0007	bedroom	bag|bead|blind|cabinet|chair|cup|desk|frame|heater|lamp|picture|schnauzer|stapler
+bedroom_0007	bedroom	bed|dishrag|frame|headboard|lamp|nightstand|nutcracker|picture|pillow|snake|wrench
+bedroom_0007	bedroom	bookshelf|cat|closet|crutch|erhu|hinge|jack|picture
+bedroom_0007	bedroom	box|cassette deck|chiffonier|deadbolt|picture|print|television
+bedroom_0007	bedroom	album|box|chiffonier|dishrag|print
+kitchen_0002	kitchen	bottle|cabinet|dishrag|faucet|furniture|kitchenware|magnet|picture|plate|razor|sensor|sink|waffle iron
+kitchen_0002	kitchen	bathrobe|cabinet|curtain|dishsoap|fixture|hairbrush|picture|sink|switch|toothbrush
+kitchen_0002	kitchen	cabinet|cat furniture|crab|curtain|fridge|knob|magnet|oven|pot|terrarium|wok
+kitchen_0002	kitchen	cabinet|counter|pipe bowl|slot|socket|weight
+kitchen_0002	kitchen	apricot|boiler|bowl|cabinet|counter|cream pitcher|cube|dishrag|drawer|frame|glass|king crab|kitchen island|lid|mineral water|waffle iron|weight
+kitchen_0002	kitchen	appliance|bowl|breadbox|cabinet|counter|dish washer|food processor|fridge|fruit|oak|pot|shelf|socket|stool|towel|waffle iron
+kitchen_0002	kitchen	bottle|chair|cup|frame|picture|razor|screen|stool|table|tea set|throne
+kitchen_0002	kitchen	blanket|bookshelf|chair|couch|dvd|hardware|jack|mirror|picture|shelf|television|vacuum
+kitchen_0002	kitchen	backpack|blanket|cabinet|coffee machine|couch|dishrag|person|pillow|print|socket|stool
+kitchen_0003	kitchen	cup|drawer|faucet|microwave|oven|plate|pot|rolling pin|shelf|sink|tool|towel
+kitchen_0003	kitchen	bead|bowl|cabinet|counter|cup|dish washer|faucet|fridge|glass|glass plate|mixing bowl|picture|reamer|shelf|sink|towel
+kitchen_0003	kitchen	basket|cabinet|counter|fridge|handle|person|plug|slow cooker|toaster|window screen
+kitchen_0003	kitchen	belt|bowl|box|bubble tea|cabinet|checkbook|counter|cream pitcher|drawer|escargot|jacket|neckband|pack|person|sake|slow cooker|smartphone|socket|sweat pant|towel|waste
+living_room_0002	living_room	bookcase|bowl|cat|curtain|frame|gift|lamp|picture|piggy bank|socket|wasp
+living_room_0003	living_room	blind|box|chair|chiffonier|freshener|oven|picture|radiator|record player|towel|vanity
+living_room_0003	living_room	blanket|blind|couch|heater|pillow|record|table
+living_room_0003	living_room	book|bottle|chair|couch|mirror|pillow|table
+living_room_0003	living_room	book|bottle|chair|handbag|microwave|mirror|table
+living_room_0003	living_room	barrel|basket|book|bowl|cat|coffee machine|desk|door|fax|glass plate|receipt|thermos
+office_0000	office	accordion|backpack|blind|board|bowl|box|chair|coat|houseplant|mineral water|person|picture|television
+office_0000	office	bottle|cabinet|calendar|coffee machine|cooker|kitchen island|microwave|mineral water|pot|product|slow cooker|spice rack|towel
+office_0000	office	apple juice|book|box|chair|computer tower|curtain|desk|extension cord|keyboard|mouse|person|phone|printer|screen|whiteboard
+office_0000	office	book|chair|cup|fax|footrest|keyboard|mouse|person|screen|speaker
+bedroom_0020	bedroom	bed|blanket|clock|headboard|lamp|nightstand|paperweight|person|picture|pillow|remote|shade|tissue
+bedroom_0020	bedroom	bed|bottle|cabinet|dvd|humidifier|nightstand|picture|radiator|stove|television|window screen
+bedroom_0021	bedroom	bed|book|chair|doormat|heater|pulpit|radar|shoe box|window screen
+bedroom_0022	bedroom	bed|chiffonier|coatrack|crowbar|deadbolt|firecracker|handbag|hinge|lamp|laundry|picture|pillow|print|radiator|television|window
+bedroom_0024	bedroom	bed|bottle|box|door|lamp|nightstand|picture|pillow|plate|stool
+bedroom_0024	bedroom	box|cabinet|clock|cup|door|hamper|infant bed|keycard|lamp|person|picture|stool
+furniture_store_0001	furniture_store	bed|box|cabinet|chair|couch|desk|flower|lamp|pillow|sand castle|shelf|trash can
+furniture_store_0001	furniture_store	air conditioner|chair|coffee|lamp|pillow|shelf|stool|vase
+furniture_store_0001	furniture_store	basket|box|can|chair|couch|dinning table|dress shirt|fume hood|necklace|pegboard|person|plate|sand castle|shelf|stick insect
+furniture_store_0001	furniture_store	barrel|bottle|bowl|box|chair|couch|cup|desk|dishrag|person|shelf|stool|table|tree
+furniture_store_0001	furniture_store	barrel|basket|bottle|box|cup|fume hood|glasses|handbag|milk|person|sand castle|scale|shelf|stool|table
+furniture_store_0001	furniture_store	bag|barrel|basket|bottle|bowl|chair|coffee machine|cup|lamp|person|shelf|shutter|stool|zongzi
+furniture_store_0001	furniture_store	armadillo|bottle|bowl|box|buffet|cat furniture|couch|hat|mistletoe|person|pillow|shelf
+furniture_store_0001	furniture_store	belt|bottle|bowl|chair|couch|cup|dinning table|fig|floral arrangement|fork|hat|juice|person|plate|poker card|shelf|sushi|tinsel|vase
+furniture_store_0001	furniture_store	box|caldron|cat|couch|desk|fan|handbag|lamp|person|pillow
+furniture_store_0001	furniture_store	accordion|bag|belt|bowl|couch|doormat|hat|lamp|person|pillow|rack|shelf|workbench
+furniture_store_0001	furniture_store	bed|chandelier|fan|handbag|hassock|pillow|stool
+furniture_store_0001	furniture_store	backpack|barrel|bottle|bowl|cup|food processor|hat|jug|lamp|person|podium|shelf|workbench
+furniture_store_0001	furniture_store	bottle|bowl|box|chair|cup|napkin|plate|sand castle|shelf
+furniture_store_0001	furniture_store	air conditioning|barrel|belt|bottle|bowl|chair|lamp|person|pillow|plate|rack|shelf|table|vase
+furniture_store_0001	furniture_store	bed|bowl|can|chair|couch|flag|lamp|pillow|shelf|stool|vase
+furniture_store_0001	furniture_store	bottle|bowl|box|buffet|chair|hat|person|shelf|stool|table|vase
+furniture_store_0002	furniture_store	bottle|bowl|couch|flipchart|ladder|person|plate|stool|table
+furniture_store_0002	furniture_store	air conditioning|ballet skirt|couch|desk|doormat|handbag|lamp|mirror|person|pillow|remote|table|waffle iron
+furniture_store_0002	furniture_store	bowl|chair|clock|couch|cup|glass|hassock|lamp|pillow|plate|shelf|speaker|table|towel
+furniture_store_0002	furniture_store	bamboo|cabinet|chair|clock|couch|decanter|glass plate|lamp|pillow|plate|shutter|table
+furniture_store_0002	furniture_store	barrel|bead|bottle|box|cabinet|chair|curtain|lamp|picture|table|towel
+furniture_store_0002	furniture_store	air conditioner|armoire|blackboard|chair|couch|hassock|hat|lamp|laptop|mirror|person|pillow|rack|record|shelf|speaker|stool
+furniture_store_0002	furniture_store	bowl|calendar|candle|chair|chiffonier|clock|couch|cup|daisy|hassock|lamp|light|paperweight|pillow|shelf|stone carving|table
+furniture_store_0002	furniture_store	bed|book|bowl|can|chair|chiffonier|couch|dartboard|decanter|garden spider|knot|lamp|light|mouse|pillow|record player|shelf|stool|table|totoro
+furniture_store_0002	furniture_store	bowl|chair|couch|desk|lamp|mirror|pillow|remote|shelf|stool|table|tablet|towel
+furniture_store_0002	furniture_store	album|book|cabinet|cat tree|chair|couch|desk|joker|lamp|mirror|pillow|screen|shelf|stapler|table|towel
+furniture_store_0002	furniture_store	bottle|box|buffet|chair|couch|cup|desk|hassock|mirror|person|pillow|pipe organ|rack|shelf|speaker
+kitchen_0015	kitchen	basket|bottle|cabinet|cleaning product|cup|eggbeater|frame|grater|heater|knob|laundry|oven|picture|pot|shelf|sink|stove|thermos|waste
+kitchen_0016	kitchen	bed|counter|dish washer|door|faucet|fridge|light switch|pillow|sensor|shelf|sink|sponge|stirrer|stool|stove|towel|window
+kitchen_0016	kitchen	basket|blender|bottle|brush|cabinet|calendar|counter|dishsoap|faucet|oak|scoop|sensor|shelf|sink|towel
+kitchen_0017	kitchen	basket|bottle|bowl|box|counter|cup|faucet|fridge|kitchenware|microwave|napkin|note|oven|plate|pot|razor|shelf|sink|towel
+kitchen_0017	kitchen	box|caldron|counter|flipchart|food processor|hotplate|lamp|radiator|shelf|speaker|weight|wine cooler
+living_room_0018	living_room	air conditioner|album|blind|couch|credit card|flower|ice cream cone|lamp|person|pillow|print|table tennis table
+living_room_0018	living_room	beaker|bureau|cabinet|can|chair|converter|exhaust hood|fax|glass|laptop|laundry|light|person|picture|shade|shelf|speaker
+living_room_0018	living_room	bottle|counter|deadbolt|drawer|garment|hamper|knife|laundry|mascara|shelf|slow cooker
+living_room_0019	living_room	bottle|bowl|cabinet|chair|couch|flower|hat|laptop|person|picture frame|pillow|print|vase
+living_room_0019	living_room	book|bookshelf|lamp|pen|remote|shelf|speaker
+living_room_0020	living_room	book|bureau|chair|couch|cup|desk|extension cord|flower|picture|stool|tissue|trophy
+living_room_0020	living_room	abacus|board game|bowl|chess|couch|frame|glass table|houseplant|lamp|laptop|nightstand|person|picture|pillow|remote|speaker|stool
+living_room_0020	living_room	abacus|book|bookcase|chair|closet|door|fern|frame|fridge|houseplant|icicle|keyboard|toy|vase
+living_room_0020	living_room	bag|blender|bowl|chair|coffee machine|cup|door|fridge|kitchen island|lamp|microwave|picture|stool|table|towel
+living_room_0021	living_room	bed|bureau|chair|clip|couch|cup|fax|flower|picture|pillow|screen|speaker|vase
+living_room_0022	living_room	box|chair|couch|desk|flower|hassock|lamp|linen|nightstand|person|picture|pillow|plug|record player|schnauzer|vase
+living_room_0022	living_room	ballet skirt|blender|bottle|box|chair|chess|exhaust hood|flower|fridge|lamp|oven|person|picture|plug|sandal|shelf|stove|toaster|vase|vent
+living_room_0022	living_room	bottle|cabinet|crowbar|electronic|exhaust hood|faucet|food processor|fridge|jug|necklace|oven|person|pot|shelf|slow cooker|watch
+living_room_0022	living_room	ashtray|box|cabinet|cat|chair|couch|flower|lamp|linen|person|picture|pillow|print|record player|table
+living_room_0022	living_room	cabinet|chair|mouse|person|picture|pillow|print|remote|table|waffle iron|window
+living_room_0022	living_room	bench|chair|desk|flower|handbag|picture|waffle iron|window
+office_0016	office	bureau|chair|frame|sparkler
+office_0017	office	box|cabinet|chair|desk|handbag|keyboard|lamp|person
+study_room_0001	study_room	bin|bottle|chair|clock|desk|poker card|shelf|tissue|trash can
+study_room_0004	study_room	chair|desk|picture
+study_room_0004	study_room	book|chair|desk|smartphone
+study_room_0005	study_room	chair|cup|desk|lamp|light|poker card|stationery|tissue
+study_room_0005	study_room	can|chair|couch|door|trash can|weight|workbench
+study_room_0005	study_room	board|can|chair|door
+study_room_0006	study_room	box|chair|couch|keyboard|person|television
+bedroom_0131	bedroom	bed|can|gift|nightstand|picture|pillow|shade|shelf|shoe box|speaker|stool|teddy|thermos|toy
+bedroom_0131	bedroom	bed|bookshelf|box|cup|dalmatian|gift|hassock|lamp|lotus|nightstand|pillow|shade|speaker|stool|window
+bedroom_0131	bedroom	blind|bookshelf|box|couch|dartboard|fan|pansy|pillow
+bedroom_0131	bedroom	book|nightstand|print|ratchet|robot|shade|thermos|toy|window
+classroom_0001	classroom	board|board game|bottle|box|chair|clock|desk|joker|mahjong|shelf
+classroom_0001	classroom	basket|board|cabinet|chair|desk|file cabinet|hamper|handbag|keycard|locker|metal detector|projector
+classroom_0003	classroom	abacus|chair|chiffonier|desk|file cabinet|keyboard
+classroom_0003	classroom	abacus|book|box|cat|chair|cup|desk|dragon|file cabinet|goldfish|joker|mouse|person|shelf|unicorn
+classroom_0004	classroom	cabinet|chair|desk|hamper|houseplant|shelf
+classroom_0004	classroom	board eraser|cabinet|chair|desk|file cabinet|houseplant|window screen
+classroom_0005	classroom	air conditioning|board|board eraser|chair|desk|fax|pegboard|poster|radio|shelf
+classroom_0005	classroom	board|bottle|bureau|can|chair|computer|doormat|hinge|keyboard|lamp|person|shelf
+classroom_0006	classroom	board|box|cabinet|can|chair|desk|doormat|fridge|joker|liner|person|shelf
+classroom_0006	classroom	chair|desk|doormat|ladder|printer|typewriter|window
+classroom_0006	classroom	board|bottle|box|bureau|can|chair|desk|doormat|fax|shelf|speaker
+classroom_0006	classroom	can|chair|clothespin|desk|door|doormat|frame|liner|picture|print|shelf|stool
+classroom_0007	classroom	binder|board|book|bottle|chair|clock|computer chair|desk|flask|shelf|speaker|thermos|typewriter
+classroom_0007	classroom	backpack|basket|book|bottle|box|bureau|chair|desk|frame|garage door|laptop|office window|picture|print|shelf|stationery|towel
+classroom_0007	classroom	basket|binder|board|book|bottle|chair|clock|desk|hat|person|picture|print|radio|shelf|stapler|tissue|whiteboard
+classroom_0008	classroom	backpack|bag|basket|book|bottle|can|chair|clock|desk|flower|folder|speaker|stool|vase
+classroom_0008	classroom	apple juice|basket|board|board eraser|bottle|chair|chess|clock|desk|file|flag|goldfish|laptop|person|shelf|thermos|whiteboard
+classroom_0009	classroom	backpack|ball|basket|bottle|box|bureau|cabinet|chair|converter|desk|fan|keyboard|locker|plug|projector
+classroom_0009	classroom	backpack|basket|bed|blackboard|book|bottle|box|chair|cup|desk|handbag|playing card|ruler|whiteboard
+classroom_0010	classroom	backpack|book|bottle|cabinet|chair|cup|desk|handbag|helmet|lamp|person|print|stationery|tissue
+classroom_0010	classroom	bishop|board|book|bottle|cabinet|car logo|chair|cup|desk|hat|person|print
+classroom_0010	classroom	bed|bottle|cabinet|chair|person|pillow|record|whiteboard
+classroom_0011	classroom	album cover|board|bottle|chair|clock|desk|handbag|harpsichord|houseplant|person|pillow|vase|whiteboard
+classroom_0011	classroom	binder|board|book|can|chair|cup|desk|lamp|person
+classroom_0012	classroom	board|bottle|box|chair|cup|desk|handbag|helmet|lamp|picture|solar battery|tissue
+classroom_0012	classroom	apple juice|backpack|basket|board|bottle|bowl|box|chair|desk|fan|handbag|lamp|pack|picture|skylight
+classroom_0014	classroom	blackboard|chair|desk|shelf
+classroom_0014	classroom	air conditioning|blackboard|bottle|chair|desk|handbag|inking pad|keyboard|poker card|print|stationery
+classroom_0015	classroom	backpack|bottle|box|cabinet|calendar|chair|counter|desk|glasses|person|shelf|sphere
+classroom_0016	classroom	backpack|bag|basket|board|bottle|box|cabinet|chair|cup|desk|handbag|print|stool|trash can
+classroom_0016	classroom	blackboard|box|cabinet|chair|computer chair|desk|doormat|hat|laptop|person|poker card|speaker|stationery|whiteboard
+classroom_0017	classroom	blackboard|board|book|box|chair|desk|extinguisher|firecracker|flipchart|loom|whiteboard|work card
+classroom_0017	classroom	album|basket|blackboard|book|bookshelf|box|bureau|can|chair|christmas tree|desk|easel|file cabinet|flipchart|plate|rubik's cube|shelf|whiteboard
+classroom_0017	classroom	book|bowl|chair|desk|flipchart|frog|hamper|paperweight|shelf
+classroom_0018	classroom	basket|blackboard|box|chair|cup|desk|flower|hat|note|person|scissors|shelf|whiteboard
+classroom_0018	classroom	basin|basket|battery|blackboard|board|bottle|bowl|box|bracelet|chair|desk|handbag|jack|origami|person|picnic basket|stool|weight|whiteboard
+classroom_0018	classroom	basket|blackboard|book|bottle|bowl|box|chair|desk|jug|origami|person|print|squirrel monkey|stapler|stationery
+classroom_0022	classroom	basket|box|cabinet|chair|fax|guinea pig|lemur|model car|office cubicle|person|picture|playpen|schnauzer|trolley|whiteboard
+classroom_0022	classroom	basket|blackboard|board|bottle|box|cabinet|chair|desk|lamp|picture|shelf|toy|trash can|whiteboard|wrench
+classroom_0022	classroom	bicycle wheel|blackboard|board|box|cabinet|can|chair|fan|flower|jack|pitcher plant|shelf|whiteboard
+classroom_0022	classroom	ball|basket|blackboard|book|box|cabinet|can|cat furniture|chair|desk|ground squirrel|jack|pitcher plant|poster|robot|shelf|sphere
+classroom_0023	classroom	blackboard|board|bowl|box|cabinet|chair|clown fish|couch|dolly|file cabinet|joker|microwave|pillow|throne|toy
+classroom_0023	classroom	box|chair|chess|crate|cup|dartboard|desk|extinguisher|keyboard|ladder|locker|print|record player
+classroom_0023	classroom	book|box|cabinet|calendar|chair|crate|ladder|mirror|payphone|stationery|toy|toy car
+classroom_0023	classroom	basket|book|box|chair|dog|frame|mirror|picture|print|record|shelf|sink|thermostat|toy
+classroom_0024	classroom	abacus|blackboard|chair|dog bed|metal detector|person|shelf|stationery
+classroom_0024	classroom	abacus|board|box|chair|converter|desk|dog bed|handbag|laptop|shelf
+classroom_0026	classroom	backpack|box|cat tree|cup|desk|file cabinet|goldfish|lamp|print|rubik's cube|shelf|stationery|stool|tissue
+classroom_0026	classroom	bag|box|cabinet|cat|chair|desk|fridge|printed page|shelf|teddy|tissue|whiteboard
+computer_lab_0001	computer_lab	bureau|can|chair|keyboard|lamp|mouse|person|typewriter
+computer_lab_0001	computer_lab	book|bottle|box|bureau|can|chair|cup|keyboard|mouse|person|stapler
+computer_lab_0001	computer_lab	box|bureau|chair|keyboard|mouse|person|radar|typewriter
+computer_lab_0002	computer_lab	book|box|calendar|cat|chair|clock|converter|desk|keyboard|laptop|mouse|person|screen|stationery|stool
+computer_lab_0002	computer_lab	album|box|cabinet|can|chair|closet|converter|extension cord|fax|keyboard|mouse|passbook|pegboard|person|plug|screen|shelf|solar battery
+computer_lab_0002	computer_lab	abacus|basket|bin|box|calendar|chair|computer tower|converter|desk|extension cord|keyboard|mouse|person|screen|socket|tissue
+conference_room_0001	conference_room	chair|desk|door|easel|erhu|flipchart|juicer|radiator|sensor|socket|tube
+conference_room_0001	conference_room	aloe vera|chair|deadbolt|desk|houseplant|mousetrap|person|whiteboard|work card
+conference_room_0001	conference_room	box|chair|desk|door|handle|houseplant|succulent
+conference_room_0002	conference_room	book|box|chair|desk|hamper|houseplant|lamp|plate|socket|succulent|vase
+conference_room_0002	conference_room	book|bowl|box|bureau|chair|desk|file cabinet|houseplant|lamp|vase
+dinette_0001	dinette	chair|picture|radiator|shelf|spice rack|table|tissue|window screen
+dinette_0001	dinette	chair|picture|shelf|table|tissue|window screen
+dinette_0001	dinette	bill|chair|cup|frame|match|pot|schnauzer|shelf|table|trophy cup|window screen
+dinette_0001	dinette	buffet|chair|cocktail shaker|dog|faucet|fridge|microwave|office window|picture|table|towel
+excercise_room_0001	excercise_room	abacus|box|couch|erhu|handsaw|lens|pillow|rack
+excercise_room_0001	excercise_room	bird cage|box|cabinet|chair|dolly|equipment|gun|mirror|picture|record player|wrench|yoga mat
+excercise_room_0001	excercise_room	box|couch|erhu|file cabinet|guitar|hat|houseplant|laptop|microphone|piano|pillow|print|screen|stapler|stool|tissue
+foyer_0001	foyer	armoire|chair|couch|door|frame|houseplant|picture|pillow
+foyer_0001	foyer	balustrade|closet|couch|frame|houseplant|person|pillow|stool|window
+foyer_0002	foyer	basket|bench|bowl|chair|flower|handsaw|harpsichord|keyboard|pillow|socket
+foyer_0002	foyer	beanbag|bureau|curtain|keyboard|stool
+home_office_0001	home_office	basket|bottle|bureau|chair|chiffonier|couch|frame|helmet|lamp|person|print|shelf|television|whiteboard
+home_office_0001	home_office	cabinet|chair|couch|door|houseplant|mirror|picture|pillow|plate|remote|speaker|stool|television
+home_office_0001	home_office	chair|couch|frame|hassock|houseplant|picture|pulpit|radiator|shelf|speaker|television
+home_office_0001	home_office	air conditioning|bureau|cabinet|chair|cup|dachshund|hummingbird|keycard|mouse|person|picture|screen|speaker|stack|table|television|tool
+home_office_0002	home_office	couch|pillow
+home_office_0002	home_office	bureau|chair|cup|deadbolt|door|frame|hat|mouse|sparkler
+home_office_0002	home_office	blind|book|brush|bureau|chair|cup|flipchart|jack|mouse|paper cutter|picture|remote|sparkler|toothpick
+home_office_0002	home_office	bookshelf|bottle|chess|picture|piggy bank|plate|toy|weight
+home_office_0003	home_office	bureau|chair|couch|frame|game board|pillow|printer|slow cooker|window screen
+home_office_0003	home_office	armoire|book|chair|couch|pegboard|picture|pillow|pulpit|remote|table top|typewriter|window screen
+home_office_0004	home_office	bed|cabinet|cat|chair|couch|erhu|microphone|penny|pillow|table|window screen
+home_office_0004	home_office	bag|blender|bureau|can|chair|doormat|person|shelf
+home_office_0004	home_office	bookcase|cat|cup|person|printed page|toy car
+home_office_0005	home_office	bottle|chair|computer chair|couch|cup|footrest|office window|picture|pillow|table|thermos
+home_office_0005	home_office	bookshelf|bureau|can|chair|computer chair|cup|dvd|frame|picture|tissue|typewriter|underdrawers|window
+home_office_0005	home_office	bookshelf|bureau|can|chair|cup|frame|picture|tissue|typewriter|waffle iron
+home_office_0005	home_office	bookshelf|bureau|chair|cup|frame|phonebook|picture|tape|typewriter
+home_office_0006	home_office	clip|couch|mahjong|pillow|shelf
+home_office_0006	home_office	bureau|chair|couch|lamp|laptop|picture|pillow
+home_office_0006	home_office	bed|bureau|chair|laptop|picture|pillow|shelf
+home_office_0006	home_office	album|book|bureau|chair|couch|dartboard|linen|mahjong|pillow|shelf|table
+home_office_0006	home_office	bed|book|can|chair|credit card|desk|inhalator|laptop|stool
+home_office_0007	home_office	box|door|fax|handbag|mirror|person|screen|shade|shelf
+home_office_0007	home_office	bag|book|bookshelf|bottle|box|bureau|chair|computer tower|couch|door|equipment|hassock|houseplant|lamp|laptop|person|picture|pillow|shelf
+home_office_0007	home_office	battery|bottle|box|bureau|can|cat|chair|couch|hassock|lamp|notepad|picture|pillow|plant|radiator|remote|shelf
+home_office_0008	home_office	album|bureau|cat|chair|coffee|computer|couch|lamp|remote|shelf|tissue
+home_office_0008	home_office	bottle|bureau|chair|keyboard|lamp|laptop|screen
+home_office_0008	home_office	book|bookshelf|chair|desk|jug|lamp|laptop|stool
+home_office_0008	home_office	book|cabinet|chair|couch|decanter|lamp|laptop|pillow|pot|remote|shelf|stool
+home_office_0009	home_office	book|chair|frame|person|shelf|table
+home_office_0009	home_office	chair|desk|door
+home_office_0009	home_office	couch|hinge|window screen
+home_office_0010	home_office	armoire|bag|cat|chair|chiffonier|desk|door|frame|keyboard|keycard|lamp|person|speaker
+home_office_0010	home_office	bookshelf|box|bureau|cat|chair|computer tower|frame|keyboard|keycard|lamp|monitor|notepad|person|shopper
+home_office_0010	home_office	bowl|box|cabinet|calendar|chair|desk|frame|monitor|notepad|person|picture|printer
+home_office_0010	home_office	backpack|book|bureau|cat|chair|cup|jack|lamp|person|picture|screen|speaker|stationery
+home_office_0011	home_office	bookshelf|box|couch|credit card|desk|door|frame|laundry|picture
+home_office_0011	home_office	backpack|bowl|chair|cup|desk|door|paper|picture|playing card|remote|schnauzer|shelf|stool|stuffed toy
+home_office_0011	home_office	bag|bookshelf|bureau|cat|chair|cup|desk|laptop|notepad|printer|remote
+home_office_0011	home_office	bag|cat|chair|chiffonier|detergent|door|doormat|handbag|keyboard|mirror|mouse|printer|socket
+home_office_0012	home_office	book|bookshelf|bottle|cabinet|chair|cup|desk|document|keyboard|person|printer|shelf
+home_office_0012	home_office	blind|bookshelf|bowl|can|chair|desk|dress shirt|frame|hardware|keyboard|person|picture|sheet music|shelf
+home_office_0012	home_office	chair|curtain|deadbolt|desk|door|fax|file cabinet|frame|fridge|pencil case|picture
+home_storage_0001	home_storage	bed|blind|book|bottle|box|cabinet|cat furniture|cat tree|chair|dolly|hamper|iron|ray|remote|window screen
+home_storage_0001	home_storage	bed|blind|book|bookshelf|box|cabinet|chair|dog|dog bed|hamper|otter|window screen
+home_storage_0001	home_storage	album|bookshelf|box|chair|chiffonier|dvd|fan|french bulldog|hamper|joker|window
+home_storage_0001	home_storage	bed|blind|bookshelf|bowl|box|chair|dachshund|frame|hamper|pulpit|stuffed toy|teddy
+home_storage_0001	home_storage	bed|blind|bottle|box|fax|gift|handsaw|lamp|pillow|ruler|trash can|wii
+indoor_balcony_0001	indoor_balcony	chair|hassock|stool|window
+indoor_balcony_0001	indoor_balcony	chair|hassock|houseplant|pillow|shade|stool
+laundry_room_0001	laundry_room	bag|barrel|bottle|bottle cap|cabinet|can|deadbolt|door|garbage|pall|washing machine
+laundry_room_0001	laundry_room	bag|bottle|cabinet|hamper|laundry|washing machine|workbench
+laundry_room_0001	laundry_room	bag|bottle|fume hood|handbag|inhalator|washing machine
+office_kitchen_0001	office_kitchen	cabinet|can|counter|dishsoap|drawer|faucet|humidifier|juicer|lens|microwave|mineral water|printer|sink|stool|tool
+office_kitchen_0001	office_kitchen	battery|bin|box|counter|fax|mineral water|printer|shelf|stand|underdrawers
+office_kitchen_0001	office_kitchen	bag|bottle|can|cassette deck|counter|drawer|faucet|juicer|microwave|shelf|sink|towel
+office_kitchen_0002	office_kitchen	basket|box|can|chair|clock|desk|door|faucet|fridge|oven|plate|shelf|sink|sphere
+office_kitchen_0002	office_kitchen	bottle|cabinet|chair|clock|desk|faucet|fridge|shelf|sink|toaster|towel
+office_kitchen_0002	office_kitchen	bottle|bowl|faucet|product|roll|shelf|sink|towel
+office_kitchen_0002	office_kitchen	board|calendar|can|chair|cup|desk|door|hamper|plate|radar|tissue|trash can
+office_kitchen_0003	office_kitchen	board|chair|corkboard|cup|desk|fridge|handbag|ratchet|remote|socket|tassel|towel
+office_kitchen_0003	office_kitchen	bottle|can|coffee machine|counter|cup|drawer|exhaust hood|faucet|fume hood|jug|maple syrup|shelf|sink|socket|tissue|typewriter|underdrawers
+office_kitchen_0003	office_kitchen	box|cabinet|can|chair|desk|door|faucet|fridge|gadget|handbag|shelf|sink|stool
+playroom_0002	playroom	bed|box|cabinet|handbag|keyboard|radiator|remote|table|window
+playroom_0002	playroom	basket|bed|blind|box|closet|hamper|inking pad|pillow|radiator|table|window
+playroom_0002	playroom	adhesive tape|armoire|book|cassette deck|chair|closet|clutch bag|door|inking pad|loom|remote|shelf|stereo|table|television|window
+playroom_0003	playroom	bin|can|chair|computer tower|desk|door|frame|handle|lamp|liner|pencil case|person|picture|pipe bowl|plug|remote|screen|thermos
+playroom_0003	playroom	barrel|bed|chair|couch|desk|dvd|frame|handbag|pencil case|person|picture|print|shoe|sphere|table|thermos|woodworking plane
+playroom_0003	playroom	cabinet|couch|cowbell|dog bed|inking pad|ladder|penny|pillow|salamander|socket|stationery|table|television|tool|toy gun|woodworking plane
+playroom_0003	playroom	abacus|chair|clogs|conch|couch|desk|frame|hassock|nail polish|person|picture|pillow|remote|rubik's cube|salamander|table tennis table|woodworking plane
+playroom_0003	playroom	armoire|backpack|bandage|battle rope|can|cat furniture|chair|door|easel|footwear|frame|picture|schnauzer|slipper|slow cooker
+playroom_0004	playroom	bureau|cabinet|chair|cup|guzheng|person|poker card|slipper|sphere|stationery
+playroom_0004	playroom	beanbag|cabinet|chair|converter|curtain|fridge|lid|shelf|slipper|television|underdrawers
+playroom_0004	playroom	bed|bit|blanket|chair|clothespin|couch|door|duffel|hassock|pillow|ratchet|room divider|shade|throne
+playroom_0004	playroom	backpack|cabinet|can|chair|cup|dog bed|erhu|frame|television|throne|toaster|underdrawers
+playroom_0005	playroom	abacus|blanket|box|bureau|can|couch|lamp|mirror|pillow|remote|stool|table|window sill
+playroom_0005	playroom	airplane window|couch|erhu|frame|hassock|lamp|picture|pillow|remote|stool|television|window
+playroom_0005	playroom	automobile model|book|bottle|chair|cocktail shaker|counter|cup|desk|door|frame|inking pad|mirror|person|picture|plate|scroll|stool
+playroom_0005	playroom	crab|doormat|frame|hassock|mirror|picture|radiator|room divider
+playroom_0005	playroom	chair|cup|lamp|picture frame|stool|vase
+playroom_0005	playroom	blanket|book|couch|desk|frame|garment|jack|linen|person|picture|socket|stool|television
+playroom_0006	playroom	cabinet|chair|clock|door|drill|frame|french bulldog|jack|king crab|mower|picture|pulpit|ray|room divider|shelf|television|woodworking plane
+playroom_0006	playroom	blind|bottle|cabinet|cassette deck|chair|cloak|doll|door|mower|picture|pulpit|radiator|remote|socket|television|toy gun
+playroom_0006	playroom	board|box|bureau|couch|hassock|lock|notepad|picture|speaker|table|window screen
+playroom_0006	playroom	book|door|doormat|envelope|hassock|passbook|potholder|sensor
+playroom_0006	playroom	banana|bill|couch|desk|doormat|hassock|passbook|print|pulpit|towel|whiteboard
+playroom_0007	playroom	book|chair|chiffonier|cup|desk|fax|frame|mixing bowl|pencil case|pheasant|picture|razor|spice rack
+playroom_0007	playroom	barrel|basket|box|chair|chiffonier|desk|dolly|fan|frame|knife|mirror|penny|picture|shelf|stool|toy|turkey
+playroom_0007	playroom	bowl|box|cabinet|chair|coffee machine|dolly|frame|fridge|helmet|notepaper|picture|pot|shelf|speaker|stool|trash can
+playroom_0008	playroom	box|chair|chiffonier|doll|duffel|hassock|pillow|ratchet|stool|weight
+playroom_0008	playroom	backpack|book|box|cabinet|chair|couch|cup|fire hose|light switch|picture|pillow|rubik's cube|towel|tree frog
+playroom_0008	playroom	abacus|basket|bed|door|hamper|jigsaw puzzle|person|picture|potholder|sensor|socket|sparkler|toy
+playroom_0008	playroom	basket|box|cabinet|chair|counter|cup|picture|playing card|poker chip|shelf|socket|stationery|towel|toy|underdrawers|window
+playroom_0008	playroom	barrel|cabinet|counter|cup|drawer|hotplate|journal|mirror|penny|print|printed page|shelf|starfruit|switch|towel|underdrawers
+printer_room_0001	printer_room	cabinet|file|file cabinet|pegboard|picture|prescription|socket|towel
+printer_room_0001	printer_room	abacus|blackboard|book|bottle|cabinet|oven|printer|remote|shelf|spice rack|window screen
+printer_room_0001	printer_room	abacus|board|book|calendar|can|inking pad|mahjong|shelf|typewriter
+reception_room_0001	reception_room	board|book|chair|chess|fan|frame|picture|table
+reception_room_0001	reception_room	bank card|book|bureau|calendar|can|chair|desk|game board|laptop|picture|pin|printer|tissue|typewriter
+reception_room_0001	reception_room	bureau|chair|heater|monitor|office window|poker card|printer|thermos|tissue|trash can|typewriter
+reception_room_0001	reception_room	bin|book|bureau|chair|houseplant|keyboard|linen|mouse|person|printer|speaker|tissue
+reception_room_0001	reception_room	book|bureau|cat|chair|document|frame|keyboard|keycard|mouse|notepad|person|phone|printed page|shelf|tissue|typewriter
+reception_room_0001	reception_room	couch|houseplant|picture|print|socket
+reception_room_0002	reception_room	chair|doormat|houseplant|picture frame|table
+reception_room_0002	reception_room	chair|desk|doormat|houseplant|lamp|picture frame|stool|table|tree
+reception_room_0002	reception_room	basket|blackboard|box|chair|frame|furniture|houseplant|shelf
+reception_room_0002	reception_room	album|chair|doormat|flask|frame|game board|houseplant|mirror|office window|picture frame|radio|shelf|table|vase
+reception_room_0003	reception_room	bishop|chair|coffee|couch|picture|pillow|socket
+reception_room_0003	reception_room	converter|couch|desk|lamp|picture|pillow
+reception_room_0003	reception_room	bench|bureau|couch|houseplant|keyboard|lamp|picture|pillow|remote|table|yoga mat
+reception_room_0003	reception_room	bench|board|chair|couch|door|doormat|drain|houseplant|mirror|picture|pillow
+reception_room_0003	reception_room	album|bench|bureau|chair|couch|door|doormat|erhu|lamp|picture|pillow|succulent|table
+reception_room_0004	reception_room	chair|doormat|houseplant|inking pad|lamp|mistletoe|person|picture|sensor|table
+reception_room_0004	reception_room	air conditioning|chair|chiffonier|cone|door|doormat|floral arrangement|flower|frame|table
+study_0001	study	cabinet|chiffonier|dishsoap|doormat|doorplate|flower|houseplant|oven|picture|shower|spice rack
+study_0001	study	basket|beret|board|box|bureau|chair|cup|monitor|mouse|note|person|picture|printer|shirt
+study_0001	study	box|chair|computer|frame|notepad|person|picture|printer|shirt
+study_0001	study	amplifier|chiffonier|creature|easter bunny|handle|picture|plant|socket|stool
+study_0001	study	box|can|chair|desk|fairy|frame|inhalator|keyboard|monitor|person|picture|printer|shirt|shoe|skylight|tissue
+study_0002	study	bag|box|bureau|cat|chair|couch|deadbolt|desk|footrest|frame|keyboard|picture|radiator|shelf|television|thermos
+study_0002	study	armoire|bed|box|chair|fax|frame|keyboard|laptop|person|pillow|printer|remote
+study_0002	study	armadillo|bag|book|chair|clock|document|frame|nightstand|picture|television|wrench
+study_0002	study	armoire|book|bureau|chair|clock|couch|cup|fax|frame|laptop|person|pillow|shelf|smartphone|television|thermos|typewriter|window screen
+study_0003	study	abacus|book|chair|erhu|piano|sensor|window
+study_0003	study	armoire|bureau|cabinet|chair|couch|lamp|pillow|sensor|shelf
+study_0003	study	book|bookcase|chair|chiffonier|pillow|socket
+study_0003	study	book|bureau|cup|easter bunny|fax|journal|origami|pall|picture frame|piggy bank|socket|terrarium|tissue
+study_0004	study	bureau|chair|door|doormat|radiator|socket
+study_0004	study	chair|door|pillow|shelf
+study_0004	study	chair|chiffonier|couch|pillow|underdrawers
+study_0005	study	album|book|chiffonier|closet|couch|keyboard|pillow|screen|socket
+study_0005	study	blind|cat|couch|doormat|pillow|stool
+study_0006	study	candle|couch|erhu|flower|handbag|holder|nightstand|pendulum|socket|tape|vase
+study_0006	study	bill|chiffonier|couch|erhu|flower|handbag|nightstand|picture|pillow|socket|starfish|vacuum
+study_0006	study	amplifier|cabinet|chair|corset|couch|erhu|fridge|jack|lamp|nightstand|speaker
+basement_0001	basement	air conditioning|barrel|box|cabinet|can|chair|desk|fridge
+basement_0001	basement	basket|battle rope|box|chair|fridge|ladder|radar|screen|stool|trash can
+basement_0001	basement	barrel|board|bottle|box|cabinet|can|cane|chair|cup|desk|handbag|shelf|washing machine
+basement_0001	basement	basket|bathrobe|bottle|cabinet|chair|cup|desk|hamper|handbag|jug|sink|washing machine
+basement_0001	basement	bench|bowl|box|chair|cowbell|handsaw|helmet|lens|mixing bowl|picture|stationary bicycle
+basement_0001	basement	barrel|bin|box|coffeepot|desk|dishrag|glove|lamp|plate|pot|workbench
+basement_0001	basement	accordion|bin|box|dishrag|pitcher plant|slow cooker|tool|towel|tree frog
+bathroom_0053	bathroom	bottle|cabinet|curtain|dishrag|doormat|drawer|dustpan|lid|napkin|pall|potty|sink|towel|tub|waste|water tank
+bathroom_0053	bathroom	bottle|cabinet|cocktail shaker|curtain|decanter|drawer|faucet|freshener|holder|lamp|razor|shower|sink|socket|thermos|tool|towel|tub
+bathroom_0054	bathroom	cabinet|can|curtain|deadbolt|door|drawer|fixture|mirror|napkin|potty|sink|towel|water tank
+bathroom_0055	bathroom	brush|cabinet|can|curtain|dishrag|dishsoap|door|eggbeater|faucet|heater|hibiscus|lid|mirror|person|potty|sink|soap|tissue|towel|tub|water tank
+bathroom_0055	bathroom	bottle|brush|cabinet|can|can opener|clipper|counter|curtain|drawer|faucet|lid|mat|mirror|person|potty|sink|sponge|tissue|toothpaste|towel|tub|water tank
+bathroom_0055	bathroom	basket|box|curtain|dishrag|handbag|hat|jacuzzi
+bathroom_0056	bathroom	cabinet|counter|curtain|dishsoap|door|faucet|freshener|hinge|lid|mirror|potty|sink|tape|towel|tub|water tank
+bathroom_0056	bathroom	curtain|detergent|drain|faucet|radar|shelf|shower head|toilet seat|towel|towel bar|water tank
+bathroom_0056	bathroom	bathrobe|cabinet|counter|crowbar|cup|dishsoap|faucet|mirror|potty|razor|sauce|sink|towel|towel bar
+bathroom_0057	bathroom	album|basket|bath mat|door|doormat|pall|potty|switch|toilet seat|tool
+bathroom_0057	bathroom	cabinet|crowbar|dishsoap|drain|fixture|lid|shelf|sink|stocking|switch|tube
+bathroom_0058	bathroom	cabinet|counter|dishrag|door|doormat|handle|lid|pipe|plaque|potty|shower|sink|toilet seat|towel|tub|water tank|window screen
+bathroom_0058	bathroom	airplane window|bath|bath mat|cabinet|coffee bean|counter|dishrag|handle|maple syrup|pall|sensor|shaving cream|sink|sugar bowl|toothbrush
+bathroom_0058	bathroom	bath|cabinet|cocktail shaker|counter|crowbar|cup|faucet|mirror|sensor|sink|toothbrush
+bathroom_0060	bathroom	bath|bottle|cabinet|clipper|counter|deadbolt|doormat|drawer|potty|print|shampoo|sink|tissue|toilet bowl|toilet seat|towel bar
+bathroom_0060	bathroom	bath|bottle|cabinet|crowbar|doormat|faucet|handle|holder|potty|ratchet|razor|sink|toilet bowl|toilet seat|towel|vanity|water tank
+bathroom_0060	bathroom	clothespin|handle|shampoo|succulent|toiletry|toothpaste|tub
+bedroom_0132	bedroom	backpack|bed|can|cat|curtain|hamper|lamp|nightstand|picture|pillow
+bedroom_0133	bedroom	basket|bed|closet|curtain|headboard|iron|mirror|pillow|ratchet|spice rack
+bedroom_0133	bedroom	bed|bedcover|blanket|chair|cup|lamp|picture|pillow|stool|yoga mat
+bedroom_0133	bedroom	bed|bowl|chair|chiffonier|lamp|picture|pillow|speaker|typewriter|window
+bedroom_0133	bedroom	bed|bowl|chair|curtain|lamp|nightstand|picture|pillow|shade|towel|window
+bedroom_0133	bedroom	bed|bookshelf|can|chair|chiffonier|curtain|lamp|nightstand|person|pillow|printer|shoe|sweat pant|towel
+bedroom_0134	bedroom	armadillo|bed|canopy bed|chair|fax|hamper|nightstand
+bedroom_0134	bedroom	bed|cat|closet|gargoyle|nightstand|pulpit|radiator|remote|towel
+bedroom_0134	bedroom	bed|blanket|cup|door|dvd|nightstand|pillow|switch
+bedroom_0135	bedroom	blind|box|cat|chair|closet|desk|iron|jack|laptop|mouse|printer|screen|window screen
+bedroom_0135	bedroom	basket|blind|board|book|can|chair|desk|drawer|dresser|laptop|poker chip|printer|socket
+bedroom_0135	bedroom	backpack|basket|bed|can|computer chair|desk|laptop|nightstand
+bedroom_0135	bedroom	backpack|bed|chiffonier|flower|frame|king crab|lamp|person|plug|socket
+bedroom_0136	bedroom	bed|blanket|cane|cat|chiffonier|couch|doormat|dvd|french bulldog|headboard|shoe
+bedroom_0136	bedroom	bed|bottle|chair|desk|mouse|nightstand|printer|radiator|screen|speaker|underdrawers
+bedroom_0136	bedroom	bureau|can|closet|computer tower|hamper|humidifier|mouse|nightstand|printer|screen|speaker|underdrawers
+bedroom_0136	bedroom	bed|bedcover|cat|chiffonier|curtain|drawer|duvet|handkerchief|nightstand|pomeranian|shelf|toolbox
+bedroom_0137	bedroom	abacus|blanket|chair|chiffonier|curtain|desk|fax|keycard|phone
+bedroom_0137	bedroom	backpack|bed|bill|blue artist|box|curtain|jacket|laptop|pillow|ratchet|shoe|socket|television
+bedroom_0137	bedroom	book|bowl|chair|chiffonier|converter|curtain|frame|lamp
+bedroom_0138	bedroom	blind|doberman|duvet|headboard|inhalator|keycard|nightstand|pillow
+bedroom_0138	bedroom	bed|blanket|blind|bookshelf|bowl|box|cat|chair|duvet|picture|socket
+bedroom_0138	bedroom	chair|chiffonier|cup|picture|socket
+bedroom_0139	bedroom	bed|bottle|box|can|clock|converter|inking pad|nightstand|pillow|wall lamp
+bedroom_0139	bedroom	bed|box|cabinet|cup|inhalator|inking pad|keycard|nightstand|phone|pillow|woodworking plane
+bedroom_0139	bedroom	basket|bed|boxer|cat|chair|deadbolt|door|heater|hinge|pillow|window
+bedroom_0140	bedroom	bed|bottle|can|chiffonier|curtain|desk|jacket|lamp|nightstand|pillow
+bedroom_0140	bedroom	battery|bottle|cabinet|can|cat|cup|curtain|frame|garment|inhalator|lamp|nightstand|pillow
+bedroom_0140	bedroom	basket|bedcover|bookcase|cabinet|can|chiffonier|door|hinge|humidifier|iron|mouse|plug|waffle iron
+bedroom_0140	bedroom	basket|box|cat|dishrag|door|doormat|drawer|dresser|remote|schnauzer|socket|tassel|underdrawers
+dining_room_0037	dining_room	apple|board game|book|bowl|chair|cloak|fruit|pulpit|screen|table|unicorn|window
+dining_room_0037	dining_room	abacus|album|belt|bill|book|bottle|bow tie|cabinet|chair|desk|houseplant|laptop|mouse|pants|picture|tissue|window screen
+dining_room_0037	dining_room	amplifier|book|bottle|bowl|chair|chiffonier|couch|frame|lamp|pants|picture|pillow|place mat|plate|scale|senior|shelf|table|waffle iron|window|yoga mat
+dining_room_0037	dining_room	bottle|box|chair|chiffonier|christmas decoration|clock|couch|desk|document|ipad|journal|lamp|mouse|mousepad|phonebook|picture|pillow|plate|radio|stack
+dining_room_0037	dining_room	book|bottle|cake stand|chair|cup|microwave|picture|playing card|shelf|stack|table|wreath
+dining_room_0038	dining_room	closet|hinge|lamp|picture
+dining_room_0038	dining_room	chair|cup|shelf|table|towel
+dining_room_0038	dining_room	book|bottle|chair|curtain|picture|place mat|printed page|table|towel|window
+home_office_0013	home_office	basket|board|box|chair|computer tower|desk|folder|hamper|hassock|mouse|pen|printer|screen|shelf
+home_office_0013	home_office	can|cd player|chair|computer tower|desk|file cabinet|keyboard|lamp|monitor|mouse|pillow|printer|shelf|speaker|tissue
+home_office_0013	home_office	armoire|book|bottle|chair|desk|fax|file cabinet|frame|keyboard|mouse|printer|screen|speaker
+home_office_0014	home_office	book|bookshelf|chair|christmas ball|computer|desk|erhu|extension cord|keyboard|mouse|plug|shade|stool
+home_office_0014	home_office	blind|bureau|cabinet|calendar|chair|clock|desk|fax|keyboard|monitor|mouse|pall|phone|room divider|underdrawers|vase|window|wreath
+home_office_0014	home_office	basket|bureau|chair|chess|computer|inking pad|jack|mouse|remote|speaker|webcam|window
+home_office_0014	home_office	amplifier|box|converter|door|handbag|mirror|printer|socket|stand|vacuum|waste|water tank
+kitchen_0055	kitchen	aloe vera|bottle|can|coffee machine|dishrag|exhaust hood|fridge|handle|hinge|knocker|oak|shelf|sink
+kitchen_0055	kitchen	bottle|bowl|cabinet|coffee machine|coffeepot|counter|faucet|handle|microwave|shelf|sink|stove|toaster|towel
+kitchen_0056	kitchen	bottle|bowl|cabinet|can|counter|cup|dairy|faucet|figurine|home appliance|juice|knife|orange juice|plate|razor|satay|shelf|sink|slow cooker|spoon|underdrawers
+kitchen_0056	kitchen	bow tie|cabinet|coffee machine|curtain|fridge|juicer|king crab|person|radiator|ratchet|shelf|stove|sweat pant|television|underdrawers|window
+kitchen_0056	kitchen	bottle|bowl|cabinet|calendar|counter|cream pitcher|frame|fridge|heater|keycard|microwave|plaque|pressure cooker|shelf|stove
+kitchen_0056	kitchen	bottle|bowl|can|cat|chair|corkboard|counter|exhaust hood|frame|fridge|knob|microwave|orange juice|person|picture|plaque|plate|shelf|sink|stationery|tissue|whiteboard
+kitchen_0057	kitchen	blowfish|bowl|chair|corkboard|floral arrangement|frame|fridge|fruit|lamp|picture|place mat|switch|table
+kitchen_0057	kitchen	chair|dish washer|food processor|fridge|oak|pants|person|shelf|shoe|sink|thermostat
+kitchen_0057	kitchen	can|dish washer|dishsoap|exhaust hood|extractor|food processor|juicer|microwave|napkin|oak|pall|person|shelf|shirt|shoe|sink|socket|stove|sweat pant
+kitchen_0057	kitchen	can|coffeepot|dish washer|door|exhaust hood|food processor|neckband|pall|person|shaving cream|shelf|shirt|sink|socket|stove
+kitchen_0058	kitchen	banana|bottle|bowl|coffee machine|dairy|dishrag|extinguisher|fridge|fruit|grater|hamper|microwave|oven|shelf|sink|stool|stove|table|vent
+kitchen_0058	kitchen	basket|bottle|bowl|coffee machine|exhaust hood|extinguisher|fridge|fruit|hassock|microwave|oven|starfruit|stool|stove|table|towel
+kitchen_0058	kitchen	can|coffee machine|counter|dish washer|dishrag|exhaust hood|microwave|oven|pall|room divider|stove
+kitchen_0059	kitchen	aloe vera|apple|bottle|cabinet|coffee machine|counter|crowbar|cup|exhaust hood|fridge|glass plate|microwave|oak|oven|person|print|shelf|stove|toaster
+kitchen_0059	kitchen	cabinet|counter|fridge|grater|plate|pocketknife|print|reamer|shelf|sink|towel|tray|woodworking plane
+kitchen_0059	kitchen	basket|cabinet|can opener|counter|dishsoap|peeler|ratchet|sensor|sink|socket|tea set|towel|tray
+kitchen_0060	kitchen	basket|bottle|cabinet|coffee machine|cup|dish washer|fridge|mirror|plate|shelf|sink|stool
+kitchen_0060	kitchen	basket|bottle|coffee machine|condiment|cream pitcher|cup|exhaust hood|faucet|microwave|oak|picnic basket|plate|shelf|sink|stove|window
+kitchen_0060	kitchen	bottle|cooker|counter|doorplate|oven|person|razor|shelf|socket|stove|towel
+kitchen_0060	kitchen	barrel|bottle|box|desk|door|easel
+living_room_0081	living_room	bookshelf|cabinet|can|couch|door|handbag|lamp|mirror|pillow|shade|television|tissue
+living_room_0081	living_room	bowl|box|couch|dishrag|door|lamp|paperweight|picture|pillow|radiator|table|weight|window
+living_room_0081	living_room	battery|box|chair|couch|dishrag|door|flower|heater|lamp|mantelpiece|mouse|picture|pillow|remote|speaker|table
+living_room_0081	living_room	backpack|bookshelf|box|couch|dishrag|french bulldog|lamp|pall|picture|pillow|screen|tape|weight|weight scale|window
+living_room_0081	living_room	anchor|bookshelf|bowl|box|chair|chess|couch|handbag|lamp|office cubicle|picture|pillow|window
+living_room_0082	living_room	converter|crowbar|fan|fern|pipe|plug|tape|toolbox|window screen
+living_room_0082	living_room	bookshelf|bureau|cat|cd|chair|cup|fan|keyboard|lamp|monitor|mouse|plug|thermos
+living_room_0082	living_room	alarm|bin|box|chair|desk|file cabinet|loom|person|roller skates|shelf|shoe|toolbox
+living_room_0082	living_room	alarm|blender|chair|credit card|cup|desk|file cabinet|handbag|hat|person|print|shirt|stationery
+living_room_0083	living_room	can|chair|couch|frame|lamp|picture|pillow|plate|senior|shade|table
+living_room_0083	living_room	box|cat|chair|chiffonier|couch|flower|heater|mirror|paperweight|person|picture|pillow|screen|shade|shelf|tassel|thing|vase|window
+living_room_0083	living_room	candle|chair|chiffonier|cocker|couch|frame|heater|office window|person|pillow|radar|screen|socket
+living_room_0084	living_room	banana|bill|bottle|chiffonier|clip|coffee machine|couch|desk|fridge|microwave|socket|starfruit|table top
+living_room_0084	living_room	air conditioning|book|chiffonier|couch|cup|curtain|doormat|heater|shade|table|table top
+living_room_0084	living_room	basket|book|couch|cup|curtain|deadbolt|door|handle|heater|lamp|plate|remote|table
+living_room_0084	living_room	blind|bookcase|chair|couch|curtain|deadbolt|frame|gift|heater|lamp|passbook|tree frog
+living_room_0085	living_room	bedcover|chip|hamper|office cubicle|paperweight|pillow|plate|television|tv cabinet|wine cooler
+living_room_0085	living_room	accordion|ashtray|cabinet|chair|dog|door|magazine|pillow|poker card|pot|table
+living_room_0086	living_room	album|amplifier|chair|chiffonier|joystick|plate|remote|shelf|table|television|towel
+living_room_0086	living_room	basket|chair|couch|doormat|keycard|mantelpiece|paperweight|picture|pillow|remote|shelf|speaker|stool|thing|toy|woodworking plane
+living_room_0086	living_room	cat|chiffonier|couch|curtain|electronic|erhu|picture|pillow|remote|shelf|table
+living_room_0086	living_room	ashtray|calculator|christmas ball|couch|curtain|lamp|phone|picture|pillow|radio|remote|table|woodworking plane
+living_room_0086	living_room	backpack|basket|bin|chair|chess|chessboard|couch|curtain|doormat|dvd|lamp|picture|pillow|stool|table|table top
+living_room_0086	living_room	amplifier|chair|doormat|dvd|handbag|lamp|picture|speaker|table|television|throne|tv cabinet
+living_room_0087	living_room	bicycle|bicycle wheel|can|chair|desk|lamp|lock|mirror|person|pulpit|wrench
+living_room_0087	living_room	bottle|buffet|chair|chess|cup|desk|fan|fume hood|glasses|keycard|lamp|speaker|stool|towel
+living_room_0087	living_room	bed|bottle|bureau|chair|chessboard|clock|dishrag|easter bunny|flipchart|hamper|lamp|mouse|screen|subwoofer|table|thermos
+living_room_0087	living_room	cat tree|couch|cup|flipchart|glass plate|jacket|phone|pillow|shelf|table|towel
+living_room_0087	living_room	bookshelf|bottle|chiffonier|couch|dog|handbag|hat|pillow|speaker|stool|underdrawers
+office_0018	office	bin|bottle|can|chair|desk|houseplant|laptop|picture|screen|tissue
+office_0019	office	can|chair|clock|credit card|desk|keyboard|laptop|mouse|phone
+office_0019	office	basket|bureau|chair|chess|cup|desk|electronic|frame|person|phone|picture|picture frame|typewriter|window
+office_0019	office	box|bureau|chair|computer tower|fax|freshener|keyboard|keycard|mouse|notepad|tape|television|thermostat
+office_0020	office	bottle|box|bureau|can|cat|cd|chair|chiffonier|computer chair|drawer|drill|flipchart|frame|hinge|keyboard|mirror|screen|shelf
+office_0020	office	bottle|bureau|cabinet|can|chair|clock|computer|cup|easter bunny|faucet|frame|keyboard|laptop|mirror|mouse|picture|reamer
+office_0021	office	board|book|bureau|chair|cup|frame|lamp|paper|print|printer|screen|shelf|speaker|tissue|window
+office_0021	office	bowl|box|cabinet|chair|joker|picture|print|printer|table
+office_0021	office	basket|box|chair|dragon|fax|frame|office window|picture|print|sea urchin|shelf|typewriter
+office_0022	office	backpack|board|box|can|chair|cup|desk|fan|file cabinet|office window|pen|screen|shelf|stool
+office_0022	office	album|box|cabinet|can|couch|fax|office window|pillow|razor|table|window screen
+office_0022	office	chair|couch|floral arrangement|flower|table|vase
+office_0022	office	album|box|chair|couch|office window|shelf|stylus|television|tree
+office_0022	office	board|book|bottle|box|cabinet|chair|file cabinet|keyboard|stationery|stool|stylus
+office_0023	office	box|bureau|chair|dog|flag|keyboard|ladder|picture|picture frame|poker card|rack|shelf|whiteboard
+office_0023	office	bookshelf|box|bureau|calculator|chair|chess|fax|joker|keyboard|laptop|picture|poker card|rack|shelf
+office_0024	office	abacus|board|bureau|can|chair|cup|hornet|lamp|laptop|mirror|ruler|tissue|weight
+office_0024	office	bag|board|bottle|bureau|cabinet|can|chair|cup|door|envelope|flower|frame|handbag|keyboard|lamp|microwave|person|screen|shelf|vase
+office_0024	office	bag|basket|bed|box|cabinet|carnation|chair|floral arrangement|frame|glass|person|robot|speaker|vase|woodworking plane
+office_0024	office	album|basket|bookshelf|bottle|box|bureau|cabinet|easter bunny|flower|frame|jack|lamp|print|product|shelf|tool|tree frog
+office_0025	office	board|bottle|box|bureau|chair|handbag|houseplant|mahjong|person|phonebook|picture|thermos|vase
+office_0025	office	bedding|book|bookshelf|bureau|chair|crate|fax|folder|hamper|hinge|keycard|mirror|picture|tree frog
+office_0026	office	board eraser|chair|pillow|socket|table|thermostat
+office_0026	office	board eraser|chair|lamp|pillow|socket|stool|table|wall lamp
+office_0026	office	alarm|blackboard|can|chair|coffee|couch|person|pillow|socket|table
+office_0027	office	backpack|bottle|bow tie|box|cabinet|chair|converter|dog|dvd|handbag|keyboard|lamp|laptop|person|shirt|slipper|tree frog|whiteboard
+office_0027	office	air conditioning|backpack|bottle|bow tie|cabinet|chair|chess|dog|folder|keyboard|laptop|necklace|penny|person|poker chip|screen|shirt|shoe|slipper|television
+office_0027	office	cabinet|can|chair|cup|desk|folder|keyboard|person|sandal|shelf|stool
+office_0027	office	blackboard|board eraser|chair|lanyard|mirror|person|socket
+office_0027	office	battery|cabinet|chair|cup|deadbolt|door|keyboard|mouse|screen|thermos|unicorn
+office_0027	office	bureau|cabinet|chair|cup|easter bunny|keyboard|lamp|mouse|paper|remote|speaker|stationery|thermos
+student_lounge_0001	student_lounge	alarm|book|can|chair|couch|desk|pillow|shelf|slot|table
+student_lounge_0001	student_lounge	book|chair|desk|lightning rod|playing card|poker chip
+student_lounge_0001	student_lounge	bureau|chair|cue|lightning rod|shelf|whiteboard
+student_lounge_0001	student_lounge	air conditioning|box|chip|desk|door|extension cord|inking pad|plaque|pulpit|socket|stool|table tennis table|yoga mat
+student_lounge_0001	student_lounge	box|chair|chiffonier|chip|deadbolt|desk|door|extension cord|remote|slot
+study_0007	study	bookshelf|couch|pillow
+study_0007	study	bookshelf|chair|couch|erhu|inking pad|jack|origami|pillow|radar|shelf|stool|table
+study_0008	study	cabinet|can|clip|drill|sensor
+study_0008	study	bed|chiffonier|fan|towel|woodworking plane
+bathroom_0007	bathroom	bottle|cabinet|crowbar|deadbolt|handle|mirror|potty|register|shampoo|soap|toilet paper|towel
+bathroom_0007	bathroom	bottle|box|cooking spray|cup|curtain|dishsoap|handle|jacuzzi|mirror|reamer|shampoo|sink|socket|vanity
+bathroom_0008	bathroom	cabinet|can opener|dishsoap|handle|jacuzzi|potty|sink|vanity|water tank
+bathroom_0009	bathroom	cabinet|counter|crayon|curtain|dishsoap|fixture|knob|mirror|potty|sink|tub
+bathroom_0010	bathroom	bathrobe|bottle|cabinet|crowbar|dishrag|freshener|jacuzzi|lid|picture|shampoo|spice rack
+bathroom_0010	bathroom	bottle|cabinet|cap|cup|faucet|fixture|frame|inhalator|jacuzzi|lid|mirror|person|shampoo|shower head|sink|socket|tape|towel
+bathroom_0011	bathroom	bottle|crowbar|cup|curtain|handbag|hotplate|napkin
+bathroom_0011	bathroom	bottle|crowbar|dishsoap|fixture|mirror|sink
+bathroom_0012	bathroom	bathroom sink|bidet|bottle|cabinet|crowbar|cup|curtain|dishrag|dishsoap|faucet|laundry|mirror|picture|sink
+bathroom_0012	bathroom	barrel|bathroom sink|bottle|box|cabinet|crowbar|cup|curtain|mirror|origami|person|picture|shampoo|sink|tissue|toilet seat|waste|window screen
+bathroom_0012	bathroom	bottle|bowl|cabinet|dishrag|flower|frame|furniture|tissue|toothpaste|turkey
+bathroom_0013	bathroom	bathrobe|bed|bottle|cabinet|dishsoap|faucet|lamp|microwave|mirror|person|shelf|sink|tissue|toilet seat|toothpaste|towel|window
+bathroom_0013	bathroom	bottle|can|chrysanthemum|cup|dishsoap|faucet|flower|lamp|mirror|person|sink|soap dispenser
+bathroom_0014	bathroom	can opener|counter|dishsoap|faucet|lamp|mirror|napkin|pitcher plant|shower|sink|towel|window screen
+bathroom_0014	bathroom	bath mat|blowfish|cooking spray|fossil|lid|mirror|shampoo|vanity|vent|weight scale
+bathroom_0015	bathroom	basket|cabinet|dishsoap|door|faucet|handle|mirror|sink|socket|towel
+bathroom_0015	bathroom	bathroom accessory|bathroom door|cabinet|faucet|fixture|mirror|sink|towel|tub
+bathroom_0016	bathroom	cabinet|counter|cup|curtain|dishsoap|drawer|faucet|hair drier|mirror|person|picture|pitcher plant|plate|shower head|sink|switch|tissue|towel|towel bar|underdrawers
+bathroom_0016	bathroom	cabinet|crowbar|curtain|dishsoap|flower|mirror|picture|potty|soap|toilet bowl|toilet seat|towel|vase
+bathroom_0016	bathroom	cabinet|counter|curtain|handle|mirror|picture|potty|toilet bowl
+bathroom_0017	bathroom	cabinet|cup|curtain|doormat|doorplate|drawer|lamp|mirror|sensor|sink|tub
+bathroom_0017	bathroom	bath|cabinet|dishsoap|doormat|fixture|sensor|toothpaste
+bathroom_0017	bathroom	basket|cabinet|coatrack|counter|dishsoap|faucet|flower|lid|mirror|picture|potty|shelf|sink|spice rack|tissue|towel|underdrawers|vase
+bathroom_0018	bathroom	bath|bottle|cabinet|counter|cup|dishsoap|drawer|fixture|lamp|mirror|sink|skylight|stirrer|tissue|toothbrush|toothpaste|underdrawers
+bathroom_0018	bathroom	bottle|cabinet|counter|crowbar|drawer|fixture|mirror|sensor|sink|tissue|towel|tub|waste
+bathroom_0018	bathroom	bath|bathroom window|cabinet|crowbar|doormat|faucet|mirror|sensor|shower|sink|toothpaste|towel
+bathroom_0019	bathroom	bottle|cosmetics mirror|cup|faucet|fixture|mirror|napkin|shelf|shower|sink|toilet bowl|towel|vanity
+bathroom_0019	bathroom	box|cabinet|flower|lid|potty|shower|sink|towel|tub|vase|water tank
+bathroom_0020	bathroom	basket|cabinet|counter|dishsoap|door|drawer|faucet|freshener|handle|keycard|laundry|picture|shower|toilet bowl|towel
+bathroom_0020	bathroom	bag|bathrobe|beaker|bill|box|cabinet|counter|dishrag|dishsoap|drawer|fixture|humidifier|napkin|potty|sink|toilet bowl|tree frog
+bathroom_0021	bathroom	bin|cabinet|can|cat|dishrag|door|drawer|garbage|handle|hinge|laundry|lid|picture|potty|sink
+bathroom_0021	bathroom	box|cabinet|cup|dishrag|dishsoap|door|faucet|hinge|mirror|mousetrap|picture|ratchet|razor|sink|towel|underdrawers
+bathroom_0022	bathroom	bathroom sink|bottle|can|door|faucet|freshener|handle|hinge|mirror|potty|shower|sink|socket|switch|toilet seat|towel bar
+bathroom_0022	bathroom	bath|bathrobe|deadbolt|door|drain|handle|shower|sink|statue|vanity
+bathroom_0023	bathroom	bottle|cabinet|counter|doormat|faucet|floral arrangement|gift wrap|mirror|picture|sink|soap|socket|underdrawers|vase
+bathroom_0023	bathroom	bath|bidet|bin|cat tree|doormat|extinguisher|mirror|spice rack|towel|vase
+bathroom_0024	bathroom	cabinet|cup|dishsoap|doormat|faucet|fixture|mirror|pall|potty|shower|sink|socket|towel|trash can|vanity
+bathroom_0024	bathroom	curtain|lid|pall|pipe|potty|shower head|tape|tissue|towel|tub|water tank
+bathroom_0025	bathroom	bath|bathroom door|bottle|cabinet|dishrag|dishsoap|faucet|freshener|mirror|picture|towel|vanity|wall lamp
+bathroom_0025	bathroom	bottle|can|cup|doormat|drawer|exhaust hood|faucet|magnet|mirror|oven|shelf|sink
+bathroom_0026	bathroom	box|cabinet|counter|dishrag|dishsoap|doormat|drawer|faucet|lid|mirror|napkin|potty|shelf|shower head|sink|towel|water tank|wrench
+bathroom_0026	bathroom	bathroom door|box|brush|deadbolt|lid|potty|tape|towel|tub|water tank|wrench
+bathroom_0026	bathroom	curtain|deadbolt|door|handle|paper|towel|tub
+bathroom_0028	bathroom	bathrobe|bottle|brush|clock|cooking spray|counter|crayon|cup|dishrag|drain|drawer|faucet|mirror|sharpener|sink|toothbrush|underdrawers
+bathroom_0028	bathroom	bath|bottle|cabinet|curtain|flower|freshener|shampoo|toothpaste|tub
+bathroom_0029	bathroom	blind|cocktail shaker|curtain|dishrag|dishsoap|faucet|lock|mirror|napkin|person|picture|potty|sink|toilet bowl|towel|tray|vanity|window
+bathroom_0029	bathroom	bathroom window|cabinet|can|garment|lid|person|plug|potty|register|towel|vanity|water tank
+bathroom_0030	bathroom	bottle|cabinet|counter|cup|detergent|dishsoap|drawer|faucet|mirror|person|picture|plate|potty|sink|tequila
+bathroom_0030	bathroom	bath|cabinet|cleaning product|crowbar|lid|potty|purifier|toilet seat|wall lamp
+bathroom_0031	bathroom	bathrobe|bottle|counter|dishrag|dishsoap|faucet|mirror|ratchet|razor|rubik's cube|shelf|sink|soap|towel|underdrawers
+bathroom_0031	bathroom	bill|boxing glove|cabinet|clutch bag|coatrack|counter|dishrag|faucet|inhalator|potholder|soap|stationery|tub|underdrawers|window
+bathroom_0031	bathroom	bee|bottle|bowl|cabinet|can|clutch bag|crayon|credit card|deadbolt|doormat|file cabinet|handle|journal|lamp|linen|magnifying glass|shelf|sink|stationery|tulip|window
+bathroom_0033	bathroom	bottle|cabinet|camera|counter|cup|dishrag|drawer|faucet|gasmask|hat|knob|mirror|nail polish|paperweight|person|plate|sink|socket|toothbrush|towel
+bathroom_0033	bathroom	bathroom window|counter|cup|glass plate|mirror|pegboard|picture|potty|sink|toilet seat|towel
+bathroom_0034	bathroom	dishsoap|faucet|liner|mirror|picture|plate|shelf|sink|socket|sugar bowl|vanity|waste|wedding invitation
+bathroom_0034	bathroom	cabinet|coatrack|dog|faucet|lid|piggy bank|potty|switch|towel|towel bar|waste|water tank|window
+bathroom_0034	bathroom	brush|cup|dog|faucet|fixture|lego|potty|ratchet|shelf|switch|toilet paper|towel|water tank
+bathroom_0035	bathroom	cabinet|curtain|faucet|lid|mirror|potty|sink|soap dispenser|socket|tissue|toilet bowl|towel|vanity|water tank
+bathroom_0036	bathroom	bathrobe|curtain|doormat|hinge|picture|potty|sink|toilet bowl|towel|towel bar|tub|vanity|weight|window
+bathroom_0036	bathroom	bandage|cabinet|dishrag|lid|potty|shower|tub|water tank
+bathroom_0036	bathroom	doormat|faucet|mirror|napkin|register|shelf|sink|stool|tissue|vanity
+bathroom_0037	bathroom	bubble|cabinet|counter|daisy|deadbolt|doormat|faucet|jacuzzi|pegboard|shower|sink|toilet bowl|towel|wall lamp
+bathroom_0037	bathroom	basket|bottle|box|cabinet|counter|mirror|napkin|origami|shelf|sink|tissue
+bathroom_0038	bathroom	counter|dish washer|door|towel|underdrawers
+bathroom_0038	bathroom	bottle|cabinet|faucet|hinge|light switch|mirror|radiator|shower|soap|socket|sparkler|towel
+bathroom_0038	bathroom	bottle cap|cabinet|cleaner|corkboard|pipa|porthole|product|socket|tube|window screen
+bathroom_0039	bathroom	bottle|faucet|iron|picture|solar battery
+bathroom_0039	bathroom	bathroom door|cabinet|drawer|screw
+bathroom_0039	bathroom	bath heater|cabinet|coatrack|counter|cup|dishsoap|doormat|faucet|flower|light switch|locker|mirror|sink|toothbrush|toothpaste|towel|vase
+bathroom_0040	bathroom	bead|bit|cabinet|counter|cup|dairy|dishrag|drawer|faucet|houseplant|mousetrap|potholder|ratchet|sink|socket|underdrawers
+bathroom_0040	bathroom	banknote|bath|curtain|dishsoap|door|handle|lid|potty|sensor|shower|sprout|switch|tassel|towel|towel bar|window sill
+bathroom_0041	bathroom	bean bag chair|bottle|cabinet|clock|curtain|doormat|faucet|mirror|pipe bowl|plank|shelf|sink|slipper
+bathroom_0041	bathroom	bottle|cabinet|counter|decanter|dishrag|doormat|dustpan|magnifying glass|mirror|radar|shelf|sink|tool|underdrawers|window|window screen
+bathroom_0041	bathroom	basket|bowl|box|cabinet|counter|cup|dishrag|fan|faucet|lamp|magnifying glass|mirror|product|razor|shelf|sink|socket|toothpaste|tub|window screen
+bathroom_0042	bathroom	bench|book|cabinet|faucet|lid|mirror|paperweight|potty|shower|sink|tub|water tank
+bathroom_0042	bathroom	bag|faucet|lid|potty|sensor|socket|towel|tub|vanity|water tank
+bathroom_0043	bathroom	blind|bottle|cabinet|dishsoap|door|drawer|faucet|freshener|lid|mirror|picture|potty|shelf|sink|towel|water tank
+bathroom_0043	bathroom	blind|bottle|cabinet|can|cleaning product|counter|cup|dishsoap|faucet|mirror|picture|shelf|sink|toaster|toolbox
+bathroom_0043	bathroom	faucet|lid|potty|shower|socket|toilet seat|towel|tub|water tank
+bathroom_0044	bathroom	cabinet|camera|counter|dishsoap|drawer|faucet|holder|lid|mirror|napkin|person|plate|potty|sink|tissue|towel|waste|water tank
+bathroom_0044	bathroom	cabinet|counter|drain|lid|potty|shower|tissue|toilet paper|toilet seat|towel|towel bar|water tank
+bathroom_0045	bathroom	cabinet|dishsoap|drawer|faucet|hanger|hinge|mirror|sink|tissue|towel|tree
+bathroom_0045	bathroom	can|door|houseplant|lid|plug|potty|slot|socket|water tank
+bathroom_0046	bathroom	bath mat|bed|bottle|cabinet|curtain|deadbolt|dishsoap|faucet|mirror|napkin|picture|pipe bowl|potty|sink|stirrer|towel|vanity
+bathroom_0046	bathroom	clasp|lid|picture|pipe|playpen|potty|tissue|toilet seat|towel|water tank|window
+bathroom_0047	bathroom	basket|blind|can|cat|counter|door|lid|napkin|person|potty|towel|water tank|wrench
+bathroom_0047	bathroom	bath heater|cabinet|counter|faucet|fixture|mirror|napkin|pencil case|shower head|sink|socket|towel
+bathroom_0048	bathroom	corkboard|counter|dishrag|faucet|flower|phone|pot|razor|shelf|sink|stool|towel|vase
+bathroom_0048	bathroom	bed|bottle|bowl|cabinet|candle|conch|cup|curtain|doormat|faucet|houseplant|jacuzzi|mirror|mistletoe|napkin|pipe bowl|towel|tub|vase
+bathroom_0049	bathroom	bottle|box|cabinet|cleaning product|curtain|door|jacuzzi|ratchet|sink
+bathroom_0049	bathroom	bottle|cabinet|doormat|faucet|lid|mirror|pall|potty|sink|toilet bowl|towel|tub|water tank
+bathroom_0050	bathroom	bathroom door|bottle|can|cap|cup|faucet|jacuzzi|mirror|shelf|shower|shower head|sink|towel|window
+bathroom_0051	bathroom	bathrobe|bottle|dishrag|faucet|hamper|mirror|napkin|picture|potty|shelf|sink|toilet bowl|vanity|window
+bathroom_0051	bathroom	basket|bottle|can|counter|curtain|liner|mirror|potty|shelf|sink|soap|socket|tissue|towel
+bathroom_0051	bathroom	bidet|cabinet|can|curtain|plug|potty|sink|towel
+bathroom_0052	bathroom	bag|box|curtain|dishsoap|faucet|mirror|napkin|potty|sink|toilet bowl|towel bar|tub|vanity|window screen
+bathroom_0052	bathroom	bath|box|curtain|dishrag|lid|potty|shampoo|spray can|tissue|towel|vanity|water tank|window screen
+kitchen_0019	kitchen	bottle|cabinet|chair|chiffonier|coffee machine|cup|decanter|doormat|exhaust hood|lamp|plate|shelf|stove|television|toolbox
+kitchen_0019	kitchen	basket|bottle|chair|fax|fridge|lamp|microwave|picture|shelf|succulent|toaster|vinegar
+kitchen_0019	kitchen	chair|chandelier|cream pitcher|cup|doormat|exhaust hood|fireplace|flower|garden spider|picture|plate|pot|shelf|stool|stove|table|toolbox|trash can
+kitchen_0019	kitchen	basket|cabinet|chair|cup|fan|fax|plate|table|window
+kitchen_0019	kitchen	chair|coffee machine|cup|doormat|exhaust hood|juicer|lamp|oven|person|phonebook|picture|plate|pot|shelf|stool|stove|table|tissue|toolbox
+kitchen_0019	kitchen	apricot|barrel|bottle|breadbox|cabinet|chandelier|coffee machine|counter|faucet|fig|fruit|glass plate|kiwi|microwave|picture|potholder|shelf|sink|starfruit|stool|table|vase
+kitchen_0019	kitchen	bottle|cabinet|coffee machine|counter|microwave|picture|purifier|shelf|sink|slow cooker|starfruit|thermos
+kitchen_0019	kitchen	bag|kitchen island|microwave|shelf|sink
+kitchen_0019	kitchen	bag|banana|basket|bottle|chandelier|conch|cup|doormat|drawer|exhaust hood|fruit|jug|kitchen island|oven|picture|pitaya|plate|pot|rack|screen|shelf|starfruit|stove|waffle iron|window
+kitchen_0019	kitchen	cabinet|chair|cocktail shaker|counter|desk|doormat|drawer|keyboard|monitor|person|picture|pot|shelf|socket|stove|window screen|wine cooler|woodworking plane
+kitchen_0019	kitchen	bag|bottle|counter|door|doormat|drill|fume hood|kitchen island|microwave|oven|pot|printed page|shelf|socket|stove|table top
+kitchen_0019	kitchen	bag|bottle|coffee machine|cup|fridge|glass plate|jug|lamp|microwave|mirror|napkin|picture|plate|shelf|starfruit|stool|table|toaster|towel
+kitchen_0019	kitchen	bottle|cabinet|chair|cream pitcher|cup|hamper|lamp|mirror|napkin|person|picture|plate|stool|table|totem pole
+kitchen_0019	kitchen	cabinet|candle|cat tree|chair|cup|doormat|fan|fireplace|lamp|person|picture|plate|radiator|shelf|table|towel
+kitchen_0021	kitchen	bowl|cabinet|can opener|cooker|counter|cup|drawer|oak|oven|shelf|towel|underdrawers|woodworking plane
+kitchen_0021	kitchen	bottle|cabinet|chair|counter|desk|mirror|radiator|sake|shelf|stove|wok|woodworking plane
+kitchen_0021	kitchen	cabinet|chair|desk|table
+kitchen_0022	kitchen	cabinet|dish washer|dishsoap|exhaust hood|faucet|napkin|remote|sake|shelf|sink|towel|trash can|unicorn|waffle iron
+kitchen_0022	kitchen	appliance|bag|cooker|cooking spray|currency|dairy|fridge|ice maker|kitchen island|microwave|shelf|spice rack
+kitchen_0022	kitchen	bubble|chair|cooker|desk|fridge|inhalator|kitchen island|mat|oven|picture|shelf|stool
+kitchen_0022	kitchen	banknote|cabinet|counter|drawer|faucet|houseplant|napkin|sink|window
+kitchen_0022	kitchen	aloe vera|cabinet|drawer|exhaust hood|faucet|oven|shelf|sink|towel
+kitchen_0023	kitchen	chair|clutch bag|dish washer|faucet|kitchen island|lamp|shelf|sink|slow cooker|table|toaster|window
+kitchen_0023	kitchen	book|bottle|bowl|chair|dish washer|door|faucet|flower|fridge|kitchen island|lamp|microwave|paper|plate|pot|shelf|starfruit|vent
+kitchen_0023	kitchen	apple|bag|basket|coffee machine|colander|deadbolt|door|exhaust hood|fridge|fruit|grinder|kitchen island|oven|pot|shelf|socket|starfruit|stove
+kitchen_0023	kitchen	blind|cabinet|coffee machine|knob|microwave|oven|pot|shelf|sink|socket|stove|tissue|vent
+kitchen_0023	kitchen	book|bottle|cabinet|coffee machine|counter|dish washer|faucet|hotplate|plate|razor|shelf|sink|socket|tissue|tube|vinegar|window
+kitchen_0024	kitchen	bench|book|buffet|cabinet|can|chair|chalice|coffee machine|desk|knife|lamp|microwave|table|towel
+kitchen_0024	kitchen	abacus|book|buffet|chair|dish washer|faucet|fridge|heater|juicer|kitchen island|magnet|microwave|oven|shelf|sink|speaker|table|towel
+kitchen_0024	kitchen	cabinet|can|colander|cooking spray|counter|dish washer|drawer|exhaust hood|fridge|fruit|iron|knife|picnic basket|plaque|shelf|sink|spice rack|stirrer|towel
+kitchen_0024	kitchen	breadbox|cabinet|can|counter|dishsoap|drawer|faucet|fridge|menu|oven|plaque|sake|satay|shelf|sink|socket
+kitchen_0024	kitchen	cabinet|dairy|desk|dishsoap|extractor|shelf|sink|socket|spice rack|stove
+kitchen_0025	kitchen	basket|bottle|can|cooker|corkboard|counter|drawer|faucet|oven|plate|shelf|socket|underdrawers
+kitchen_0025	kitchen	aloe vera|bottle|cabinet|colander|counter|dish washer|door|drawer|handle|oven|plate|radiator|shelf|slot|underdrawers|woodworking plane
+kitchen_0025	kitchen	bag|basket|cabinet|dishrag|door|drawer|exhaust hood|fridge|fruit|pot|reamer|slot|stove
+kitchen_0026	kitchen	coffee machine|freshener|fridge|kitchen island|microwave|oak|oven|pot|shelf|table top|thermos|toaster|towel
+kitchen_0026	kitchen	backpack|bowl|bureau|chair|cooker|counter|dachshund|laptop|person|picture|plate|starfruit|table
+kitchen_0026	kitchen	bag|bureau|chair|door|frame|frog|person|picture|pipe bowl|print|speaker|table|thermostat
+kitchen_0027	kitchen	backpack|bench|bottle|can opener|closet|cooker|counter|door|handbag|heater|lamp|pulpit|sake|shelf|slow cooker|stool|waffle iron|window screen
+kitchen_0027	kitchen	chair|dishrag|fridge|hotplate|juicer|lamp|microwave|picture|schnauzer|shelf|sink|slow cooker
+kitchen_0027	kitchen	barrel|basket|clipboard|cooker|dish washer|dishrag|exhaust hood|food processor|fruit|microwave|oven|pegboard|pot|pressure cooker|screen|shelf|spice rack|stove
+kitchen_0027	kitchen	bottle|cabinet|calendar|counter|cup|door|flipchart|flower|lamp|picture|place mat|razor|shelf|slow cooker|starfruit|stool|vase
+kitchen_0027	kitchen	basket|bottle|clutch bag|counter|cup|dishrag|durian|eraser|exhaust hood|microwave|oven|picnic basket|pot|ratchet|shelf|sink|slow cooker|stove|toaster
+kitchen_0028	kitchen	chair|coffee machine|couch|counter|cup|door|jug|microwave|person|picture|shelf|stool|trash can|vase
+kitchen_0028	kitchen	bag|counter|desk|flower|fridge|hami melon|lamp|microwave|person|pot|shelf|starfruit|trash can|vase
+kitchen_0028	kitchen	board|counter|dishrag|door|faucet|fridge|kitchen island|lamp|piggy bank|shelf|sink|tissue|towel
+kitchen_0028	kitchen	banana|bowl|buffet|cup|door|floral arrangement|fridge|lamp|matchbox|microwave|oven|person|piggy bank|shelf|stove|tissue|tulip|vase
+kitchen_0028	kitchen	bill|book|bowl|cabinet|counter|cup|dish washer|drill|flower|keyboard|person|picture|pitcher plant|printed page|rack|razor|shelf|sink|television|towel|vase
+kitchen_0028	kitchen	apricot|basket|bowl|counter|dishrag|fruit|hinge|king crab|lamp|microwave|oven|shelf|starfruit|sugar bowl|taro|vase|waffle iron
+kitchen_0028	kitchen	book|bottle|chair|cup|desk|frame|houseplant|lamp
+kitchen_0029	kitchen	book|bottle|cooking spray|dishrag|faucet|freshener|lamp|shelf|towel|window screen
+kitchen_0029	kitchen	coffee machine|crape|envelope|fan|frame|lamp|oven|shelf|shutter|stove|vent
+kitchen_0029	kitchen	buffet|cabinet|chair|coffee machine|door|fan|frame|fridge|houseplant|mistletoe|oven|shelf|underdrawers
+kitchen_0029	kitchen	chair|desk|door|fan|floral arrangement|flower|houseplant|knot|lamp|person|picture|plate|socket|starfish|table|vase|window screen
+kitchen_0029	kitchen	armoire|buffet|chair|exhaust hood|floral arrangement|fridge|hassock|lamp|picture|plate|shelf|table|towel|vase
+kitchen_0030	kitchen	cabinet|counter|cup|dairy|food processor|jug|matchbox|microwave|plate|salt and pepper shakers|shelf|slow cooker|socket|thermos|towel|window|woodworking plane
+kitchen_0030	kitchen	chair|desk|fan|frame|picture|television|window screen
+kitchen_0030	kitchen	bag|buffet|chair|colander|faucet|frame|houseplant|oven|picture|pot|shelf|towel|window
+kitchen_0030	kitchen	cooker|counter|cup|dishrag|faucet|frame|houseplant|jug|linen|microwave|mistletoe|mug|oven|picture|shelf|socket|toaster
+kitchen_0030	kitchen	bag|exhaust hood|faucet|fridge|juicer|pot|shelf|workbench
+kitchen_0031	kitchen	board|chair|floral arrangement|lock|picture|pillow|place mat|table|thermostat|vase
+kitchen_0031	kitchen	chair|coffee machine|cooker|cooking spray|counter|cup|dish washer|faucet|food processor|juicer|oak|picture|print|shelf|toaster|towel
+kitchen_0031	kitchen	bottle|cabinet|crock pot|cup|dish washer|faucet|fridge|jug|pot|shelf|sink|sponge|towel|vinegar|waffle iron|water tank
+kitchen_0031	kitchen	coffee machine|container|counter|cup|drawer|faucet|glass|hotplate|knife|oak|paperweight|pot|shelf|sink|soap|towel
+kitchen_0031	kitchen	chair|cooker|corkboard|doormat|drawer|flower|kitchen island|lamp|picture|shelf|vase
+kitchen_0032	kitchen	chair|clock|fan|fridge|glass|hotplate|houseplant|microwave|playing card|poker chip|shelf|slow cooker|table
+kitchen_0032	kitchen	bag|bonnet|bottle|bowl|chair|fan|fishbowl|fridge|hinge|kilt|microwave|person|shelf|slipper|starfruit|stove|sweater|vent
+kitchen_0032	kitchen	bottle|buffet|cup|easter egg|flower|frame|fridge|microwave|place mat|shelf|stove|towel|vent
+kitchen_0032	kitchen	basket|counter|dish washer|dishrag|faucet|floral arrangement|flower|frame|fridge|handkerchief|microwave|pitcher plant|plate|sausage|shelf|sink|spice rack|towel|vase
+kitchen_0032	kitchen	dish washer|exhaust hood|juicer|microwave|pan|place mat|shelf|socket|stove|succulent
+kitchen_0033	kitchen	bottle|bowl|buffet|chair|cup|faucet|floral arrangement|fridge|microwave|oven|picture|plate|shelf|slow cooker|vase|vent
+kitchen_0033	kitchen	appliance|bag|boiler|bottle|chair|extractor|faucet|floral arrangement|flower|fridge|microwave|person|shelf|table|vase
+kitchen_0033	kitchen	bottle|box|cooking spray|counter|cream pitcher|doormat|drawer|faucet|houseplant|juicer|microwave|parchment|shelf|socket|towel|vase
+kitchen_0033	kitchen	basket|blender|clock|coffee machine|counter|dairy|dish washer|drawer|faucet|flower|shelf|sink|socket|toaster|window
+kitchen_0033	kitchen	bishop|bottle|buffet|cabinet|dairy|dishrag|exhaust hood|flower|frame|microwave|oak|oven|person|shelf|stove|toaster
+kitchen_0033	kitchen	bottle|bowl|counter|extractor|flower|fridge|home appliance|iguana|microwave|napkin|oak|picture|razor|shelf|stove|towel
+kitchen_0034	kitchen	barbecue|bowl|cabinet|chair|faucet|frame|fridge|hotplate|oven|person|razor|shelf|table
+kitchen_0034	kitchen	bowl|chair|cup|door|picture|shelf|table|tissue|waffle iron|window
+kitchen_0034	kitchen	bureau|chair|credit card|cup|eagle|fridge|gift|keyboard|oak|shade|shelf|speaker
+kitchen_0035	kitchen	blind|bottle|bowl|chair|coffeepot|floral arrangement|fridge|lamp|playpen|shelf|stove|table|vase|waffle iron
+kitchen_0035	kitchen	box|coffee machine|corkboard|counter|dish washer|dishrag|faucet|houseplant|jug|shelf|sink|socket|stove
+kitchen_0035	kitchen	bag|basket|bowl|cabinet|can opener|cooking spray|counter|dish washer|dishrag|doormat|pall|reamer|shelf|stove|succulent|switch|trash can
+kitchen_0035	kitchen	bin|bowl|cup|fridge|microwave|oven|pall|parchment|shelf|towel
+kitchen_0035	kitchen	armoire|basket|bottle|cabinet|chair|door|fan|handle|lamp|microwave|person|shelf|slow cooker|table|tissue|window
+kitchen_0035	kitchen	armoire|bottle|bowl|chair|cooking spray|counter|cup|door|extractor|handle|microwave|notepad|person|plate|printer|sake|shelf|socket|table|tissue
+kitchen_0037	kitchen	basket|bottle|bowl|chair|clock|counter|cup|dishrag|dog|flower|fridge|jug|lamp|oven|picture|shelf
+kitchen_0037	kitchen	aloe vera|bottle|chair|exhaust hood|fridge|houseplant|microwave|person|plaque|shelf|socket|stove
+kitchen_0037	kitchen	bed|bottle|bottle cap|bureau|can|cat|chair|erhu|extension cord|fan|flower|handbag|picture|pillow|rubik's cube|thermos|vase
+kitchen_0038	kitchen	bottle|bowl|cabinet|chair|chalice|coffee machine|counter|cup|dishrag|drawer|exhaust hood|faucet|kitchen island|oven|person|picture|pot|reamer|shelf|sink|stool|towel|turkey|woodworking plane
+kitchen_0038	kitchen	bottle|cabinet|coffee machine|counter|faucet|fridge|person|picture|plate|razor|shelf|towel|waffle iron
+kitchen_0038	kitchen	bottle|buffet|cabinet|chair|fridge|mineral water|plate|pot|razor|shelf|speaker|stool|stove
+kitchen_0038	kitchen	air conditioning|cabinet|chair|clock|counter|cup|desk|disco ball|fridge|knife|lamp|laptop|speaker|stool|towel|water cooler
+kitchen_0039	kitchen	bag|cooking spray|frame|kitchen island|microwave|oven|shelf|stove|table top|towel|vent|waffle iron
+kitchen_0039	kitchen	bag|basket|bottle|cabinet|counter|dishrag|exhaust hood|faucet|plate|shelf|sink|slow cooker|starfruit|towel
+kitchen_0039	kitchen	baozi|basket|calendar|cheese|cooker|couch|counter|cup|envelope|faucet|grater|jack|knife|metal detector|microwave|person|phone|picture|pillow|plate|shelf|thermos|tissue|toaster|towel|typewriter|waffle iron
+kitchen_0039	kitchen	banana|board|book|bowl|chair|clock|coaster|colander|counter|cream pitcher|cup|currency|dishrag|faucet|glass plate|heater|lemon|microwave|pall|picture|plate|shelf|sink|socket
+kitchen_0039	kitchen	banana|bottle|box|chair|colander|counter|cup|inking pad|lamp|pepper grinder|person|picture|plate|product|razor|socket|towel|worm
+kitchen_0039	kitchen	bowl|cabinet|chair|clock|flower|mousetrap|picture|picture frame|table
+kitchen_0040	kitchen	bill|chair|coffeepot|corkboard|frame|fridge|handbag|napkin|parchment|picture|shelf|slow cooker|socket|wrench
+kitchen_0040	kitchen	bowl|coffee machine|counter|dish washer|faucet|houseplant|oak|plug|printed page|shelf|slow cooker|stirrer
+kitchen_0040	kitchen	chair|cup|drawer|grinder|hotplate|microwave|oven|shelf|socket|stove|switch|tissue
+kitchen_0040	kitchen	bag|cabinet|can opener|counter|crock pot|dish washer|electronic|shelf|switch|twine
+kitchen_0041	kitchen	blind|bowl|cabinet|coffee machine|coffeepot|counter|dishsoap|floral arrangement|frame|houseplant|lamp|oak|picture|plate|shelf|sink|toaster|towel
+kitchen_0041	kitchen	basket|blind|bowl|cabinet|cooking spray|counter|cup|dishrag|dishsoap|drawer|faucet|houseplant|microwave|oven|reamer|shelf|sink|slow cooker|toolbox
+kitchen_0041	kitchen	bowl|counter|microwave|oak|oven|person|razor|shelf|sink|stove|tissue|toaster|towel|yoga mat
+kitchen_0042	kitchen	ballet skirt|chair|coffeepot|counter|cup|dog|doormat|faucet|kitchen island|kitchenware|microwave|person|poker card|shelf|stool|toaster
+kitchen_0042	kitchen	baozi|book|bowl|buffet|chair|coffee machine|cup|doormat|faucet|fruit|fruit salad|handbag|kitchen island|microwave|razor|shelf|sink|wall lamp
+kitchen_0042	kitchen	bottle|conch|faucet|fridge|gift|glass|king crab|kitchen island|note|paper|pitcher plant|shelf|sink|vase|wine
+kitchen_0043	kitchen	blind|cabinet|cooking spray|counter|dish washer|fridge|hotplate|iron|kitchen island|mat|microwave|oak|plate|razor|shelf|tube
+kitchen_0043	kitchen	bottle cap|faucet|fridge|handbag|kitchen island|microwave|mirror|picture|shelf|stove|tissue|towel
+kitchen_0043	kitchen	blender|bottle|cabinet|colander|counter|frame|pepper grinder|shelf|socket|towel|waffle iron
+kitchen_0043	kitchen	can opener|chair|dishsoap|drawer|exhaust hood|faucet|frame|machine|picture|shelf|sink|tea bag|towel|waffle iron
+kitchen_0044	kitchen	alarm|bag|blender|cabinet|cat food|chair|cooker|cooking spray|counter|door|doorplate|microwave|oven|plate|shelf|socket
+kitchen_0044	kitchen	bottle|caldron|coffee machine|counter|dish washer|eggbeater|faucet|food processor|hotplate|napkin|pall|print|shelf|sink|slow cooker|towel|vinegar
+kitchen_0044	kitchen	baking sheet|board eraser|bottle|caldron|counter|dish washer|drawer|eggbeater|frame|napkin|oven|picture|plate|ratchet|satay|shelf|slow cooker|socket|sponge|stirrer|thermos|vinegar|waffle iron
+kitchen_0044	kitchen	book|bottle|cabinet|cup|faucet|frame|glass|shelf|sink|towel|waffle iron
+kitchen_0044	kitchen	bag|blind|cabinet|can opener|counter|dish washer|dishrag|dishsoap|drawer|journal|person|picture|pointer|rack|screen|shelf|sink|socket
+kitchen_0044	kitchen	cabinet|coffee machine|cooking spray|counter|crock pot|dish washer|drawer|dryer|juicer|microwave|shelf|socket|towel
+kitchen_0045	kitchen	apple juice|bottle|bowl|box|chair|office window|oven|persimmon|print|sugar bowl|table|table tennis table
+kitchen_0045	kitchen	backpack|basket|bureau|cabinet|can|chair|coffee machine|fridge|handbag|picture|tea bag|towel
+kitchen_0045	kitchen	bottle|bowl|can|counter|crape|cup|fridge|kitchen island|shelf|slow cooker
+kitchen_0045	kitchen	board|bottle|bowl|can|clock|conch|fridge|journal|kitchen island|microwave|oven|pot|razor|shelf
+kitchen_0045	kitchen	bottle|cabinet|can|door|exhaust hood|fridge|microwave|pan|shelf|stove|underdrawers
+kitchen_0045	kitchen	bowl|cabinet|cup|dish washer|faucet|lemon|razor|shelf|shovel|sink|tea bag|thermos|toaster
+kitchen_0046	kitchen	book|bottle|bowl|chair|fan|lamp|picture|pot|shelf|stool|table|window screen
+kitchen_0046	kitchen	basket|bottle|chocolate bar|coffee machine|faucet|hotplate|lamp|plate|shelf|sink|socket|stool|towel|vent
+kitchen_0046	kitchen	basket|door|exhaust hood|fridge|knife|microwave|note|oven|shelf
+kitchen_0047	kitchen	bottle|bowl|can|coffee machine|counter|cup|dishrag|doormat|hotplate|microwave|shelf|vent
+kitchen_0047	kitchen	bottle|cabinet|dish washer|faucet|hotplate|microwave|shelf|sink|towel|typewriter
+kitchen_0047	kitchen	cabinet|counter|cup|dish washer|faucet|office window|pot|shelf|sink|socket|toaster|towel|waffle iron
+kitchen_0047	kitchen	cabinet|chair|clothespin|door|doorplate|fridge|kitchenware|lamp|magnet|shelf|stool|table|toaster|wrench
+kitchen_0048	kitchen	bag|bowl|cabinet|can|chair|dishrag|flower|kitchen island|laptop|laundry|microwave|oven|picture|shelf
+kitchen_0048	kitchen	bowl|can|chair|coffee machine|cooker|dishrag|door|flower|hassock|person|picture|plate|pot|razor|shelf|sink|stove|vase
+kitchen_0048	kitchen	cabinet|chair|flower|glass plate|juicer|place mat|print|razor|stapler|table|vase|wall lamp
+kitchen_0048	kitchen	blender|cabinet|chair|flower|picture|plate|pot|razor|remote|table|television|vase|window
+kitchen_0049	kitchen	armoire|book|chair|counter|crutch|doll|hassock|kitchen island|lamp|microwave|oven|payphone|picture|shelf|vase|wet bar
+kitchen_0049	kitchen	armoire|bottle|cabinet|calendar|can|chair|coffee machine|cooker|doormat|lamp|picnic basket|shelf
+kitchen_0049	kitchen	buffet|cabinet|chair|exhaust hood|fixture|fridge|lamp|picture|shelf|stove|table|typewriter
+kitchen_0049	kitchen	cabinet|counter|faucet|picture|razor|shelf|sink|terrarium|thermostat|window
+kitchen_0050	kitchen	bag|baozi|bowl|box|chair|clipboard|cup|desk|fridge|microwave|oven|picture|plate|shelf|stove
+kitchen_0050	kitchen	bottle|bowl|buffet|chair|coffee machine|cooker|counter|curtain|dish washer|faucet|lamp|mirror|plate|shelf|sink|socket
+kitchen_0050	kitchen	bottle|cabinet|chair|coffee machine|exhaust hood|faucet|floral arrangement|handbag|kitchen island|socket
+kitchen_0050	kitchen	armoire|bill|calendar|chair|desk|door|flower|wine cooler
+kitchen_0051	kitchen	book|bottle|chair|cup|handbag|lamp|microwave|pipe bowl|shelf|socket|table|weight|window
+kitchen_0051	kitchen	book|bottle|cat|chair|fridge|kitchen island|microwave|oven|pipe bowl|pot|shelf|stool
+kitchen_0051	kitchen	dishrag|faucet|handbag|houseplant|jug|kitchen island|microwave|shelf|slow cooker|stool|tool|towel
+kitchen_0051	kitchen	bag|barrel|basket|bowl|counter|cup|faucet|fern|oak|persimmon|razor|shelf|sink|sugar bowl|sugar cube|thermos|tool|towel|vent
+kitchen_0051	kitchen	bowl|cabinet|can|counter|cup|drawer|exhaust hood|food processor|lime|pan|shelf|slow cooker|starfruit|stove|underdrawers
+kitchen_0051	kitchen	bag|cabinet|conch|counter|cup|dishrag|faucet|fixture|oven|plate|salt shaker|shelf|sink|stove|thermostat
+kitchen_0051	kitchen	bag|blender|board|bottle|bowl|brush|counter|cup|fan|faucet|glass plate|houseplant|masher|microwave|oven|plate|pot|razor|shelf|sink|toaster|towel
+kitchen_0052	kitchen	board|bowl|chair|counter|fridge|fruit|microwave|shelf|slow cooker|socket|starfruit|vent
+kitchen_0052	kitchen	apple juice|ashtray|basket|bottle|coffee machine|counter|exhaust hood|faucet|fridge|hotplate|pan|pepper grinder|person|sensor|shelf|slow cooker|socket|towel
+kitchen_0052	kitchen	bottle|cabinet|coffee machine|counter|cream pitcher|cup|dish washer|hotplate|juicer|lemon|shelf|starfruit|woodworking plane
+kitchen_0052	kitchen	ashtray|basket|board|bowl|cabinet|counter|cup|doormat|doorplate|dustpan|faucet|frame|fridge|home appliance|kitchen island|oven|printed page|shelf|stapler
+kitchen_0052	kitchen	ashtray|bottle|bowl|dish washer|dishrag|doormat|drawer|faucet|floral arrangement|frame|home appliance|hotplate|microwave|person|plate|shelf|sink
+kitchen_0053	kitchen	bone|can|chair|dog|flower|joker|picture|table|tree|vase
+kitchen_0053	kitchen	bag|buffet|can|chair|coffee machine|dish washer|door|faucet|fridge|microwave|picture|pot|shelf|speaker|vase|vent
+kitchen_0053	kitchen	bottle|bowl|buffet|cabinet|can|chair|coffee machine|cup|dish washer|faucet|houseplant|lamp|laptop|picture|plate|pot|rack|shelf|vent|wedding invitation|window
+kitchen_0053	kitchen	bottle|bowl|counter|cup|dish washer|faucet|flower|houseplant|knife|shelf|sink|tool|vase|vent|window
+kitchen_0053	kitchen	bowl|coffee machine|counter|faucet|houseplant|kitchenware|oven|person|shelf|sink|soap|television|thermos|tool|towel|window
+kitchen_0053	kitchen	bottle|coffee machine|counter|cup|extractor|faucet|grater|shelf|socket|stirrer|stove|thermos
+kitchen_0054	kitchen	backpack|bottle|cat|dish washer|fan|faucet|frame|guzheng|jug|kitchen island|lamp|microwave|person|picture|shelf|sink|towel|waffle iron|whiteboard
+kitchen_0054	kitchen	appliance|detergent|faucet|microwave|note|oven|pot|register|shelf|sink
+kitchen_0054	kitchen	blind|bottle|bowl|counter|deadbolt|dish washer|door|drawer|fan|faucet|fridge|iron|jug|radar|shelf|sink|towel
+bedroom_0025	bedroom	bed|can|clock|cup|curtain|deadbolt|headboard|lamp|nightstand|paperweight|picture|pillow|tree frog
+bedroom_0025	bedroom	bed|chair|crocodile|erhu|hamper|headboard|picture|pillow
+bedroom_0025	bedroom	blind|cat tree|chair|chiffonier|door|hamper|handle|picture
+bedroom_0025	bedroom	chiffonier|door|handle|hinge|picture
+bedroom_0026	bedroom	album|bed|bishop|blind|chiffonier|electronic|luggage|nightstand|picnic basket|picture|speaker|television|window
+bedroom_0026	bedroom	bed|blind|lamp|nightstand|person|picture|pillow|radiator|stool|unicorn
+bedroom_0026	bedroom	bed|cabinet|chair|door|drawer|handle|mirror|person|picture|pillow|print|radar
+bedroom_0026	bedroom	bed|bottle|can|chair|cup|door|handbag|lamp|nightstand|phone|picture|pillow|speaker
+bedroom_0027	bedroom	bed|calendar|chair|chiffonier|door|hassock|lamp|nightstand|picture|pillow|print|tissue
+bedroom_0027	bedroom	bed|cabinet|door|lamp|nightstand|nutcracker|pansy|picture|pillow|plug|schnauzer|speaker
+bedroom_0027	bedroom	bed|bottle|chair|chiffonier|curtain|door|lamp|pendulum|picture|table top|thermos|thermostat|tissue
+bedroom_0028	bedroom	bed|binder|blind|cabinet|chiffonier|doll|dresser|keyboard|nightstand|picture|slot|spice rack|television|thermos|waffle iron
+bedroom_0028	bedroom	bed|cabinet|compass|door|floral arrangement|frame|lamp|nightstand|person|picture|picture frame|pillow|radiator|radio|unicorn
+bedroom_0028	bedroom	bed|book|door|frame|handle|luggage|pillow|radiator|shutter|spice rack|starfish|table|weight
+bedroom_0029	bedroom	cabinet|chiffonier|clock|curtain|door|handle|inking pad|laptop|mirror|remote|sensor|underdrawers
+bedroom_0029	bedroom	bed|can|cup|headboard|lamp|nightstand|pillow|socket|tissue
+bedroom_0029	bedroom	chair|chiffonier|door|doorplate|handle|light switch|picture|slow cooker
+bedroom_0030	bedroom	bed|bottle|chair|dart|deadbolt|desk|lamp|picture|pillow|speaker
+bedroom_0030	bedroom	bed|blind|door|insect|picture|pillow|webcam
+bedroom_0030	bedroom	beaker|bed|bureau|can|chair|inhalator|pillow|shelf|tissue|underdrawers
+bedroom_0031	bedroom	bureau|chair|fan|lamp|passbook|pillow|table top|thermos|window
+bedroom_0031	bedroom	bed|blind|bureau|chair|credit card|fan|lamp|liner|pillow|thermos
+bedroom_0031	bedroom	bed|blind|bureau|can|chair|door|fan|lamp|liner|phonebook|pillow|table top|thermos
+bedroom_0032	bedroom	bed|bottle|box|cabinet|cane|chair|desk|electronic|picture|pillow|purifier|shower head|stack|television|window
+bedroom_0032	bedroom	bed|book|box|can|chair|firecracker|nightstand|picture|pillow|remote|speaker|window
+bedroom_0032	bedroom	backpack|cabinet|cat|clipboard|couch|picture|pillow|register|speaker|stapler|tassel|towel|trash can
+bedroom_0032	bedroom	bookshelf|bottle|box|bureau|calendar|chair|dvd|freshener|harpsichord|lamp|paper cutter|plug|speaker|stack|table top|television|thermostat|underdrawers|window screen
+bedroom_0033	bedroom	bed|book|box|bureau|cup|doll|fax|linen|radiator|remote|shelf|socket|stool|television
+bedroom_0033	bedroom	bed|book|box|cat tree|curtain|dog|doormat|piggy bank|pillow|playpen|shelf|stool|towel|toy
+bedroom_0034	bedroom	bed|bookcase|cabinet|clock|firecracker|picture|pillow|socket
+bedroom_0034	bedroom	bed|bureau|cabinet|curtain|king crab|lamp|mistletoe|picture|picture frame|pillow|socket|typewriter
+bedroom_0034	bedroom	book|cassette deck|curtain|dresser|firecracker|pillow|socket|wall lamp
+bedroom_0035	bedroom	alarm|bed|book|bottle|headboard|lamp|nightstand|picture|pillow|stool
+bedroom_0035	bedroom	bed|bench|lamp|liner|nightstand|picture|pillow|trash can
+bedroom_0036	bedroom	bed|chair|chiffonier|dog|french bulldog|gift|shelf|stool|teddy|toy
+bedroom_0036	bedroom	bed|box|cup|diaper|dog|lamp|laptop|nightstand|pillow|teddy|towel
+bedroom_0037	bedroom	bed|blanket|cabinet|camera|doll|fax|headboard|home appliance|lamp|nightstand|pillow|tissue
+bedroom_0037	bedroom	bed|bureau|chair|clock|converter|cup|fax|frame|mouse|nightstand|phone|pillow|socket|speaker|television|webcam
+bedroom_0037	bedroom	ballet skirt|bed|blanket|blind|cabinet|gift|headscarf|hibiscus flower|nightstand|painter|pillow|shirt|slipper|television|tissue
+bedroom_0038	bedroom	amplifier|bag|bed|bill|box|cup|curtain|fan|headboard|keycard|lamp|nightstand|pack|paper|pillow|tissue
+bedroom_0038	bedroom	bag|bed|blanket|box|chair|cup|dvd|headboard|keycard|nightstand|person|picture|pillow|register|stool|tissue
+bedroom_0039	bedroom	armoire|blind|chair|cowbell|duffel|ladybird|luggage|nightstand|pillow|tissue
+bedroom_0039	bedroom	alarm|bottle|cabinet|chiffonier|jack|lamp|lizard|nightstand|pillow|plug|underdrawers
+bedroom_0040	bedroom	angel|basket|can|canopy bed|duvet|erhu|flag|hinge|jack|joker|lamp|nightstand|pillow|print|tissue
+bedroom_0040	bedroom	anchor|bed|book|doll|erhu|flag|frame|hat|joker|pillow|radiator|shelf|shoe box
+bedroom_0040	bedroom	bed|box|cat|chair|clip|desk|hassock|hat|loom|print|shelf|socket|television
+bedroom_0041	bedroom	basket|bed|bottle|cabinet|chair|computer tower|cup|desk|flipchart|footrest|hassock|hat|picture|stool
+bedroom_0041	bedroom	bag|ball|bed|belt|bottle|chair|coat|headboard|lamp|nightstand|person|pillow|print|socket|toy gun
+bedroom_0041	bedroom	bed|blind|book|bottle|cabinet|cat tree|chair|dragon|nightstand|pulpit|television|tissue|toolbox|yoga mat
+bedroom_0042	bedroom	bed|blind|bottle opener|crocodile|lamp|nightstand|phone|pillow|scroll|tapestry
+bedroom_0043	bedroom	bed|clock|curtain|headboard|lamp|nightstand|paperweight|pillow|stool|wreath
+bedroom_0043	bedroom	ashtray|basket|bed|bowl|chair|clock|houseplant|lamp|nightstand|television|window
+bedroom_0044	bedroom	bed|beeper|chair|lamp|mistletoe|nightstand|piggy bank|pillow|throne|toy gun|woodworking plane
+bedroom_0044	bedroom	bed|bottle|christmas hat|door|lamp|nightstand|perfume|piggy bank|pillow|print|ratchet|window screen
+bedroom_0045	bedroom	electronic|juicer|nightstand|picture|pillow
+bedroom_0045	bedroom	amplifier|bookshelf|bureau|christmas ball|deadbolt|door|flipchart|handbag|hat|jack|person|picture|plate
+bedroom_0046	bedroom	bed|book|chair|chiffonier|nightstand|picture|piggy bank|pillow
+bedroom_0046	bedroom	basketball|bed|bookcase|can|chair|flower|handbag|lamp|picture|shoe|witch hat
+bedroom_0046	bedroom	chiffonier|couch|hassock|hinge|jack|picture|pulpit|sensor|slot|stationery|tassel|television|woodworking plane
+bedroom_0047	bedroom	cat|garment|plug|socket|table|window screen
+bedroom_0047	bedroom	bed|cloak|desk|fan|handbag|picture|pillow|socket
+bedroom_0048	bedroom	air conditioning|blanket|cabinet|door|dvd|handle|lamp|print|socket|television|throne
+bedroom_0048	bedroom	bed|bench|blind|cat|child actor|conch|fan|french bulldog|hassock|hat
+bedroom_0048	bedroom	bed|hassock|headboard|lamp|nightstand|picture|pillow
+bedroom_0048	bedroom	bed|deadbolt|dishrag|door|headboard|lamp|machine|nightstand|picture|pillow|pulpit|shelf|thermostat
+bedroom_0048	bedroom	bed|beret|blind|chair|conch|gift|hassock|headboard|juicer|nightstand|pillow|rocker|socket|taro
+bedroom_0049	bedroom	bag|cabinet|couch|daisy|dog|frame|handbag|pillow|toy
+bedroom_0049	bedroom	bed|picture|pillow|sanitary napkin
+bedroom_0049	bedroom	bed|cabinet|can|cleaning product|cup|passbook|pillow|pint|underdrawers
+bedroom_0050	bedroom	bed|frame|handle|heater|lamp|nightstand|person|pillow|remote
+bedroom_0050	bedroom	album|bed|bookcase|bowl|bubble|cabinet|chair|cup|desk|dog|keyboard|stool|table|television|unicorn|window screen
+bedroom_0050	bedroom	bed|book|box|cabinet|desk|handbag|lamp|phone|projector|television|waste|window screen
+bedroom_0051	bedroom	chair|changing table|curtain|electronic|handbag|picture|pulpit|screen|television|tv cabinet
+bedroom_0051	bedroom	bed|book|bureau|credit card|lamp|mirror|nightstand|remote
+bedroom_0051	bedroom	bed|clock|headboard|lamp|nightstand|pillow
+bedroom_0051	bedroom	bottle|cabinet|chair|curtain|glass|pillow
+bedroom_0051	bedroom	bag|bed|book|door|dresser|lamp|mirror|nightstand|pillow|shade|socket|television|tissue|vacuum
+bedroom_0052	bedroom	bed|bookcase|box|cabinet|chair|chess|cup|desk|frame|jug|keyboard|lamp|person|pillow|speaker|stool|tree frog
+bedroom_0052	bedroom	abacus|air conditioning|bed|chair|door|pillow|subwoofer
+bedroom_0052	bedroom	basket|bed|bottle|chair|cup|desk|heater|lamp|pillow|playpen|shelf|socket|stool
+bedroom_0053	bedroom	bag|bed|bin|blind|candle|chair|cocktail shaker|fax|frame|lamp|nightstand|recorder|shelf
+bedroom_0053	bedroom	blind|can|heater|shelf|socket|thermos|underdrawers
+bedroom_0054	bedroom	bed|board|cabinet|chair|christmas decoration|desk|dog|fan|lamp|loom|nightstand|picture|picture frame|pillow|socket|television
+bedroom_0054	bedroom	bed|board|bottle|cabinet|desk|fan|flower|frame|french bulldog|lamp|nightstand|picture|plug|shelf|stuffed toy|vase|window
+bedroom_0054	bedroom	bag|bed|board|bookshelf|chair|closet|dog|door|ferret|frame|person|picture|picture frame|pillow
+bedroom_0055	bedroom	bed|blind|coverall|credit card|cup|fax|inhalator|nightstand|television|underdrawers
+bedroom_0055	bedroom	bookcase|canopy bed|cup|jack|lamp|plug|socket|window|woodworking plane
+bedroom_0056	bedroom	bed|book|door|fan|frame|keycard|lamp|nightstand|pillow
+bedroom_0056	bedroom	book|bottle|can|gift|lamp|nightstand|pillow|teddy
+bedroom_0057	bedroom	bed|book|box|door|headboard|jigsaw puzzle|lamp|light switch|luggage|nightstand|pillow|thermostat
+bedroom_0057	bedroom	bed|bench|frame|headboard|jigsaw puzzle|lamp|nightstand|picture|pillow|print|quilt|shelf|skylight|yoga mat
+bedroom_0057	bedroom	armoire|bed|bench|book|cabinet|frame|lamp|picture|pillow|socket|towel
+bedroom_0058	bedroom	bed|board|can|curtain|frame|juicer|nightstand|picture|red panda|shelf|speaker|stool|thermos
+bedroom_0058	bedroom	bed|bottle|door|frame|gift|hamper|nightstand|picture|pillow|puppet
+bedroom_0058	bedroom	board|book|bulldog|cabinet|cloak|door|picture|socket|speaker
+bedroom_0058	bedroom	bed|clasp|closet|nightstand|picture|pillow|shelf|tube|underdrawers
+bedroom_0059	bedroom	blanket|bottle|chiffonier|frame|hassock|person|picture frame|remote|television|underdrawers
+bedroom_0059	bedroom	bed|curtain|handbag|hat|lamp|person|picture|pillow|print|shoe|sink|tissue
+bedroom_0059	bedroom	basket|bed|clip|curtain|frame|hamper|handbag|lamp|laundry|nightstand|pillow|print|tissue|tool|wrench
+bedroom_0060	bedroom	backpack|bag|bed|bottle|cabinet|curtain|hassock|jack|joker|loom|pillow|socket|subwoofer|throne
+bedroom_0060	bedroom	backpack|bag|bed|blanket|board|dishrag|hassock|lamp|light switch|pillow|plug|pulpit
+bedroom_0061	bedroom	chain|door|doorplate|equipment|fashion accessory|frame|hamper|handbag|pillow|roller skates
+bedroom_0061	bedroom	bin|cabinet|cat|couch|dog bed|handbag|linen|pennant|pillow|tape|weight
+bedroom_0061	bedroom	amplifier|backpack|bag|bin|cat|chair|couch|curtain|door|foosball|linen|pennant|socket|towel
+bedroom_0062	bedroom	bag|bed|headboard|lamp|nightstand|picture|pillow|slipper|speaker
+bedroom_0062	bedroom	bed|book|desk|lamp|picture|pillow|salamander|shelf
+bedroom_0062	bedroom	bed|bowl|chiffonier|dog|hassock|lamp|pall|picture|print|pulpit|slow cooker|socket|vase
+bedroom_0062	bedroom	bed|chiffonier|fan|frame|hinge|mirror|picture|pillow|plate|print|pulpit|weight|wrench
+bedroom_0062	bedroom	bed|bench|blanket|cabinet|clasp|lamp|picture|pillow|window
+bedroom_0063	bedroom	bed|blanket|chair|chiffonier|dishrag|light switch|nightstand|person|picture|pillow|stool|tissue
+bedroom_0063	bedroom	bed|box|chair|chiffonier|door|doorplate|handbag|mirror|nightstand|person|picture|pillow|projector|santa claus|stereo
+bedroom_0063	bedroom	bed|nightstand|picture|pillow|sensor|socket|tissue
+bedroom_0064	bedroom	bed|book|bottle|chair|handbag|lamp|nightstand|pillow|table
+bedroom_0064	bedroom	bed|blind|book|chair|fan|frame|hamper|lamp|person|picture|pillow|tissue
+bedroom_0064	bedroom	box|cabinet|calendar|chair|deadbolt|desk|frame|handbag|loom|pencil case|picture|sunflower
+bedroom_0065	bedroom	bed|blind|clock|headboard|lamp|picture|pillow
+bedroom_0065	bedroom	bed|blind|can|clock|door|headboard|lamp|nightstand|pillow|podium|puppet|shutter
+bedroom_0065	bedroom	bed|blind|couch|deadbolt|door|frame|headboard|nightstand|pillow|pulpit
+bedroom_0066	bedroom	bag|bed|bedcover|clock|doll|door|doormat|headboard|nightstand|pillow
+bedroom_0066	bedroom	bed|chair|door|erhu|hat|latch|picture|pillow|plug|sanitary napkin
+bedroom_0067	bedroom	ashtray|bed|bureau|lamp|magazine|nightstand|picture|pillow|printed page|printer|stool|television
+bedroom_0067	bedroom	bed|book|bottle|frame|lamp|nightstand|picture|pillow|stool
+bedroom_0067	bedroom	bed|bottle|chair|chiffonier|lamp|mirror|nightstand|person|picture|pillow|socket|stack|stool
+bedroom_0068	bedroom	bed|blanket|bureau|chair|door|lamp|nightstand|pillow
+bedroom_0068	bedroom	bag|bed|blanket|bottle|desk|hat|jack|keycard|lamp|lens|pillow|socket
+bedroom_0068	bedroom	basket|bureau|can|chair|coffee machine|door|easter bunny|handle|phone|pulpit|socket|underdrawers
+bedroom_0069	bedroom	bed|chiffonier|dishrag|dog|dog bed|french bulldog|gift|pillow|socket|television
+bedroom_0069	bedroom	bed|book|cup|dog|hinge|passbook|pillow|tissue
+bedroom_0069	bedroom	automobile model|bathrobe|book|box|dog|door|fax|handle|hat|inhalator|paper|pencil|picture|remote|thermos|workbench
+bedroom_0070	bedroom	arcade machine|basket|bottle|box|bureau|dishrag|futon|handbag|hat|hibiscus|mousetrap|person|picture frame|pillow|remote|screen|shade|tree frog|wii
+bedroom_0070	bedroom	airplane window|banana leaf|basket|bed|box|can|dishrag|handbag|pillow|weight
+bedroom_0071	bedroom	bed|bookcase|bookshelf|bureau|chair|desk|fan|filter|hassock|person
+bedroom_0071	bedroom	bed|cat|chair|lamp|nightstand|picture|pillow|scroll|sculpture|shelf|thermos
+bedroom_0071	bedroom	bed|chair|dishrag|drawer|dresser|frame|lamp|person|picture|picture frame|pillow|playing card|print|totem pole
+bedroom_0071	bedroom	bed|chiffonier|clock|fax|inhalator|person|picture|piggy bank|pomeranian|sink|socket|underdrawers
+bedroom_0072	bedroom	backpack|bag|bed|book|dart|erhu|extension cord|frame|harpsichord|inhalator|jack|lamp|mirror|mixing bowl|nightstand|woodworking plane
+bedroom_0072	bedroom	basket|bed|bottle|cabinet|candle|desk|hamper|inhalator|person|picture|pillow|print|santa claus|slipper|stool
+bedroom_0072	bedroom	bed|cabinet|christmas ball|cocktail shaker|cup|desk|dishrag|fan|hamper|magnet|person|picture|pillow|print|twine
+bedroom_0072	bedroom	cabinet|cat|couch|cup|hassock|latch|picture|pillow|print|radar|water cooler
+bedroom_0073	bedroom	bed|blind|book|chair|doormat|extension cord|lamp|loom|mirror|nightstand|passport|pillow|table|thermos|tissue
+bedroom_0073	bedroom	bag|bed|blind|chair|curtain|dog|doormat|extension cord|headboard|lamp|nightstand|pillow|pipa|print|register|stool|tablet
+bedroom_0074	bedroom	baozi|bed|desk|door|frame|hamster|hassock|jack|nightstand|picture|pillow|thermos
+bedroom_0074	bedroom	basket|beetle|can|chiffonier|closet|clothe|crowbar|handbag|pencil case|shelf|shoe|slipper|underdrawers
+bedroom_0075	bedroom	bag|blanket|duvet|handbag|inhalator|picture|pillow|shoe|tissue|underdrawers
+bedroom_0075	bedroom	bag|bill|binder|board|bureau|cat|chair|chiffonier|clock|cup|disco ball|electronic|garbage|journal|paper|person|stylus|toilet seat|underdrawers
+bedroom_0076	bedroom	bed|chair|chiffonier|fan|hat|lamp|picture|pillow
+bedroom_0076	bedroom	bed|box|chess|chiffonier|hamper|person|picture|playpen|socket|towel|underdrawers
+bedroom_0076	bedroom	barrel|bed|chair|cradle|pillow|socket
+bedroom_0077	bedroom	bed|office window|pillow|sanitary napkin|socket
+bedroom_0077	bedroom	blanket|can|chair|cup|handbag|pillow|radio|table top|towel|tree frog
+bedroom_0078	bedroom	bed|book|chair|chiffonier|cup|desk|nightstand|pillow
+bedroom_0078	bedroom	bed|cabinet|cat|chiffonier|doormat|mirror|nightstand|pillow|window
+bedroom_0078	bedroom	bed|book|chair|desk|door|doormat|nightstand|picture|pillow|shelf|slipper|towel
+bedroom_0079	bedroom	bed|bottle|christmas decoration|curtain|dresser|frame|headboard|magazine|nightstand|note|picture|pillow|print
+bedroom_0079	bedroom	bedcover|blind|cabinet|cat|computer tower|cradle|curtain|dartboard|dvd|picture|radio|speaker
+bedroom_0079	bedroom	bed|blind|box|cabinet|chiffonier|door|dresser|footwear|frame|garden spider|glass|pennant|picture|squirrel|towel|underdrawers
+bedroom_0079	bedroom	bed|box|christmas ball|curtain|door|drawer|dresser|dvd|electronic|frame|knocker|piggy bank|playing card|shelf|teddy|underdrawers|wrench
+bedroom_0080	bedroom	bag|bed|bin|blind|blowfish|book|box|cabinet|chair|clothe|door|lamp|nightstand|phone|pillow|shelf|stuffed toy|typewriter
+bedroom_0080	bedroom	bed|book|box|chest|coloring book|hat|inhalator|iron|person|pillow
+bedroom_0080	bedroom	arcade machine|bag|bin|blind|bottle|bureau|cabinet|can|chair|chile|clipboard|handbag|keycard|mantelpiece|nightstand|pen|remote|terrarium|thermos|waffle iron
+bedroom_0080	bedroom	bag|basket|board|book|box|cabinet|can|chair|closet|corkboard|person|postcard|shelf|thermos
+bedroom_0081	bedroom	bed|bottle|cat|chiffonier|dog|flower|frame|headboard|nightstand|picture|pillow|plug|radiator
+bedroom_0081	bedroom	bed|blind|cat|curtain|frame|freshener|hassock|headboard|lamp|nightstand|picture|pillow|radiator|socket
+bedroom_0081	bedroom	bed|bottle|chiffonier|cloak|hassock|plug|slipper|television|tv cabinet
+bedroom_0082	bedroom	shelf|sphere|wrench
+bedroom_0082	bedroom	bed|can|clock|frame|handbag|headboard|lamp|nightstand|phone|picture|pillow|socket|tissue
+bedroom_0083	bedroom	bed|bench|blanket|curtain|handbag|headboard|lamp|nightstand|picture|pillow|radiator|sensor|wine cooler
+bedroom_0083	bedroom	bed|clutch bag|curtain|door|fax|handbag|headboard|jack|lamp|nightstand|pack|phone|picture|pillow|slipper|stool
+bedroom_0084	bedroom	bedcover|canopy bed|flower|ladder|nightstand|person|picture|schnauzer|stool|table
+bedroom_0084	bedroom	canopy bed|ladder|picture|pot|quilt|teddy
+bedroom_0084	bedroom	bed|box|can|chair|door|doormat|flipchart|helmet|loom|paper cutter|print|table|workbench|wrench
+bedroom_0084	bedroom	air conditioning|bed|bowl|light switch|nightstand|picture|pillow|radiator|slot
+bedroom_0085	bedroom	abacus|bed|box|bureau|chair|clip|computer|file cabinet|frame|picture|shelf|triangle
+bedroom_0085	bedroom	bookcase|bottle|box|bureau|chair|chiffonier|couch|glass plate|lamp|machine|mascara|picture|pillow|playpen|stool|triangle|window
+bedroom_0085	bedroom	bag|bed|book|box|chair|chiffonier|handle|keycard|passport|pillow|screen|window
+bedroom_0085	bedroom	blind|bookshelf|box|cat|chair|desk|gun|keyboard|lamp|remote|screen|tea bag
+bedroom_0086	bedroom	bed|bottle|cat furniture|cup|frame|lamp|mirror|nightstand|pillow|plate|plug|toilet paper|towel
+bedroom_0086	bedroom	bed|chair|chiffonier|clock|door|hassock|jug|lamp|mirror|nightstand|picture|pillow|stand|table top|weight
+bedroom_0086	bedroom	abacus|amplifier|chair|chiffonier|coatrack|curtain|desk|door|duffel|hassock|heater|lamp|picture|sport equipment|stand|underdrawers|weight
+bedroom_0087	bedroom	bed|bedcover|bottle|christmas ornament|hassock|keyboard|lamp|nightstand|pillow|screen
+bedroom_0087	bedroom	bedding|bottle|box|cat|dolly|erhu|harpsichord|lamp|laptop|microphone|piano|projector|shelf|stool
+bedroom_0087	bedroom	bed|bill|box|chair|chiffonier|computer tower|jack|ratchet
+bedroom_0088	bedroom	basket|bed|cabinet|can|chandelier|clock|cup|curtain|lamp|phone|pillow|record|socket|table|witch hat
+bedroom_0088	bedroom	bed|blanket|bookcase|clock|cup|hamper|lamp|mistletoe|nightstand|phone|picture|pillow|plate|sensor|succulent|tissue
+bedroom_0088	bedroom	basket|bed|bottle|cabinet|can|chandelier|hassock|houseplant|loom|picture|toolbox
+bedroom_0089	bedroom	bed|bench|bottle|desk|flower|lamp|mirror|nightstand|picture|pillow|vase
+bedroom_0089	bedroom	bed|bureau|curtain|floral arrangement|handbag|lamp|mirror|picture|pillow|register|speaker|stool|vase
+bedroom_0089	bedroom	box|picture|pillow|shade
+bedroom_0090	bedroom	armoire|bed|bill|fan|iron|joker|nightstand|pack|pillow|sake|sari|teddy|toy|window
+bedroom_0091	bedroom	bag|bed|bureau|can|canopy bed|chair|christmas ball|cup|duvet|frame|hamper|keyboard|lamp|picture|pillow|swallowtail butterfly|underdrawers
+bedroom_0091	bedroom	backpack|basket|bed|book|bookshelf|box|cup|headboard|person|pillow|weight scale|window
+bedroom_0092	bedroom	bed|bookshelf|cabinet|doormat|lamp|loom|pillow
+bedroom_0092	bedroom	armoire|bed|blind|bookshelf|bottle|can|chair|computer tower|desk|lamp|weight
+bedroom_0092	bedroom	bed|bedcover|blind|bookshelf|bureau|cane|cat furniture|chair|computer tower|extension cord|fan|pillow|record player
+bedroom_0093	bedroom	bed|book|bookshelf|bureau|can|chair|clasp|closet|frame|handbag|hassock|record|remote|sculpture|sphere|stool|television|trophy cup
+bedroom_0093	bedroom	bag|bed|book|box|chiffonier|conch|dog|frame|handbag|mirror|nightstand|piggy bank|pillow|tape|tool|trophy|weight
+bedroom_0094	bedroom	bed|box|closet|handle|headboard|socket|window
+bedroom_0095	bedroom	bed|chair|door|doorplate|knob|nightstand|picture|pillow|slot|underdrawers
+bedroom_0095	bedroom	bed|blanket|blind|headboard|lamp|nightstand|shelf
+bedroom_0095	bedroom	bed|chiffonier|couch|houseplant|mirror|record player|remote|window
+bedroom_0095	bedroom	bed|door|duvet|handle|headboard|holder|nightstand|shelf|socket
+bedroom_0096	bedroom	bed|book|drawer|garden spider|headboard|lamp|nightstand|octopus|phone|pillow|remote
+bedroom_0096	bedroom	bed|book|chair|file cabinet|lamp|mirror|nightstand|pillow|stool|toy
+bedroom_0096	bedroom	cabinet|chair|decanter|hamper|mirror|napkin|slot|television|wrench
+bedroom_0097	bedroom	bed|book|bowl|box|bureau|doll|loom|pillow|radiator|television
+bedroom_0097	bedroom	bed|book|keycard|lamp|nightstand|origami|passbook|picture|pillow|sari
+bedroom_0098	bedroom	bed|blind|couch|curtain|frame|pillow|screen|shelf|underdrawers
+bedroom_0098	bedroom	barrel|bed|blind|cabinet|hassock|headboard|nightstand|person|phone|picture|pillow|shelf
+bedroom_0099	bedroom	bed|chair|clock|headboard|lamp|nightstand|pillow|quilt
+bedroom_0099	bedroom	bed|clock|headboard|lamp|nightstand|pillow
+bedroom_0099	bedroom	bed|can|car|cat|chair|pillow|table|window
+bedroom_0100	bedroom	bag|bed|blind|nightstand|pillow|plug
+bedroom_0100	bedroom	battery|bureau|dog|door|fan|flower|infant bed|picture|plug|reamer|slot|socket
+bedroom_0100	bedroom	abacus|book|chiffonier|door|flower|picture|punch bag|vase
+bedroom_0101	bedroom	bed|blind|box|doormat|french bulldog|ipod|nightstand|person|speaker|teddy
+bedroom_0101	bedroom	bed|blind|cat tree|chair|cradle|creature|frame|picture|print|printer|shelf|teddy|throne
+bedroom_0101	bedroom	bed|bookshelf|bureau|chair|dinosaur|easter bunny|fax|frame|picture|print|printer|radiator|underdrawers|woodworking plane|wrench
+bedroom_0101	bedroom	backpack|bed|blanket|blind|book|bottle|doormat|drawer|hassock|inhalator|nightstand|pillow|plate|radio|teddy|underdrawers
+bedroom_0102	bedroom	alarm|bed|blanket|blind|bottle|can|chair|christmas ball|dishrag|frame|linen|picture|pillow|quilt|shade|stuffed toy
+bedroom_0102	bedroom	bed|chair|chiffonier|christmas ball|door|flower|hamper|loom|picture|print|schnauzer|stool|table tennis table|vase
+bedroom_0103	bedroom	bed|blanket|chair|dishrag|flower|frame|headboard|jack|nightstand|picture|pillow|radiator|socket|towel
+bedroom_0103	bedroom	bed|cabinet|chiffonier|dvd|handbag|pillow|plaque|television|wrench
+bedroom_0103	bedroom	bed|blanket|cat|clock|frame|mantelpiece|nightstand|picture|pillow|radiator|remote|slipper|socket|towel|toy
+bedroom_0104	bedroom	blind|bowl|bureau|chair|desk|erhu|loom|microphone|pendulum|pulpit|rocker
+bedroom_0104	bedroom	bed|bowl|lamp|nightstand|pillow
+bedroom_0104	bedroom	bowl|box|chair|chiffonier|desk|fan|gadget|lamp|microphone|remote|stethoscope|television
+bedroom_0105	bedroom	bed|blind|cat|handbag|pipe bowl|playing card|radiator|schnauzer|socket
+bedroom_0105	bedroom	bed|clover|firecracker|footwear|sanitary napkin|slipper
+bedroom_0106	bedroom	bed|can|chair|headboard|lamp|paperweight|picture|thermos
+bedroom_0106	bedroom	bed|cabinet|lamp|pillow|plug|screen
+bedroom_0106	bedroom	duvet|headboard|lamp|nightstand|phone|picture|pillow
+bedroom_0106	bedroom	bed|can|chair|desk|door|headboard|lamp|liner|picture|thermos
+bedroom_0107	bedroom	bed|bookshelf|chair|fax|gadget|lamp|mirror|mouse|notepad|stool|tissue
+bedroom_0107	bedroom	backpack|bed|book|bottle|clock|couch|headboard|nightstand|passbook|picture|pillow|plug
+bedroom_0107	bedroom	bottle|clock|couch|curtain|dvd|freshener|nightstand|picture|pillow|screen|woodworking plane
+bedroom_0108	bedroom	bed|bin|bird house|blanket|box|desk|doll|frame|headboard|piggy bank|pillow|quilt|yoga mat
+bedroom_0108	bedroom	basket|bedding|bin|box|bureau|caldron|file cabinet|frame|liner|stool|subwoofer|toy
+bedroom_0108	bedroom	bag|basket|bookshelf|box|bureau|cabinet|frame|loom|mirror|piggy bank|radio|remote|shelf|thermostat|yoga mat
+bedroom_0109	bedroom	bed|cat|cocktail shaker|headboard|lamp|nightstand|pillow|tissue
+bedroom_0109	bedroom	bed|drawer|nightstand|phone|picture|tapestry
+bedroom_0109	bedroom	chiffonier|speaker|totem pole|towel
+bedroom_0110	bedroom	bed|blind|box|chair|dresser|freshener|picture|shelf|television|webcam
+bedroom_0110	bedroom	bed|chair|dishrag|nightstand|person|picture|pillow|plug|window
+bedroom_0110	bedroom	bed|book|bottle|bowl|chair|doormat|lamp|nightstand|picture|pillow|socket
+bedroom_0111	bedroom	bed|cat|chiffonier|clutch bag|dog|drawer|handle|pillow|underdrawers
+bedroom_0111	bedroom	album|bag|basket|binder|blanket|cabinet|can|candle|chair|clock|desk|frame|handbag|handle|inking pad|person|pointer|pot|remote|underdrawers|window
+bedroom_0111	bedroom	book|bookcase|cat|cloak|hamper|handbag|mirror|picture|unicorn|wrench
+bedroom_0112	bedroom	baozi|bed|box|chiffonier|closet|ferret|frame|handbag|hat|picnic basket|plank|shelf
+bedroom_0112	bedroom	backpack|bed|book|chair|desk|gingerbread house|keycard|lamp|magazine|passport|slipper|teddy
+bedroom_0112	bedroom	album|bed|dishrag|dog|fiction book|nightstand|passbook|playpen|speaker
+bedroom_0113	bedroom	bee|board game|cat tree|chiffonier|christmas ornament|desk|dolly|doormat|fan|frame|hamster|ladder|mantelpiece|paperweight|picture|socket|stool|trophy|trophy cup|turkey
+bedroom_0113	bedroom	bag|bed|book|bowl|box|chiffonier|door|easter bunny|hat|picture|pillow|plug|stool|towel|toy|weight
+bedroom_0113	bedroom	ball|book|bottle|box|chiffonier|cup|erhu|hamper|lamp|laundry|magnifying glass|mantelpiece|matchbox|plate|print|tree frog|trophy|window
+bedroom_0114	bedroom	cat|cat furniture|cup|dresser|easter bunny|frame|jack|nightstand|picture|plug|stool|window
+bedroom_0114	bedroom	bed|book|garden spider|gift|headboard|nightstand|pillow|plug|remote
+bedroom_0114	bedroom	bed|hamper|towel
+bedroom_0115	bedroom	armoire|basket|bed|bottle|chiffonier|picture|pillow|socket
+bedroom_0115	bedroom	bed|door|frame|nightstand|picture|picture frame|pillow
+bedroom_0115	bedroom	bed|chiffonier|cup|door|frame|handle|lamp|mirror|nightstand|picture|picture frame|radiator
+bedroom_0116	bedroom	bed|box|document|jacket|pillow|stool|tool|tree
+bedroom_0116	bedroom	bed|box|bureau|cabinet|handsaw|picture|pillow|print|receipt|speaker|stool|tree
+bedroom_0117	bedroom	bag|blanket|bookcase|bookshelf|box|bureau|chair|curtain|fax|keyboard|mouse|note|person|sloth|socket|unicorn|woodworking plane
+bedroom_0117	bedroom	bed|book|clock|curtain|document|dog|laptop|nightstand|picture|print|radar|shelf
+bedroom_0118	bedroom	bed|blanket|chiffonier|joker|nightstand|pillow|print|terrarium
+bedroom_0118	bedroom	cabinet|chair|frame|loom|picture|piggy bank|pillow
+bedroom_0119	bedroom	bed|cat|curtain|lamp|nightstand|phone|picture|pillow|remote
+bedroom_0119	bedroom	bed|book|box|bureau|chair|ipod|lamp|mouse|nightstand|picture|pillow|toy
+bedroom_0119	bedroom	bed|lamp|nightstand|paperweight|person|picture|pillow|print|remote|tissue
+bedroom_0120	bedroom	bed|bureau|chair|doll|frame|mirror|nightstand|radio|underdrawers|window
+bedroom_0120	bedroom	bed|box|chair|duvet|easter bunny|headboard|lamp|nightstand|paperweight|pillow|speaker
+bedroom_0121	bedroom	abacus|blanket|closet|couch|handbag|headboard|nightstand|pillow|underdrawers|window
+bedroom_0121	bedroom	bed|bottle|can|chair|chiffonier|couch|decanter|door|doormat|heater|king crab|knot|lamp|mirror|nutcracker|pillow|pot|tape|thermos
+bedroom_0122	bedroom	can|headboard|lamp|nightstand|picture|pillow|table
+bedroom_0122	bedroom	armoire|basket|bed|box|couch|cup|lamp|nightstand|picture|pillow|speaker|thermostat
+bedroom_0123	bedroom	bag|book|bottle|box|bureau|chair|curtain|frame|garage door|garment|picture|playing card|playpen|radiator|stool|window
+bedroom_0123	bedroom	bed|cat furniture|garage door|knot
+bedroom_0124	bedroom	ball|bedcover|bedside lamp|cabinet|can|chair|corkboard|cup|freshener|joker|nightstand|person|picture|piggy bank|pillow
+bedroom_0124	bedroom	bed|chiffonier|lamp|nightstand|pillow|remote|television
+bedroom_0125	bedroom	bed|chair|cup|dvd|headboard|houseplant|lamp|nightstand|picture|television
+bedroom_0125	bedroom	bed|book|frame|hassock|headboard|houseplant|lamp|nightstand|phone|picture|pillow|plate|socket|window
+bedroom_0125	bedroom	ashtray|bed|chiffonier|frame|houseplant|picture|pillow|socket|stool|television|underdrawers|window
+bedroom_0126	bedroom	bed|crocodile|frame|headboard|lamp|picture frame|pillow|table
+bedroom_0126	bedroom	bed|cat|frame|headboard|lamp|nightstand|picture|pillow|speaker
+bedroom_0127	bedroom	bed|book|candle|chiffonier|inhalator|nightstand|phone|pillow|radio|remote|slipper|tissue
+bedroom_0127	bedroom	bed|cabinet|can|dresser|erhu|remote|slipper|television|weight
+bedroom_0127	bedroom	bin|blind|bookshelf|bottle|box|bureau|chair|clasp|cup|desk|frame|linen|radio|remote|stool
+bedroom_0128	bedroom	bag|bed|dishrag|gift|nightstand|pencil case|pillow|sake|shelf
+bedroom_0128	bedroom	bed|bookshelf|chiffonier|credit card|fax|gift wrap|pillow
+bedroom_0129	bedroom	dvd|nightstand
+bedroom_0129	bedroom	album|armoire|bill|blanket|couch|dvd|furniture|handle|television|throne
+bedroom_0130	bedroom	bed|converter|desk|nightstand|pillow|radio
+bedroom_0130	bedroom	bed|book|daisy|hat|pillow|radio|table
+living_room_0025	living_room	ball|beeper|blanket|cello|chair|couch|gasmask|gecko|handbag|lift|pillow|stool
+living_room_0025	living_room	couch|erhu|hamper|handsaw|hassock|jack|pillow|print|stool|wrench
+living_room_0025	living_room	backpack|cabinet|calendar|can|chair|christmas ball|clock|conch|couch|cowboy boot|doormat|luggage|person|stool|witch hat
+living_room_0026	living_room	album|book|chair|clock|coffee|couch|cup|electronic|garage door|glass plate|lamp|matchbox|mirror|person|pillow|plate
+living_room_0026	living_room	album|bottle|bowl|cabinet|chair|coffee|couch|light switch|mantelpiece|mirror|picture|pillow|plate|playing card|shelf
+living_room_0027	living_room	air conditioning|couch|floral arrangement|heater|piano|picture|pillow|table top|vase|window
+living_room_0027	living_room	couch|door|fan|flower|glass table|laptop|pillow|socket|vase
+living_room_0027	living_room	chiffonier|couch|dvd|fireplace|flower|frame|jar|mantelpiece|picture|pillow|table top|television|trash can|trophy cup|vase
+living_room_0028	living_room	amplifier|candle|drill|glass table|guzheng|harpsichord|picture|print|stool|table
+living_room_0028	living_room	bishop|book|can|chair|clutch bag|couch|game board|glass|glass table|jar|matchbox|person|pillow|popcorn|table
+living_room_0028	living_room	binder|book|centerpiece|couch|dinosaur|holder|paling|picture|pillow|pulpit|table top|wine cooler
+living_room_0028	living_room	book|couch|cup|glass|hassock|holder|lamp|passbook|piano|picture|stool|table
+living_room_0029	living_room	cabinet|chair|couch|dolly|gun|hassock|pillow|subwoofer|television|window
+living_room_0029	living_room	bookshelf|chair|couch|hassock|picture|pillow|stool
+living_room_0029	living_room	cat|chair|couch|desk|pillow|receipt|shelf
+living_room_0030	living_room	bookcase|cat furniture|chair|picture|plug|shelf
+living_room_0030	living_room	backpack|book|bookcase|couch|desk|door|doormat|duffel|frame|pipe organ|speaker
+living_room_0031	living_room	chair|desk|erhu|lamp|remote|socket|speaker|television
+living_room_0031	living_room	basket|bookshelf|couch|desk|hamper|office window|picture|pillow|screen|typewriter|window
+living_room_0031	living_room	bookshelf|box|chair|couch|dolly|faucet|lamp|mirror|picture|pillow|shelf|table
+living_room_0032	living_room	blind|drawer|hamper|oven|shelf|stove
+living_room_0032	living_room	blanket|blind|couch|door|mousetrap|pillow
+living_room_0032	living_room	blind|coffeepot|cooking spray|dish washer|drawer|fridge|hassock|microwave|phone|shelf|sink|socket|solar battery
+living_room_0033	living_room	book|bowl|cabinet|can|chair|chess|couch|erhu|fireplace|frame|houseplant|picture|pillow|remote|stool|table|television|vase
+living_room_0033	living_room	blanket|blind|book|box|chair|clock|couch|cup|desk|erhu|fireplace|frame|light switch|mirror|person|picture|pillow|stool|table
+living_room_0034	living_room	book|chair|christmas ball|clock|couch|flower|hassock|ladder|lamp|picture|speaker|table|television|vase|window|wood duck
+living_room_0034	living_room	album|book|bottle|bowl|chair|couch|hassock|lamp|picture|pillow|remote|shelf|table
+living_room_0034	living_room	book|bowl|chair|door|fork|guzheng|handbag|journal|picture|stirrer|table|television
+living_room_0034	living_room	chair|chiffonier|couch|door|office window|pencil case|shade|table|window
+living_room_0034	living_room	chair|chiffonier|couch|door|frame|hassock|laptop|nightstand|pillow|shade|stool
+living_room_0035	living_room	chair|couch|houseplant|lamp|mahjong|picture|pot|table|table top|window screen
+living_room_0035	living_room	bottle|couch|deadbolt|desk|door|hassock|lamp|mirror|stereo|stool|television|wrench
+living_room_0036	living_room	award|blind|coaster|couch|curtain|doormat|houseplant|lamp|mousetrap|paperweight|picture|pillow|table|tassel|wreath
+living_room_0036	living_room	blind|box|clock|couch|flower basket|lamp|picture|pillow|reamer|table|wreath
+living_room_0036	living_room	cabinet|cat|chihuahua|clock|deadbolt|dog|doll|door|frame|joker|lamp|mousetrap|picture|table
+living_room_0037	living_room	cat tree|chair|couch|deadbolt|door|pillow|stool|table top|throne
+living_room_0037	living_room	abacus|alarm|bed|bench|chair|handbag|nightstand|picture|pillow|wall lamp
+living_room_0038	living_room	album|bookshelf|bowl|chair|couch|fireplace|inking pad|pillow|playing card|table
+living_room_0038	living_room	album|armoire|beeper|blanket|bookshelf|chair|couch|desk|fireplace|houseplant|paperweight|pillow|playing card|poker card|remote|table|table top
+living_room_0038	living_room	bookshelf|bowl|can|chair|chalice|couch|doormat|game board|houseplant|plate|table|wine cooler
+living_room_0039	living_room	chair|couch|cup|dishrag|dog|fan|hassock|lamp|pegleg|pillow|wet bar
+living_room_0039	living_room	book|bottle|couch|dvd|handbag|keyboard|light switch|pencil case|socket|speaker|stool|table|television|window
+living_room_0039	living_room	air conditioning|blanket|book|bottle|cabinet|chair|couch|cup|dishrag|dog|game board|pack|picture|pillow|poker card|table|window display
+living_room_0040	living_room	chair|couch|door|file|flower|frame|houseplant|mantelpiece|paper cutter|picture|pillow|pipe organ|radiator|screen|shelf|starfruit|table|table tennis table|vase
+living_room_0040	living_room	book|bowl|chair|couch|cup|fireplace|flower|frame|hibiscus|mantelpiece|picture|pillow|pipe organ|plate|pot|remote|shelf
+living_room_0040	living_room	ball|book|bowl|box|chair|couch|decanter|frame|lamp|mirror|passbook|picture|plate|shelf|table
+living_room_0041	living_room	basket|box|cabinet|picture|shelf|toolbox|woodworking plane|workbench
+living_room_0041	living_room	bed|bowl|chair|couch|desk|lamp|nightstand|pillow|print|table|wreath
+living_room_0041	living_room	bed|chair|couch|desk|picture|pillow
+living_room_0041	living_room	basket|book|couch|lamp|nightstand|pillow|plate|sensor|table|wreath
+living_room_0042	living_room	book|bottle|box|chair|couch|dvd|frame|person|shelf|thing|typewriter
+living_room_0042	living_room	book|box|couch|flower|frame|lamp|mousetrap|picture|pillow|shelf|table|vase
+living_room_0042	living_room	chair|coffee|couch|flower|frame|picture|pillow|plate|remote|thermos|vase
+living_room_0043	living_room	abacus|air conditioning|blind|book|chair|chiffonier|couch|frame|hassock|picture|pillow|pulpit|remote|stool|table
+living_room_0043	living_room	blind|book|chair|chess|couch|doormat|frame|hassock|light switch|picture|pillow|pot|print|shelf|socket|table
+living_room_0043	living_room	bottle|buffet|cabinet|calendar|frame|lamp|light switch|picture|shelf|sink|socket|vase
+living_room_0043	living_room	chair|couch|frame|lamp|picture|pillow|rack|spice rack
+living_room_0044	living_room	bed|bishop|book|cabinet|chair|couch|fireplace|frame|hinge|lamp|mantelpiece|person|picture|shirt|spice rack|window
+living_room_0044	living_room	book|cabinet|couch|cup|fireplace|frame|handbag|lamp|mantelpiece|person|picture|pillow|rack|sweater|table
+living_room_0044	living_room	bishop|book|cabinet|couch|cup|fireplace|frame|handbag|person|picture|pillow|shelf|table
+living_room_0044	living_room	book|bowl|chair|coffee|couch|cup|fireplace|frame|person|pillow|plate|shelf|speaker|window screen
+living_room_0045	living_room	box|bureau|can|chair|hassock|pennant|person|screen|shelf|stove|typewriter
+living_room_0045	living_room	blanket|bottle|chair|frame|fridge|headscarf|nanny|picture|plate|record player|remote|shawl|shelf|stool|table|turkey
+living_room_0045	living_room	backpack|chair|couch|handbag|picture
+living_room_0045	living_room	book|chair|closet|picture|remote|sensor|socket|stone carving|stool|towel
+living_room_0046	living_room	basket|cabinet|chair|couch|frame|glass plate|houseplant|joker|lamp|picture|pillow|plate|table
+living_room_0046	living_room	chair|couch|curtain|doormat|footwear|frame|glass plate|houseplant|lamp|magazine|pan|picture|pillow|radiator|table|turkey
+living_room_0046	living_room	buffet|chair|electronic|frame|hassock|mirror|radiator|remote|sensor|table
+living_room_0046	living_room	bed|bowl|chair|cup|hassock|keycard|mirror|picture|shade|stool|table
+living_room_0046	living_room	chair|houseplant|lamp|mirror|person|picture|stool
+living_room_0047	living_room	book|bottle|chiffonier|couch|flower|lamp|person|picture|piggy bank|pillow|plant|vase
+living_room_0047	living_room	book|bottle|cat tree|couch|doormat|exit|floral arrangement|pencil case|picture|pillow|print|stool|table|television
+living_room_0047	living_room	basket|christmas decoration|exit|faucet|houseplant|liner|office cubicle|plate|sculpture|socket|stool|vase
+living_room_0047	living_room	album|book|chair|couch|jar|mirror|picture|pillow|table|tissue|umbrella
+living_room_0048	living_room	backpack|bag|bookshelf|box|chair|christmas ball|clock|couch|fan|flipchart|frame|hassock|laundry|picture|pillow|shelf|table
+living_room_0048	living_room	backpack|bookshelf|buffet|chair|couch|door|flower|linen|picture|pillow|radiator|shelf|table|vent
+living_room_0049	living_room	chair|coffee|couch|flower|frame|mirror|pencil case|picture|pillow|table|vase|window
+living_room_0049	living_room	book|chair|couch|flower|frame|hamper|handbag|picture|pillow|remote|table|vase
+living_room_0049	living_room	blanket|couch|fax|floral arrangement|flower|houseplant|piano|table|vase|window
+living_room_0049	living_room	blanket|cabinet|chair|couch|floral arrangement|frame|gift|hassock|picture|pillow|santa claus|table|television|window
+living_room_0050	living_room	bag|book|coffee|couch|erhu|harpsichord|paling|picture|stool
+living_room_0050	living_room	baby carriage|box|piano|picture|stool
+living_room_0050	living_room	bed|bicycle|bicycle wheel|book|chair|couch|doorplate|frame|handbag|person|picture|slot|stool|thing
+living_room_0050	living_room	box|couch|curtain|door|picture|pillow|print|slot|thing
+living_room_0051	living_room	bowl|chair|clock|couch|frame|paperweight|person|picture|picture frame|pillow|shelf|television
+living_room_0051	living_room	blanket|book|chair|corkboard|couch|dvd|glass plate|mirror|pillow|shelf|socket|thing
+living_room_0051	living_room	alarm|book|bowl|chair|clock|couch|glass plate|picture|pillow|shelf|socket|table top|television
+living_room_0051	living_room	bed|book|cabinet|chair|coffee|couch|frame|glass plate|lamp|person|picture|pillow|shelf|window
+living_room_0052	living_room	chair|couch|crow|door|floral arrangement|picture|pillow|shade|side table|table|television|vase|woodworking plane
+living_room_0052	living_room	couch|decanter|door|floral arrangement|houseplant|magazine|picture|pillow|shade|table|television|tv cabinet
+living_room_0053	living_room	basket|cabinet|cat|chair|clock|frame|picture|pillow|plate|table
+living_room_0053	living_room	bottle|buffet|chair|clock|couch|doormat|frame|fridge|glass|hassock|lamp|microwave|mirror|picnic basket|pillow|plate|shelf|television|tv cabinet|weight scale
+living_room_0053	living_room	blanket|bowl|clock|couch|doormat|fridge|juicer|picture|pillow|plate|pressure cooker|sake|shelf|speaker|towel
+living_room_0054	living_room	chair|curtain|guitar|lamp|pillow|socket|table
+living_room_0054	living_room	chair|couch|houseplant|lamp|mirror|picture|pillow|room divider
+living_room_0055	living_room	cat|catfish|chair|chiffonier|cosmetics mirror|dish washer|gift wrap|hotplate|houseplant|lamp|shelf|table|waffle iron|weight
+living_room_0056	living_room	abacus|box|chair|party hat|print|stool|table
+living_room_0057	living_room	book|chair|chess|couch|frame|hamper|person|picture|pillow|poker card|remote|stool|table
+living_room_0057	living_room	chair|couch|flower|hamper|picture|pillow|stool
+living_room_0058	living_room	balloon|basket|bottle|cabinet|caldron|chair|chiffonier|chinese rose|christmas ball|floral arrangement|flower|glass table|mat|penny|picture|santa claus|stool|thermos|towel|vase|wand
+living_room_0058	living_room	amplifier|bureau|chair|closet|keyboard|shelf|speaker|television|underdrawers|window
+living_room_0059	living_room	blacksmith|book|chair|chiffonier|couch|flower|frame|hassock|houseplant|lamp|mirror|pillow|table|vase
+living_room_0059	living_room	chair|couch|lamp|pillow|stool|table
+living_room_0059	living_room	book|bowl|cat tree|chair|chiffonier|coffee|couch|flower|hassock|mirror|pillow|vase
+living_room_0059	living_room	bowl|chair|couch|frame|houseplant|lamp|mirror|pendulum|picture|pillow|table
+living_room_0060	living_room	bed|blind|door|fan|handbag|handsaw|hassock|keyboard|lamp|musical keyboard|paper cutter|pencil case|piano|picture|pulpit|scroll|shelf|shield
+living_room_0060	living_room	doormat|erhu|fireplace|inhalator|mantelpiece|piggy bank|remote|shelf|stove|typewriter
+living_room_0061	living_room	bed|book|chair|couch|frame|houseplant|mirror|remote|table|vase
+living_room_0062	living_room	book|bookshelf|chair|couch|pillow|shutter|stool|television
+living_room_0062	living_room	basket|bookshelf|chair|deadbolt|picture|pillow|socket|stool|towel|window
+living_room_0062	living_room	bench|can|couch|door|doorplate|mantelpiece|pillow|remote|terrarium|window sill
+living_room_0063	living_room	album|bench|chair|couch|door|doormat|frame|radiator|remote|table|television
+living_room_0063	living_room	album|chair|couch|fireplace|frame|houseplant|lamp|mirror|picture|remote|table
+living_room_0064	living_room	couch|jacuzzi|pillow|socket|wand
+living_room_0066	living_room	basket|bed|bookshelf|cat|chair|door|handle|hassock|pegboard|pillow|shelf|stool|toolbox
+living_room_0067	living_room	bench|frame|picture|socket|window
+living_room_0068	living_room	blind|bureau|chair|chess|clover|computer tower|couch|doormat|floral arrangement|frame|picture|pillow|remote|slipper|sparkler|tv cabinet
+living_room_0068	living_room	battery|calendar|couch|erhu|handle|hatbox|keycard|picture|pillow|print|stationary bicycle
+living_room_0068	living_room	bottle|bureau|chiffonier|dvd|extension cord|fax|gun|jack|pall|picture|plug|radar|remote|robot|shelf|stocking|television|thermos|tissue|underdrawers
+living_room_0069	living_room	blind|board game|chair|clock|houseplant|picnic basket|table|vase
+living_room_0069	living_room	board game|bowl|chiffonier|clock|glass table|king crab|picture|pot|slow cooker|socket|stool|tiramisu
+living_room_0069	living_room	bowl|box|chair|chess|couch|doormat|fan|flower|origami|picture|picture frame|pillow|plate|shelf|speaker|starfruit|stool|television|vase|weight|workbench
+living_room_0069	living_room	album|beret|book|chair|clock|easter bunny|fireplace|frame|hassock|person|picture|pillow|plate|print|shelf|speaker|stack|table
+living_room_0070	living_room	bottle|can|chair|chiffonier|firecracker|iron|lamp|speaker|stool|waffle iron|wrench
+living_room_0070	living_room	cat|chiffonier|clock|couch|desk|garden spider|gift|hassock|lamp|picture|pillow|remote|stereo
+living_room_0070	living_room	cat|chiffonier|christmas ball|closet|couch|flag|invertebrate|napkin|picture|pillow|register
+living_room_0071	living_room	air conditioning|cabinet|chair|couch|desk|fan|flower|mirror|person|picture|pillow|pulpit|shelf|stool|throne|typewriter
+living_room_0071	living_room	bed|blind|book|bottle|buffet|chair|couch|door|dvd|lamp|mirror|person|pillow|shelf|table
+living_room_0072	living_room	can|couch|flower|glass plate|houseplant|lamp|pillow|pulpit|radiator|stool|table
+living_room_0075	living_room	bench|couch|fan|flower|frame|person|piano|picture|picture frame|pillow|stool|window
+living_room_0075	living_room	chair|couch|doberman|fireplace|picture|pillow|shelf|stool|table
+living_room_0076	living_room	bed|blanket|bottle|box|cabinet|chair|clipboard|doormat|fruit|hassock|hotplate|loom|scroll|stool|television|towel
+living_room_0078	living_room	chair|couch|houseplant|lamp|picture|pillow|thermostat
+living_room_0078	living_room	buffet|chair|clock|couch|dartboard|picture|pillow|speaker|thermostat|wreath
+living_room_0079	living_room	cabinet|chair|couch|dolly|fan|lamp|pillow|shelf|speaker|table
+living_room_0079	living_room	blanket|cabinet|chair|couch|desk|door|fan|hamper|mirror|pillow|print|radar
+living_room_0079	living_room	basket|bookshelf|box|buffet|chair|coffee machine|couch|desk|dog bed|fan|frame|fridge|lamp|picture|pillow|shelf|table
+living_room_0080	living_room	book|chair|couch|door|fan|fireplace|flower|lamp|pillow|plate|stool|table|television|window
+living_room_0080	living_room	book|box|coffee|couch|credit card|cup|flower|frame|mirror|paperweight|picture|pillow|stool
+living_room_0080	living_room	book|box|buffet|chair|chess|couch|doormat|frame|hassock|lamp|paperweight|person|pillow|print|shelf|shirt|stool|table
+dining_room_0001	dining_room	book|candle|chair|couch|fan|hatbox|lamp|mirror|picture|place mat|shelf|table|window
+dining_room_0001	dining_room	basket|bottle|broom|cosmetics mirror|dresser|furniture|mirror|picture|plate|pulpit|vase
+dining_room_0001	dining_room	book|bottle|cabinet|chair|couch|cup|curtain|lamp|mirror|picture|pillow|table
+dining_room_0001	dining_room	bowl|chair|game board|knitting needle|place mat|playing card|print|table|tube|window
+dining_room_0001	dining_room	album|board game|bottle|cabinet|chair|couch|door|flipchart|jack|picture|pillow|table|thermos
+dining_room_0002	dining_room	chair|chandelier|lamp|mirror|person|picture|shelf|table
+dining_room_0003	dining_room	basket|book|bottle|bureau|chair|glasses|handbag|lamp|picture|speaker|stethoscope|stool|table|window
+dining_room_0003	dining_room	bag|bed|bowl|box|cat furniture|chair|chiffonier|gift wrap|lamp|laptop|picture|sink
+dining_room_0003	dining_room	battery|box|chair|colander|cup|lamp|napkin|picture|pillow|pocketknife|screen|shelf|speaker|table|thermos|tongs
+dining_room_0004	dining_room	bottle|bowl|car|chair|cup|frame|fridge|pot|shelf|table|thermos|vinegar
+dining_room_0004	dining_room	can opener|chair|counter|frame|hotplate|jug|oven|picture|pot|shelf|sink|socket|table|waffle iron
+dining_room_0004	dining_room	chair|desk|frame|machine|window
+dining_room_0005	dining_room	cabinet|chair|couch|decanter|fan|houseplant|lamp|pall|picture|pillow|place mat|shade|socket|table|window screen
+dining_room_0005	dining_room	automobile model|book|chair|chiffonier|couch|lamp|mirror|paperweight|parchment|person|picture|pot|socket|table
+dining_room_0006	dining_room	chair|picture|table
+dining_room_0006	dining_room	bottle|cabinet|chair|doormat|frame|phone|picture|table
+dining_room_0007	dining_room	bookshelf|chair|cup|doormat|picture|pitcher|razor|table|window screen
+dining_room_0007	dining_room	book|bottle|cabinet|chair|cherry blossom|chiffonier|doormat|lamp|picture|pillow|plate|typewriter|window
+dining_room_0007	dining_room	bag|book|bottle|bureau|chair|cup|flower|journal|keycard|lamp|paperweight|picture|plate|tissue|vase
+dining_room_0007	dining_room	award winner|book|centerpiece|chair|chiffonier|curtain|frame|holder|lamp|plate|vase
+dining_room_0008	dining_room	chair|coffee machine|lamp|plate|shelf|table
+dining_room_0008	dining_room	cabinet|chair|desk|glass|holder|nutcracker|pepper grinder|print|shelf|trophy
+dining_room_0008	dining_room	bed|bowl|box|cabinet|chair|clock|cup|flower|frame|lamp|person|picture|poker table|pot|trophy
+dining_room_0009	dining_room	chair|doormat|lamp|picture|pot|pulpit|shelf|spice rack|table|wreath
+dining_room_0009	dining_room	chair|chiffonier|dinning table|door|mirror|picture
+dining_room_0010	dining_room	cabinet|chair|frame|lamp|person|picture|table
+dining_room_0010	dining_room	bottle|garage door|glass plate|picture|speaker|table|tube|wall lamp
+dining_room_0011	dining_room	bottle|cabinet|chair|door|fan|glass|microwave|picture|plate|shelf|table
+dining_room_0011	dining_room	bottle|chair|chiffonier|coffee machine|desk|door|fan|fern|flower|lamp|mirror|picture|plate|shelf|vase
+dining_room_0012	dining_room	chair|frame|lamp|mirror|person|picture|rack|shelf
+dining_room_0012	dining_room	chair|frame|houseplant|lamp|mirror|person|picture|shelf|table
+dining_room_0013	dining_room	chair|flower|frame|lamp|picture|slow cooker|socket|toaster
+dining_room_0013	dining_room	bottle|bowl|box|chair|mahjong|person|playpen|speaker|starfruit|stool|table
+dining_room_0013	dining_room	cabinet|can|chair|chiffonier|gift|light switch|picture|stool|throne
+dining_room_0013	dining_room	chair|couch|hat|lamp|picture|pillow|playpen|shelf|stool
+dining_room_0014	dining_room	bowl|cabinet|chair|mirror|picture|pot|shelf|table
+dining_room_0014	dining_room	bottle|chair|print|root beer|shelf|table|vase
+dining_room_0015	dining_room	cabinet|cooking spray|corkboard|dish washer|glass plate|sensor|shelf|socket
+dining_room_0015	dining_room	car|chair|chandelier|chiffonier|picture|stool|table|tube
+dining_room_0015	dining_room	buffet|candle|chair|chandelier|chiffonier|mantelpiece|stool|tube
+dining_room_0015	dining_room	cabinet|cat|centerpiece|chair|chiffonier|oven|picture|table
+dining_room_0016	dining_room	chair|doormat|mirror|picture|playing card|plug|table
+dining_room_0016	dining_room	blender|cabinet|chair|coffee machine|cup|microwave|mirror|picture|shelf|thermostat|waffle iron
+dining_room_0017	dining_room	chair|chiffonier|floral arrangement|frame|hamper|infant bed|picnic basket|picture|scroll|table|vase|window
+dining_room_0017	dining_room	bomb|chair|cooker|cup|floral arrangement|glass plate|oak|picnic basket|picture|shelf|table top|vase|window
+dining_room_0017	dining_room	cabinet|chair|computer tower|desk|floral arrangement|flower|flower basket|keyboard|monitor|picture|printer|shelf|thermos
+dining_room_0018	dining_room	armadillo|bead|chair|harpsichord|mirror|picture|pillow|shelf|stool
+dining_room_0018	dining_room	cabinet|chair|cup|curtain|door|flower|picture|prescription|towel|vase
+dining_room_0018	dining_room	beaker|bottle|cabinet|coffee machine|drawer|kitchenware|oven|picture|shelf
+dining_room_0018	dining_room	cabinet|chair|chiffonier|crocodile|door|floral arrangement|flower|frame|picture|poker table|vase|wreath
+dining_room_0018	dining_room	bowl|chair|chip|curtain|dresser|picture|piggy bank
+dining_room_0019	dining_room	book|bottle|buffet|chair|corkboard|desk|faucet|flower|keycard|paper|person|turkey|vase
+dining_room_0019	dining_room	book|box|chair|chiffonier|desk|doormat|flask|handbag|jackcrab|pencil case|picture|record player|speaker|window
+dining_room_0020	dining_room	candle|chair|holder|lamp|stirrer
+dining_room_0020	dining_room	chair|picture|shelf|table
+dining_room_0020	dining_room	chair|chiffonier|game board|lamp|nutcracker|poker chip|radiator|window
+dining_room_0021	dining_room	chair|chiffonier|door|frame|lamp|picture|plate|shelf|table
+dining_room_0021	dining_room	bed|bowl|buffet|chair|deadbolt|door|hinge|picture|sake|socket|thermos|window
+dining_room_0021	dining_room	chair|chiffonier|lamp|person|picture|socket|table|tool
+dining_room_0022	dining_room	chair|chandelier|frame|lamp|mirror|picture|playing card|table|vase
+dining_room_0022	dining_room	chair|desk|houseplant|lamp|picture
+dining_room_0023	dining_room	chair|desk|microwave|picture|table
+dining_room_0023	dining_room	chandelier|chiffonier|food processor|mirror|rack|switch
+dining_room_0024	dining_room	chair|flower|houseplant|lamp|mirror|person|table|vase
+dining_room_0024	dining_room	chair|flower|mirror|picture|socket|vase
+dining_room_0024	dining_room	chair|chiffonier|lamp|mirror
+dining_room_0025	dining_room	book|bottle|cabinet|can|chair|cup|door|frame|handbag|magnet|picture|plate|shelf|spice rack|table
+dining_room_0025	dining_room	bag|belt|bottle|chair|cup|doormat|dvd|glasses|handbag|mirror|person|picture|shelf|spice rack
+dining_room_0025	dining_room	bag|book|box|chair|couch|eyeliner|frame|glasses|picture|pillow|remote|shelf|table|tool
+dining_room_0025	dining_room	box|can|chair|desk|doormat|picture|shelf|shoe|window
+dining_room_0025	dining_room	abacus|bench|clogs|hat|hornet|lamp|mirror|piano|picture frame|slipper|socket|window|woodworking plane
+dining_room_0026	dining_room	bed|bottle|buffet|camera|chair|chiffonier|clutch bag|cup|doormat|fan|frame|juicer|lamp|picture|shelf|slow cooker|table|tissue|window
+dining_room_0026	dining_room	bed|bookcase|bowl|chair|chiffonier|desk|lamp|picture|socket|toy|trolley|vase
+dining_room_0026	dining_room	bag|baozi|bed|chair|chiffonier|desk|king crab|lamp|picture frame|socket|turkey
+dining_room_0028	dining_room	book|bottle|bowl|broom|chair|desk|door|frame|handbag|lamp|laptop|lunch box|razor|vacuum
+dining_room_0028	dining_room	belt|board game|bottle|box|buffet|cabinet|chair|coffee machine|credit card|cup|fridge|glass plate|handbag|knife|person|picture|plate|stool|table
+dining_room_0029	dining_room	abalone|blind|book|bottle|chair|clock|cup|glass plate|pan|picture|plate|printed page|tube|typewriter|workbench|wreath
+dining_room_0029	dining_room	bowl|chair|firecracker|frame|glass plate|king crab|person|pheasant|picture|pillow|scorpion|starfruit|stool|table|wreath
+dining_room_0029	dining_room	apple|chair|couch|frame|gasmask|hassock|jackcrab|person|picture|pillow|pitcher plant|plate|starfruit|table|wreath
+dining_room_0029	dining_room	armoire|bed|blind|box|cat|chair|clock|couch|picture|pillow|record|table|throne
+dining_room_0030	dining_room	blind|chair|flower|king crab|lamp|picture|plate|shelf|table|vase
+dining_room_0030	dining_room	bottle|chiffonier|cocktail shaker|easter bunny|piano|picture|screen|stool|tablet
+dining_room_0030	dining_room	bottle|chair|chiffonier|cup|joker|jug|lamp|picture|plate|shelf
+dining_room_0030	dining_room	blind|bookshelf|chair|flower|picture|table|vase
+dining_room_0031	dining_room	bottle|chair|couch|desk|door|fax|french bulldog|lamp|mirror|nightstand|pillow|sake|stool|table|tree|wall lamp
+dining_room_0031	dining_room	armoire|chair|chiffonier|flower|lamp|mirror|picture|pillow|table|vase
+dining_room_0031	dining_room	fireplace|holder|lamp|picture|shelf|table
+dining_room_0031	dining_room	air conditioning|candle|cat tree|chair|chiffonier|door|glass table|houseplant|picture|pillow|table|towel
+dining_room_0031	dining_room	chair|coffee|couch|cup|door|flower|houseplant|lamp|mirror|nightstand|pillow|pot|shade|table top
+dining_room_0032	dining_room	bed|bee|book|bureau|chair|doormat|picture|plate|sensor
+dining_room_0032	dining_room	book|bottle|chair|picture|table|thermostat
+dining_room_0032	dining_room	bed|book|chair|door|frame|picture|shelf|table
+dining_room_0032	dining_room	bed|cabinet|chair|door|erhu|frame|lamp|microwave|picture|plate|playpen|stove|table
+dining_room_0033	dining_room	book|bottle|cabinet|chair|chessboard|floral arrangement|flower|frame|hinge|houseplant|lamp|oven|plug|print|table|vase
+dining_room_0033	dining_room	bottle|chair|chinese rose|cup|dish washer|drawer|floral arrangement|holder|hotplate|oven|picture|plant|plate|shelf|socket|table
+dining_room_0033	dining_room	chair|chiffonier|deadbolt|door|floral arrangement|flower|game board|picture|picture frame|place mat|plate|slow cooker|table|vase|woodworking plane
+dining_room_0034	dining_room	bag|ball|bee|bottle|can|chair|flower|picture|pot|shelf|window
+dining_room_0034	dining_room	bottle|candle|centerpiece|counter|fan|flower|frame|glass plate|office window|toaster|typewriter
+dining_room_0034	dining_room	cabinet|chair|flower|joker|picture|vase
+dining_room_0034	dining_room	bento|buffet|chair|fan|frame|glass plate|handbag|person|picture|pillow|plate|table|wedding cake
+dining_room_0035	dining_room	cabinet|cat|chair|corkboard|juicer|magazine|person|picture|stove|table|towel
+dining_room_0035	dining_room	anchor|chair|dinning table|joker|movie poster|print|shutter|socket|tie
+dining_room_0035	dining_room	bed|chair|clutch bag|coloring book|door|doormat|flower|frame|lamp|mirror|picture|sink|socket|toaster
+dining_room_0036	dining_room	cat|couch|cup|curtain|desk|door|frame|hassock|lamp|picture|pillow|table
+dining_room_0036	dining_room	book|buffet|chair|cup|door|glass|piano|picture|pillow
+dining_room_0036	dining_room	chair|cup|curtain|lamp|picture|radiator|table
+dining_room_0036	dining_room	buffet|chair|flower|glass|lamp|picture|table|vase
+dining_room_0036	dining_room	chair|chiffonier|fireplace|flower|frame|lamp|picture|pulpit|table top|vase
+dining_room_0036	dining_room	chair|chiffonier|curtain|fireplace|flower|lamp|picture|table|vase

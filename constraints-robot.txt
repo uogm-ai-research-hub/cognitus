@@ -1,0 +1,8 @@
+# Packages the LIMO Pro's venv takes from NVIDIA or Ubuntu (JetPack 6.2, Python 3.10): NVIDIA's CUDA build of
+# PyTorch (installed into the venv by scripts/install.sh), torchvision built against it, the NumPy that PyTorch needs,
+# and Ubuntu's SciPy, which the venv sees through --system-site-packages.  These pins make pip keep them, and fail
+# instead of replacing them with a PyPI build.  JetPack's OpenCV (4.8, with CUDA) and TensorRT come from apt.
+torch==2.5.0a0+872d972e41.nv24.8
+torchvision==0.20.0
+numpy==1.24.4
+scipy==1.8.0

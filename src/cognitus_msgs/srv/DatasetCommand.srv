@@ -1,0 +1,7 @@
+# Control the dataset player (cognitus_sim): recorded scenes played as if they came from the camera.
+string command       # load (and play from the start) | play | pause | stop | loop
+string scene         # load: a scene id of the library (/cognitus/dataset/library)
+bool loop            # loop: true = start the scene again when it ends
+---
+bool ok
+string message       # why the command was refused; empty when ok

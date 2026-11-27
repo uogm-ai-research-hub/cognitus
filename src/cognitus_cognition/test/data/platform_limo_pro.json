@@ -1,0 +1,93 @@
+{
+ "schema": "cognitus.platform/1",
+ "host": "master",
+ "robot": {
+  "model": "AgileX LIMO Pro"
+ },
+ "cameras": [
+  {
+   "role": "colour",
+   "name": "Dabai DC1",
+   "model": null,
+   "unit": "ORBBEC Dabai DC1"
+  },
+  {
+   "role": "depth",
+   "name": "ORBBEC Depth Sensor",
+   "model": "ORBBEC Dabai DC1",
+   "unit": "ORBBEC Dabai DC1"
+  }
+ ],
+ "audio": {
+  "microphones": [
+   {
+    "name": "USB PnP Audio Device"
+   }
+  ],
+  "speakers": [
+   {
+    "name": "USB PnP Audio Device"
+   },
+   {
+    "name": "HDMI audio (MPI7002)"
+   }
+  ]
+ },
+ "displays": [
+  {
+   "output": "HDMI-0",
+   "native": [
+    1024,
+    600
+   ],
+   "touch": "QDtech MPI7003"
+  }
+ ],
+ "lidar": [
+  {
+   "name": "YDLidar",
+   "range_m": [
+    0.01,
+    12.0
+   ]
+  }
+ ],
+ "drive_base": {
+  "name": "AgileX LIMO drive base",
+  "driver_running": false
+ },
+ "profile": {
+  "name": "limo_dabai",
+  "source": "discovered",
+  "depth_range_m": [
+   0.3,
+   3.0
+  ]
+ },
+ "capabilities": [
+  {
+   "id": "compute",
+   "label": "Compute: NVIDIA Jetson Orin Nano 8GB, 6 CPU cores, 7.3 GiB memory, NVIDIA Ampere GPU (1024 CUDA cores), JetPack 5.1.2, power mode 15W"
+  },
+  {
+   "id": "eyes",
+   "label": "Depth camera: ORBBEC Dabai DC1, trusted 0.3-3 m; colour from a separate UVC device 2bc5:0557 (Dabai DC1)"
+  },
+  {
+   "id": "voice",
+   "label": "Audio: microphone USB PnP Audio Device; speaker USB PnP Audio Device"
+  },
+  {
+   "id": "screen",
+   "label": "Screen: HDMI-0 1024x600, touch (QDtech MPI7003)"
+  },
+  {
+   "id": "lidar",
+   "label": "Lidar: YDLidar on /dev/ttyUSB0, range up to 12 m"
+  },
+  {
+   "id": "wheels",
+   "label": "Drive base: AgileX LIMO drive base on /dev/ttyTHS0, driver not started (motion disabled)"
+  }
+ ]
+}

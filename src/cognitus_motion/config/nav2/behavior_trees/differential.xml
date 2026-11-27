@@ -1,0 +1,54 @@
+<!--
+  NavigateToPose for a base that turns in place.  The path is planned once and planned again only when the goal
+  changes or the path is no longer valid (twice a second the planner checks the robot's outline at every pose still
+  ahead on it against the global costmap; Nav2's navigate_w_replanning_only_if_path_becomes_invalid): a path planned
+  again every second while the robot followed it moved under it, and a turn on the spot towards a path behind it
+  changed direction with every new plan (12 reversals in 32 s on the robot, 2026-10-09).  When planning or following
+  fails, the costmaps are cleared beyond the square round the robot in which its depth camera cannot see an obstacle
+  again (reset_distance, navigation.kept_near from the profile: what is under the lidar's plane and nearer than the
+  camera's floor reach, or beside and behind it, stays; what the sensors still see farther out comes back at once) or
+  the robot waits (something passing goes), and it tries again, at most four times.  Nav2 Humble's Spin and BackUp are
+  not among the recoveries: they count every cell no sensor has seen as an obstacle, and the robot's own body hides
+  about 90 degrees behind its lidar, so on the robot both were refused every time they were tried (2026-10-09), only
+  reversing the turn the controller had begun.
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="4" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="2.0">
+          <RecoveryNode number_of_retries="1" name="ComputePathToPose">
+            <Fallback name="PlanOnlyWhenNeeded">
+              <ReactiveSequence name="PathStillGood">
+                <Inverter>
+                  <GlobalUpdatedGoal/>
+                </Inverter>
+                <IsPathValid path="{path}"/>
+              </ReactiveSequence>
+              <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+            </Fallback>
+            <ClearCostmapExceptRegion name="ClearGlobalCostmap-Context"
+                service_name="global_costmap/clear_except_global_costmap" reset_distance="KEPT_NEAR"/>
+          </RecoveryNode>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{path}" controller_id="FollowPath"/>
+          <ClearCostmapExceptRegion name="ClearLocalCostmap-Context"
+              service_name="local_costmap/clear_except_local_costmap" reset_distance="KEPT_NEAR"/>
+        </RecoveryNode>
+      </PipelineSequence>
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <Sequence name="ClearingActions">
+            <ClearCostmapExceptRegion name="ClearLocalCostmap-Subtree"
+                service_name="local_costmap/clear_except_local_costmap" reset_distance="KEPT_NEAR"/>
+            <ClearCostmapExceptRegion name="ClearGlobalCostmap-Subtree"
+                service_name="global_costmap/clear_except_global_costmap" reset_distance="KEPT_NEAR"/>
+          </Sequence>
+          <Wait wait_duration="3"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

@@ -1,0 +1,129 @@
+{
+  "about": "Every model file COGNITUS uses: official source, sha256, size, destination under models/. Read by scripts/download_models.sh (scripts/install.sh calls it with --group core). Group core: the robot stack (every engine, the srm-v1 / srm-v2 baselines included, runs on its detector). An entry with 'arch' is fetched only on that machine architecture; an entry with 'unpack' is a tar.gz archive unpacked into 'dest' (strip_components leading path parts removed), and its verified sha256 is recorded in '<dest>/.archive.sha256'. The detector's TensorRT engine is built on the robot by scripts/install.sh, once per platform and weights, not listed here.",
+  "files": [
+    {
+      "name": "YOLOE-26s-seg prompt-free (continuous perception, 4,585 built-in names)",
+      "group": "core",
+      "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yoloe-26s-seg-pf.pt",
+      "sha256": "01605da3f2e0e5325df45d5f5eef8e40b5b5c7d085399be3c33ac638258b150a",
+      "size": 40003064,
+      "dest": "yolo/yoloe-26s-seg-pf.pt"
+    },
+    {
+      "name": "MobileCLIP text encoder of YOLOE (names people use matched to the detector's labels)",
+      "group": "core",
+      "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/mobileclip_blt.ts",
+      "sha256": "a67804d1b0f07b8b9a20c1761ec0847f34660f5fa338ec70e8f3fce68ed95e54",
+      "size": 599764649,
+      "dest": "yolo/mobileclip_blt.ts"
+    },
+    {
+      "name": "Piper speech synthesis binary 2023.11.14-2 (aarch64)",
+      "group": "core",
+      "arch": "aarch64",
+      "url": "https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_aarch64.tar.gz",
+      "sha256": "fea0fd2d87c54dbc7078d0f878289f404bd4d6eea6e7444a77835d1537ab88eb",
+      "size": 26004717,
+      "dest": "piper/bin",
+      "unpack": {
+        "format": "tar.gz",
+        "strip_components": 1,
+        "provides": "piper"
+      }
+    },
+    {
+      "name": "Piper speech synthesis binary 2023.11.14-2 (x86_64)",
+      "group": "core",
+      "arch": "x86_64",
+      "url": "https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz",
+      "sha256": "a50cb45f355b7af1f6d758c1b360717877ba0a398cc8cbe6d2a7a3a26e225992",
+      "size": 26460462,
+      "dest": "piper/bin",
+      "unpack": {
+        "format": "tar.gz",
+        "strip_components": 1,
+        "provides": "piper"
+      }
+    },
+    {
+      "name": "Piper voice en_US-ryan-medium (the robot)",
+      "group": "core",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/medium/en_US-ryan-medium.onnx",
+      "sha256": "abf4c274862564ed647ba0d2c47f8ee7c9b717d27bdad9219100eb310db4047a",
+      "size": 63201294,
+      "dest": "piper/en_US-ryan-medium.onnx"
+    },
+    {
+      "name": "Piper voice en_US-ryan-medium, configuration",
+      "group": "core",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/medium/en_US-ryan-medium.onnx.json",
+      "sha256": "44034c056cb15681b2ad494307c7f3f2e4499d1253c700c711fa0a4607ffe78d",
+      "size": 4883,
+      "dest": "piper/en_US-ryan-medium.onnx.json"
+    },
+    {
+      "name": "Piper voice en_US-amy-medium (the simulated person of the replays)",
+      "group": "core",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/amy/medium/en_US-amy-medium.onnx",
+      "sha256": "b3a6e47b57b8c7fbe6a0ce2518161a50f59a9cdd8a50835c02cb02bdd6206c18",
+      "size": 63201294,
+      "dest": "piper/en_US-amy-medium.onnx"
+    },
+    {
+      "name": "Piper voice en_US-amy-medium, configuration",
+      "group": "core",
+      "url": "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/amy/medium/en_US-amy-medium.onnx.json",
+      "sha256": "95a23eb4d42909d38df73bb9ac7f45f597dbfcde2d1bf9526fdeaf5466977d77",
+      "size": 4882,
+      "dest": "piper/en_US-amy-medium.onnx.json"
+    },
+    {
+      "name": "faster-whisper small.en (CTranslate2), configuration",
+      "group": "core",
+      "url": "https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json",
+      "sha256": "666a9605530ac1f61fa8177f3702b4dacec9966749e42610839fcc32661d5fae",
+      "size": 2657,
+      "dest": "whisper/small.en/config.json"
+    },
+    {
+      "name": "faster-whisper small.en (CTranslate2), weights",
+      "group": "core",
+      "url": "https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/model.bin",
+      "sha256": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a",
+      "size": 483545366,
+      "dest": "whisper/small.en/model.bin"
+    },
+    {
+      "name": "faster-whisper small.en (CTranslate2), tokenizer",
+      "group": "core",
+      "url": "https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json",
+      "sha256": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df",
+      "size": 2128466,
+      "dest": "whisper/small.en/tokenizer.json"
+    },
+    {
+      "name": "faster-whisper small.en (CTranslate2), vocabulary",
+      "group": "core",
+      "url": "https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt",
+      "sha256": "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf",
+      "size": 422309,
+      "dest": "whisper/small.en/vocabulary.txt"
+    },
+    {
+      "name": "openWakeWord v0.5.1 feature model: melspectrogram (the stop word's input)",
+      "group": "core",
+      "url": "https://github.com/dscripka/openWakeWord/releases/download/v0.5.1/melspectrogram.onnx",
+      "sha256": "ba2b0e0f8b7b875369a2c89cb13360ff53bac436f2895cced9f479fa65eb176f",
+      "size": 1087958,
+      "dest": "openwakeword/melspectrogram.onnx"
+    },
+    {
+      "name": "openWakeWord v0.5.1 feature model: Google's speech embedding (the stop word's input)",
+      "group": "core",
+      "url": "https://github.com/dscripka/openWakeWord/releases/download/v0.5.1/embedding_model.onnx",
+      "sha256": "70d164290c1d095d1d4ee149bc5e00543250a7316b59f31d056cff7bd3075c1f",
+      "size": 1326578,
+      "dest": "openwakeword/embedding_model.onnx"
+    }
+  ]
+}

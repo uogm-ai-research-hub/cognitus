@@ -1,0 +1,30 @@
+# The robot screen: the COGNITUS Console in a kiosk (scripts/kiosk.sh: cog drawing on the display directly, touch
+# and keyboard through libinput) in a login session of @USER@ on seat0, tty7.  Installed into /etc/systemd/system/
+# by scripts/install.sh, which replaces @REPO@ and @USER@; enabled at boot instead of the desktop.  It and the
+# desktop (gdm) exclude each other: starting one stops the other (scripts/screen.sh switches).
+[Unit]
+Description=COGNITUS Console on the robot screen (kiosk)
+After=systemd-user-sessions.service network-online.target
+Conflicts=gdm.service
+
+[Service]
+User=@USER@
+PAMName=login
+TTYPath=/dev/tty7
+TTYReset=yes
+TTYVHangup=yes
+TTYVTDisallocate=yes
+StandardInput=tty-fail
+StandardOutput=journal
+StandardError=journal
+UtmpIdentifier=tty7
+UtmpMode=user
+# the NVIDIA display driver (DRM/KMS) is otherwise loaded only by the desktop's X server
+ExecStartPre=+/usr/sbin/modprobe nvidia-drm
+ExecStartPre=+/usr/bin/chvt 7
+ExecStart=@REPO@/scripts/kiosk.sh
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=graphical.target

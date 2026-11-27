@@ -1,0 +1,57 @@
+# COGNITUS services.
+#
+# PC simulation (x86, CPU only):
+#   make models                 # weights into ./models, LLM into the ollama volume
+#   make sim SCENE=kitchen_0010 # replay a recorded scene, session saved to ./sessions
+#
+# The LIMO Pro runs natively (no Docker): ./scripts/install.sh, see docs/DEPLOYMENT.md.
+#
+# Everything uses the host network: the brain reaches Ollama on localhost:11434 and a browser the Console on :8080.
+# ROS stays on this machine (deploy/fastdds.xml: UDP on 127.0.0.1 only; ROS_LOCALHOST_ONLY=1 for the command line),
+# so a simulation never cross-talks with a robot on the same network.
+
+x-cognitus: &cognitus
+  network_mode: host
+  ipc: host
+  environment:
+    - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}
+    - ROS_LOCALHOST_ONLY=1
+    - LLM_URL=http://localhost:11434
+    - LLM_MODEL=${LLM_MODEL:-qwen3:1.7b}
+  volumes:
+    - ./models:/models
+    - ./data:/workspace/data
+    - ./sessions:/workspace/sessions
+
+services:
+  # ---------------------------------------------------------------- PC / sim
+  ollama:
+    image: ollama/ollama:0.35.1
+    profiles: [sim]
+    network_mode: host
+    environment:
+      - OLLAMA_MAX_LOADED_MODELS=1
+      - OLLAMA_NUM_PARALLEL=1
+      - OLLAMA_KEEP_ALIVE=24h
+      - OLLAMA_FLASH_ATTENTION=1
+      - OLLAMA_KV_CACHE_TYPE=q8_0
+    volumes:
+      - ollama:/root/.ollama
+
+  cognitus:
+    <<: *cognitus
+    profiles: [sim]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: cognitus:humble-cpu
+    environment:
+      - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}
+      - ROS_LOCALHOST_ONLY=1
+      - LLM_URL=http://localhost:11434
+      - LLM_MODEL=${LLM_MODEL:-qwen3:1.7b}
+      - FASTRTPS_DEFAULT_PROFILES_FILE=/etc/cognitus/fastdds.xml   # camera frames through shared memory
+    depends_on: [ollama]
+
+volumes:
+  ollama:

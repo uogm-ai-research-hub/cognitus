@@ -1,0 +1,3 @@
+{"t":1.9,"duration":2.2,"kind":"greeting","text":"Hello, I am COGNITUS. I can see a travel mug and a cereal box on the counter.","refs":["travel mug#1","cereal box#1"],"question":"","latency_s":0.9,"t_request":0.8,"model":"qwen2.5:1.5b","wav":""}
+{"t":7.6,"duration":2.6,"kind":"answer","text":"The bowl is on the countertop, about 1.5 metres away, to my right.","refs":["bowl#1","countertop#1"],"question":"where is the bowl?","latency_s":0.7,"t_request":6.9,"model":"qwen2.5:1.5b","wav":""}
+{"t":12.9,"duration":2.4,"kind":"answer","text":"I could not find a kettle in my last 14 views.","refs":[],"question":"is there a kettle?","latency_s":0.2,"t_request":12.7,"model":"qwen2.5:1.5b","wav":""}

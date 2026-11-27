@@ -1,0 +1,336 @@
+# Nav2 for COGNITUS: the parameters every drive shares.  cognitus_motion.navigation merges the drive's own file
+# (differential.yaml, ackermann.yaml) over this one and writes the robot's values from its profile into the keys
+# marked "profile" (outline, speeds, turning radius, the depth camera's view); the result is written to
+# <data_dir>/cognitus/nav2_<drive>.yaml when navigation starts.  Values are those of Nav2 Humble 1.1.
+bt_navigator:
+  ros__parameters:
+    global_frame: map
+    robot_base_frame: base_link
+    odom_topic: /odometry/filtered
+    bt_loop_duration: 10
+    default_server_timeout: 20
+    default_nav_to_pose_bt_xml: ""        # profile: the drive's behaviour tree
+    # every BT node library of Nav2 Humble: the navigator also loads its default NavigateThroughPoses tree
+    plugin_lib_names:
+      - nav2_compute_path_to_pose_action_bt_node
+      - nav2_compute_path_through_poses_action_bt_node
+      - nav2_smooth_path_action_bt_node
+      - nav2_follow_path_action_bt_node
+      - nav2_assisted_teleop_action_bt_node
+      - nav2_truncate_path_local_action_bt_node
+      - nav2_initial_pose_received_condition_bt_node
+      - nav2_reinitialize_global_localization_service_bt_node
+      - nav2_is_battery_low_condition_bt_node
+      - nav2_is_battery_charging_condition_bt_node
+      - nav2_navigate_through_poses_action_bt_node
+      - nav2_remove_passed_goals_action_bt_node
+      - nav2_planner_selector_bt_node
+      - nav2_controller_selector_bt_node
+      - nav2_goal_checker_selector_bt_node
+      - nav2_path_longer_on_approach_bt_node
+      - nav2_assisted_teleop_cancel_bt_node
+      - nav2_spin_action_bt_node
+      - nav2_wait_action_bt_node
+      - nav2_back_up_action_bt_node
+      - nav2_drive_on_heading_bt_node
+      - nav2_clear_costmap_service_bt_node
+      - nav2_is_stuck_condition_bt_node
+      - nav2_goal_reached_condition_bt_node
+      - nav2_goal_updated_condition_bt_node
+      - nav2_globally_updated_goal_condition_bt_node
+      - nav2_is_path_valid_condition_bt_node
+      - nav2_rate_controller_bt_node
+      - nav2_distance_controller_bt_node
+      - nav2_speed_controller_bt_node
+      - nav2_truncate_path_action_bt_node
+      - nav2_goal_updater_node_bt_node
+      - nav2_recovery_node_bt_node
+      - nav2_pipeline_sequence_bt_node
+      - nav2_round_robin_node_bt_node
+      - nav2_transform_available_condition_bt_node
+      - nav2_time_expired_condition_bt_node
+      - nav2_path_expiring_timer_condition
+      - nav2_distance_traveled_condition_bt_node
+      - nav2_single_trigger_bt_node
+      - nav2_goal_updated_controller_bt_node
+      - nav2_navigate_to_pose_action_bt_node
+      - nav2_controller_cancel_bt_node
+      - nav2_wait_cancel_bt_node
+      - nav2_spin_cancel_bt_node
+      - nav2_back_up_cancel_bt_node
+      - nav2_drive_on_heading_cancel_bt_node
+
+controller_server:
+  ros__parameters:
+    controller_frequency: 10.0
+    min_x_velocity_threshold: 0.001
+    min_y_velocity_threshold: 0.5
+    min_theta_velocity_threshold: 0.001
+    failure_tolerance: 0.3
+    odom_topic: /odometry/filtered
+    progress_checker_plugin: "progress_checker"
+    goal_checker_plugins: ["goal_checker"]
+    controller_plugins: ["FollowPath"]
+    progress_checker:                             # a turn on the spot is progress too (slow runs turn for long)
+      plugin: "nav2_controller::PoseProgressChecker"
+      required_movement_radius: 0.05
+      required_movement_angle: 0.2
+      movement_time_allowance: 15.0
+    goal_checker:
+      plugin: "nav2_controller::SimpleGoalChecker"
+      xy_goal_tolerance: 0.08
+      yaw_goal_tolerance: 0.15
+      stateful: true
+    # Regulated Pure Pursuit: cheap on the CPU that also runs perception, and the controller of choice for paths a
+    # planner made kinematically feasible (the drive's file sets rotating in place or reversing)
+    FollowPath:
+      plugin: "nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController"
+      desired_linear_vel: 0.2                     # profile
+      lookahead_dist: 0.4
+      min_lookahead_dist: 0.25
+      max_lookahead_dist: 0.8
+      lookahead_time: 1.5
+      rotate_to_heading_angular_vel: 0.5          # profile
+      transform_tolerance: 0.2
+      use_velocity_scaled_lookahead_dist: true
+      min_approach_linear_velocity: 0.03
+      approach_velocity_scaling_dist: 0.4
+      use_collision_detection: true
+      max_allowed_time_to_collision_up_to_carrot: 1.5
+      use_regulated_linear_velocity_scaling: true
+      use_cost_regulated_linear_velocity_scaling: true
+      regulated_linear_scaling_min_radius: 0.6
+      regulated_linear_scaling_min_speed: 0.05
+      rotate_to_heading_min_angle: 0.6
+      max_angular_accel: 1.5
+      max_robot_pose_search_dist: 10.0
+      use_interpolation: true
+      cost_scaling_dist: 0.4
+      cost_scaling_gain: 1.0
+      inflation_cost_scaling_factor: 4.0         # profile: the inflation layer's
+
+# what the robot sees around it now: the lidar on its plane, the depth camera's 3D view and the edges of drops, with
+# space no sensor has seen kept unknown
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      update_frequency: 5.0
+      publish_frequency: 2.0
+      global_frame: odom
+      robot_base_frame: base_link
+      rolling_window: true
+      width: 3
+      height: 3
+      resolution: 0.03
+      footprint: "[]"                             # profile
+      footprint_padding: 0.0
+      track_unknown_space: true
+      plugins: ["obstacle_layer", "voxel_layer", "inflation_layer"]
+      obstacle_layer:
+        plugin: "nav2_costmap_2d::ObstacleLayer"
+        enabled: true
+        footprint_clearing_enabled: true
+        observation_sources: scan
+        scan:
+          topic: /scan_filtered
+          data_type: "LaserScan"
+          marking: true
+          clearing: true
+          obstacle_max_range: 3.0
+          raytrace_max_range: 3.5
+          max_obstacle_height: 2.0
+          min_obstacle_height: 0.0
+          inf_is_valid: false
+      voxel_layer:
+        plugin: "spatio_temporal_voxel_layer/SpatioTemporalVoxelLayer"
+        enabled: true
+        voxel_decay: 15.0                         # s a voxel outlives its last sighting
+        decay_model: 0
+        voxel_size: 0.05
+        track_unknown_space: true
+        mark_threshold: 0
+        update_footprint_enabled: true
+        combination_method: 1
+        publish_voxel_map: false
+        transform_tolerance: 0.2
+        mapping_mode: false
+        observation_sources: depth drops
+        depth:
+          data_type: PointCloud2
+          topic: /cognitus/depth/points
+          marking: true
+          clearing: true
+          min_obstacle_height: 0.04               # the floor's noise
+          max_obstacle_height: 0.4                # profile: the robot's height with a margin
+          expected_update_rate: 0.0
+          observation_persistence: 0.0
+          inf_is_valid: false
+          filter: "voxel"                         # STVL on ROS 2: "voxel", "passthrough" or "none"
+          voxel_min_points: 0                     # profile: points a voxel needs (navigation.voxel_min_points)
+          clear_after_reading: true
+          model_type: 0                           # a depth camera's frustum clears what it sees free ...
+          decay_acceleration: 5.0                 # ... a few seconds after it was last seen there (1/s^2)
+          horizontal_fov_angle: 1.18              # profile: the camera's view
+          vertical_fov_angle: 0.79                # profile
+          min_z: 0.35                             # profile: its range
+          max_z: 2.5                              # profile
+        drops:
+          data_type: PointCloud2
+          topic: /cognitus/drop/points
+          marking: true
+          clearing: false
+          min_obstacle_height: 0.0
+          max_obstacle_height: 0.2
+          expected_update_rate: 0.0
+          observation_persistence: 0.0
+          inf_is_valid: false
+          filter: "passthrough"
+          clear_after_reading: true
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        cost_scaling_factor: 4.0                  # profile: from the outline (navigation.inflation)
+        inflation_radius: 0.35                    # profile
+      # the edges of drops seen during the run, remembered in the map by the drop detector: a costmap filter is kept
+      # through every costmap clearing of a recovery and does not decay with the voxels
+      filters: ["drop_keepout"]
+      drop_keepout:
+        plugin: "nav2_costmap_2d::KeepoutFilter"
+        enabled: true
+        filter_info_topic: /cognitus/drop/filter_info
+        transform_tolerance: 0.2
+
+# the place: the map RTAB-Map builds, and what the sensors see on it now
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      update_frequency: 1.0
+      publish_frequency: 1.0
+      global_frame: map
+      robot_base_frame: base_link
+      resolution: 0.05
+      footprint: "[]"                             # profile
+      track_unknown_space: true
+      plugins: ["static_layer", "obstacle_layer", "voxel_layer", "inflation_layer"]
+      static_layer:
+        plugin: "nav2_costmap_2d::StaticLayer"
+        map_subscribe_transient_local: true
+      obstacle_layer:
+        plugin: "nav2_costmap_2d::ObstacleLayer"
+        enabled: true
+        observation_sources: scan
+        scan:
+          topic: /scan_filtered
+          data_type: "LaserScan"
+          marking: true
+          clearing: true
+          obstacle_max_range: 3.0
+          raytrace_max_range: 3.5
+          max_obstacle_height: 2.0
+          min_obstacle_height: 0.0
+          inf_is_valid: false
+      voxel_layer:
+        plugin: "spatio_temporal_voxel_layer/SpatioTemporalVoxelLayer"
+        enabled: true
+        voxel_decay: 15.0
+        decay_model: 0
+        voxel_size: 0.05
+        track_unknown_space: true
+        mark_threshold: 0
+        update_footprint_enabled: true
+        combination_method: 1
+        publish_voxel_map: false
+        transform_tolerance: 0.2
+        mapping_mode: false
+        observation_sources: depth drops
+        depth:
+          data_type: PointCloud2
+          topic: /cognitus/depth/points
+          marking: true
+          clearing: true
+          min_obstacle_height: 0.04
+          max_obstacle_height: 0.4                # profile
+          expected_update_rate: 0.0
+          observation_persistence: 0.0
+          inf_is_valid: false
+          filter: "voxel"
+          voxel_min_points: 0                     # profile
+          clear_after_reading: true
+          model_type: 0
+          decay_acceleration: 5.0
+          horizontal_fov_angle: 1.18              # profile
+          vertical_fov_angle: 0.79                # profile
+          min_z: 0.35                             # profile
+          max_z: 2.5                              # profile
+        drops:
+          data_type: PointCloud2
+          topic: /cognitus/drop/points
+          marking: true
+          clearing: false
+          min_obstacle_height: 0.0
+          max_obstacle_height: 0.2
+          expected_update_rate: 0.0
+          observation_persistence: 0.0
+          inf_is_valid: false
+          filter: "passthrough"
+          clear_after_reading: true
+      inflation_layer:
+        plugin: "nav2_costmap_2d::InflationLayer"
+        cost_scaling_factor: 4.0                  # profile: from the outline (navigation.inflation)
+        inflation_radius: 0.35                    # profile
+      filters: ["drop_keepout"]
+      drop_keepout:
+        plugin: "nav2_costmap_2d::KeepoutFilter"
+        enabled: true
+        filter_info_topic: /cognitus/drop/filter_info
+        transform_tolerance: 0.2
+      always_send_full_costmap: true
+
+planner_server:
+  ros__parameters:
+    expected_planner_frequency: 1.0
+    planner_plugins: ["GridBased"]
+    # GridBased: the drive's file
+
+# turning, backing up, driving on a heading and waiting, checked against the local costmap (unknown space counts as
+# an obstacle: the robot never backs into what it has not seen)
+behavior_server:
+  ros__parameters:
+    costmap_topic: local_costmap/costmap_raw
+    footprint_topic: local_costmap/published_footprint
+    cycle_frequency: 10.0
+    behavior_plugins: ["spin", "backup", "drive_on_heading", "wait"]
+    spin:
+      plugin: "nav2_behaviors/Spin"
+    backup:
+      plugin: "nav2_behaviors/BackUp"
+    drive_on_heading:
+      plugin: "nav2_behaviors/DriveOnHeading"
+    wait:
+      plugin: "nav2_behaviors/Wait"
+    global_frame: odom
+    robot_base_frame: base_link
+    transform_tolerance: 0.2
+    simulate_ahead_time: 2.0
+    max_rotational_vel: 0.5                       # profile
+    min_rotational_vel: 0.15
+    rotational_acc_lim: 1.5
+
+velocity_smoother:
+  ros__parameters:
+    smoothing_frequency: 20.0
+    scale_velocities: false
+    feedback: "OPEN_LOOP"
+    max_velocity: [0.2, 0.0, 0.5]                 # profile
+    min_velocity: [-0.1, 0.0, -0.5]               # profile
+    max_accel: [0.4, 0.0, 1.2]
+    max_decel: [-0.5, 0.0, -1.5]
+    odom_topic: /odometry/filtered
+    odom_duration: 0.1
+    deadband_velocity: [0.0, 0.0, 0.0]
+    velocity_timeout: 1.0
+
+lifecycle_manager_navigation:
+  ros__parameters:
+    autostart: true
+    bond_timeout: 4.0
+    node_names: ["controller_server", "planner_server", "behavior_server", "bt_navigator", "velocity_smoother"]

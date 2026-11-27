@@ -1,0 +1,18 @@
+# COGNITUS Console server on the live stack (http://localhost:8080; the robot screen shows it in the kiosk, the system
+# unit cognitus-kiosk running scripts/kiosk.sh, deploy/systemd/cognitus-kiosk.service).  Installed into
+# ~/.config/systemd/user/ by scripts/install.sh, which replaces @REPO@ with the repository path.
+[Unit]
+Description=COGNITUS Console server
+After=cognitus-stack.service
+
+[Service]
+Type=simple
+ExecStart=@REPO@/scripts/run_stack.sh console
+WorkingDirectory=@REPO@
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=15
+
+[Install]
+WantedBy=default.target

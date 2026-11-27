@@ -1,0 +1,57 @@
+# RTAB-Map for COGNITUS: the map and localisation layer. One database holds every map the
+# robot has made; each start of the motion stack begins a new map, which RTAB-Map joins to an older one as soon as it
+# recognises a place (appearance-based loop closure on the camera, refined with the lidar), and the place manager
+# (place_node.py) turns its maps into places. cognitus_motion.mapping adapts the keys marked "profile" to the robot's
+# sensors (a lidar, a depth camera or both) and writes the database path; the result is written to
+# <data_dir>/cognitus/rtabmap.yaml when the motion stack starts. Values are those of RTAB-Map 0.23 (ROS 2 Humble).
+rgbd_sync:
+  ros__parameters:
+    approx_sync: false                # the registered colour image, depth and camera info share one stamp
+    topic_queue_size: 5
+    sync_queue_size: 5
+
+rtabmap:
+  ros__parameters:
+    frame_id: base_link
+    odom_frame_id: odom               # odometry from TF (the EKF): as a topic it could not be paired with camera
+                                      # images that arrive late (measured 2026-10-08)
+    map_frame_id: map
+    publish_tf: true                  # map -> odom
+    wait_for_transform: 0.3
+    latch: true                       # the map stays available to a node that starts later (Nav2, the explorer)
+    subscribe_depth: false
+    subscribe_rgb: false
+    subscribe_rgbd: true              # profile: a depth camera
+    subscribe_scan: true              # profile: a lidar
+    approx_sync: true                 # the lidar scan and the camera pair
+    topic_queue_size: 10
+    sync_queue_size: 10
+    database_path: ""                 # profile: <data_dir>/cognitus/rtabmap.db
+    # RTAB-Map's own parameters (strings, as RTAB-Map declares them)
+    Mem/IncrementalMemory: "true"     # always mapping: a known place is joined, a new one added
+    Mem/InitWMWithAllNodes: "true"    # every place it knows can be recognised from the first view
+    Mem/BinDataKept: "false"          # no pictures in the database (by design): features and scans only
+    Mem/ReduceGraph: "true"           # a revisit merges into the nodes already there: the database grows with the
+                                      # area seen, not with the distance driven
+    Rtabmap/DetectionRate: "1"        # Hz
+    Rtabmap/TimeThr: "700"            # ms: older nodes leave working memory so that an update stays within this
+                                      # (0.70 s at 100 nodes without it, measured)
+    RGBD/LinearUpdate: "0.1"          # m and rad the robot moves before a new node
+    RGBD/AngularUpdate: "0.1"
+    RGBD/ProximityBySpace: "true"
+    RGBD/NeighborLinkRefining: "true" # profile: with a lidar, consecutive nodes are refined by matching its scans
+    Reg/Force3DoF: "true"             # a ground robot: x, y and heading
+    Reg/Strategy: "1"                 # profile: 1 lidar scans (ICP), 0 the camera's features
+    Grid/Sensor: "0"                  # profile: 0 the lidar's 2D grid, 1 the depth camera's
+    Grid/CellSize: "0.05"             # m, as the costmaps' global resolution
+    Grid/RangeMax: "5.0"              # m
+    Grid/MaxObstacleHeight: "0.35"    # profile: the robot's height with a margin (a depth-camera grid)
+    Grid/FootprintLength: "0.36"      # profile: the robot's outline (length, width, height around base_link):
+    Grid/FootprintWidth: "0.25"       # nothing measured inside it is an obstacle
+    Grid/FootprintHeight: "0.30"
+    GridGlobal/FootprintRadius: "0.125"   # profile: the outline's inscribed radius, freed round every pose driven
+    Grid/RayTracing: "true"           # a depth camera's grid: space its rays crossed is free (a lidar's 2D scan is
+                                      # always ray-traced into free space)
+    Icp/VoxelSize: "0.05"
+    Icp/MaxCorrespondenceDistance: "0.1"
+    Kp/MaxFeatures: "400"             # visual words per node: recognition against database size

@@ -1,0 +1,69 @@
+# ROS2 build artifacts
+build/
+install/
+install.previous/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+*.egg
+
+# ROS bags
+*.bag
+*.db3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.temp
+
+# Local tooling and large artefacts
+.venv/
+/venv/
+/vendor_ws/
+# the ORBBEC camera SDK writes its log into the working directory
+/Log/
+/ultralytics_cfg/
+/data/
+sessions/
+# model files are fetched by scripts/download_models.sh and the detector's TensorRT engine is built on the robot;
+# the manifest is tracked
+/models/*
+!/models/manifest.json
+# the robot's own wake-word classifiers (openWakeWord's feature models are fetched by the manifest into
+# models/openwakeword/)
+!/models/wakeword/
+media/demos/
+media/drafts/
+media/previews/
+media/voice_samples/
+media/*.mp4
+media/brand/ugm/
+media/brand/*.zip
+
+# Local notes and working records, never committed
+/private/
+*.local.md
+
+# Robot install: srm-v3 parity runs, installer log
+/parity/
+/install.log
+
+# Outputs of the papers' reproduction scripts
+/papers/*/out/

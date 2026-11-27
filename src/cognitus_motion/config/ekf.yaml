@@ -1,0 +1,22 @@
+# robot_localization: the base's wheel odometry (forward and sideways speed) and the IMU's yaw rate fused into
+# odom -> base_link (the base driver publishes no transform of its own: pub_odom_tf false).  The yaw rate comes from
+# the gyro alone: wheels slip when a base turns (a skid-steered one scrubs its wheels sideways), and on the LIMO in
+# four-wheel mode the wheels reported half the turn the gyro measured at 0.15 rad/s (2026-10-09); the motion layer's
+# contract has every robot give an IMU on /imu.
+ekf_filter_node:
+  ros__parameters:
+    frequency: 30.0
+    two_d_mode: true
+    publish_tf: true
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: base_link
+    world_frame: odom
+    odom0: /odom
+    # x y z, roll pitch yaw, vx vy vz, vroll vpitch vyaw, ax ay az
+    odom0_config: [false, false, false, false, false, false, true, true, false, false, false, false,
+                   false, false, false]
+    imu0: /imu
+    imu0_config: [false, false, false, false, false, false, false, false, false, false, false, true,
+                  false, false, false]
+    imu0_remove_gravitational_acceleration: true

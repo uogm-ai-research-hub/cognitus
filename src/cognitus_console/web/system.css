@@ -1,0 +1,105 @@
+/* COGNITUS Console: the System view of the robot screen (system.js): the hardware discovery report.  Tokens of
+   styles.css; values in JetBrains Mono, labels in Inter upper-case MUTED; findings that need attention in AMBER. */
+
+#system { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.sy { position: absolute; inset: 0; display: flex; flex-direction: column; }
+
+.sy-head { position: relative; flex: 0 0 52px; display: flex; align-items: center; gap: 14px; padding: 0 14px;
+           border-bottom: 1px solid var(--line); white-space: nowrap; }
+.sy-head .panel-title { position: static; font-size: 12px; }
+.sy-robot { font: 600 16px/1 var(--sans); color: var(--text); overflow: hidden; text-overflow: ellipsis; }
+.sy-chip { padding: 6px 10px; border-radius: 8px; background: var(--cyan); color: var(--ink-cyan);
+           font: 500 12px/1 var(--mono); letter-spacing: 0.02em; }
+.sy-chip.is-amber { background: var(--amber); color: var(--ink-amber); }
+.sy-chip[hidden] { display: none; }
+.sy-time { margin-left: auto; font-size: 12px; color: var(--muted); }
+/* the switch to the desktop: a plain touch target (44 px high) at the end of the head */
+.sy-desktop { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 10px;
+              background: transparent; color: var(--text); font: 600 13px/1 var(--sans); cursor: pointer; }
+.sy-desktop:disabled { color: var(--muted); cursor: default; }
+.sy-desktop[hidden] { display: none; }
+/* Forget everything: the same touch target; red while it waits for the confirming second tap */
+.sy-forget { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 10px;
+             background: transparent; color: var(--text); font: 600 13px/1 var(--sans); cursor: pointer; }
+.sy-forget.is-armed { background: var(--red); border-color: var(--red); color: #ffffff; }
+.sy-forget:disabled { color: var(--muted); cursor: default; }
+.sy-forget[hidden] { display: none; }
+
+/* a refused command (system.js: the server's answer), as the Scenes view shows one */
+.sy-notice { flex: 0 0 auto; margin: 10px 12px 0; padding: 10px 14px; border-radius: 9px; background: var(--chip-hot);
+             border: 1px solid var(--amber); color: var(--amber); font: 500 13px/1.3 var(--sans); }
+.sy-notice[hidden] { display: none; }
+
+.sy-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: max-content;
+  gap: 10px;
+  touch-action: pan-y;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.sy-empty { grid-column: 1 / -1; padding: 48px 0; text-align: center; font: italic 400 16px/1.4 var(--sans);
+            color: var(--muted); }
+
+.sy-tile { min-width: 0; padding: 10px 12px 12px; border: 1px solid var(--line); border-radius: 10px;
+           background: var(--bg); }
+.sy-tile--wide { grid-column: span 2; }
+.sy-tile--full { grid-column: 1 / -1; }
+.sy-tile__title { margin-bottom: 8px; font: 600 11px/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase;
+                  color: var(--muted); }
+
+.sy-rows { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; row-gap: 5px; }
+.sy-row { display: contents; }
+.sy-row__label { font: 500 11px/18px var(--sans); color: var(--muted); text-transform: uppercase;
+                 letter-spacing: 0.04em; white-space: nowrap; }
+.sy-row__value { margin: 0; font: 500 13px/18px var(--mono); color: var(--text); overflow-wrap: anywhere; }
+.sy-row__value.is-cyan { color: var(--cyan); }
+.sy-row__value.is-amber { color: var(--amber); }
+.sy-row__value.is-muted { color: var(--muted); }
+.sy-row__value.is-missing { color: var(--grey); }
+
+.sy-cap { display: flex; align-items: baseline; gap: 12px; padding: 3px 0; }
+.sy-cap__id { flex: 0 0 72px; font: 500 11px/18px var(--mono); color: var(--cyan); text-transform: uppercase;
+              letter-spacing: 0.04em; }
+.sy-cap__label { min-width: 0; font: 400 13px/18px var(--sans); color: var(--text); }
+
+.sy-notes { border-color: var(--line); }
+.sy-note { position: relative; padding: 3px 0 3px 16px; font: 400 13px/18px var(--sans); color: var(--amber); }
+.sy-note::before { content: ""; position: absolute; left: 2px; top: 9px; width: 6px; height: 6px; border-radius: 50%;
+                   background: var(--amber); }
+.sy-note.is-clear { color: var(--muted); padding-left: 0; }
+.sy-note.is-clear::before { display: none; }
+
+/* the camera mount's controls: Measure from the floor, steppers for a mount set by hand (44 px touch targets) */
+.sy-mount { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.sy-mount__btn { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px;
+                 background: transparent; color: var(--text); font: 600 13px/1 var(--sans); cursor: pointer; }
+.sy-mount__btn:disabled { color: var(--muted); cursor: default; }
+.sy-step { display: flex; align-items: center; gap: 6px; }
+.sy-step__label { font: 500 11px/1 var(--sans); color: var(--muted); text-transform: uppercase;
+                  letter-spacing: 0.04em; }
+.sy-step__btn { min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: 10px;
+                background: transparent; color: var(--text); font: 600 18px/1 var(--sans); cursor: pointer; }
+.sy-step__value { min-width: 64px; text-align: center; font: 500 13px/1 var(--mono); color: var(--text); }
+
+/* the language model: where the robot thinks (two chips), and the cloud's key from a browser on the network */
+.sy-llm__modes { display: flex; gap: 8px; margin-top: 10px; }
+.sy-llm__mode { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px;
+                background: transparent; color: var(--text); font: 600 13px/1 var(--sans); cursor: pointer; }
+.sy-llm__mode.is-on { border-color: var(--cyan); color: var(--cyan); }
+.sy-llm__mode:disabled { cursor: default; }
+.sy-llm__mode:disabled:not(.is-on) { color: var(--muted); }
+.sy-llm__key { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.sy-llm__input { flex: 1 1 220px; min-height: 44px; padding: 0 12px; border: 1px solid var(--line);
+                 border-radius: 10px; background: transparent; color: var(--text); font: 500 13px/1 var(--mono); }
+.sy-llm__save { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px;
+                background: transparent; color: var(--text); font: 600 13px/1 var(--sans); cursor: pointer; }
+.sy-llm__save:disabled { color: var(--muted); cursor: default; }
+.sy-llm__hint { flex-basis: 100%; font: 500 12px/1.4 var(--sans); color: var(--muted); }
+.sy-row__value.is-amber { color: var(--amber); }

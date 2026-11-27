@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use COGNITUS, please cite it as below, and cite the paper behind the module you use (papers/README.md)."
+title: "COGNITUS: a modular cognitive platform for robots and autonomous systems on the edge"
+type: software
+authors:
+  - family-names: Arslan
+    given-names: Erhan
+    affiliation: University of Greater Manchester
+  - family-names: Islam
+    given-names: Naveed
+    affiliation: University of Greater Manchester
+repository-code: "https://github.com/uogm-ai-research-hub/cognitus"
+license: MIT
+keywords:
+  - robotics
+  - spatial relations
+  - RGB-D perception
+  - embodied question answering
+  - ROS 2

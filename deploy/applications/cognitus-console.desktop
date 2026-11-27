@@ -1,0 +1,10 @@
+[Desktop Entry]
+# Back from the desktop to the COGNITUS Console kiosk (closes the desktop).  Installed into
+# ~/.local/share/applications/ by scripts/install.sh, which replaces @REPO@.
+Type=Application
+Name=COGNITUS Console
+Comment=Close the desktop and show the COGNITUS Console on the robot screen
+Exec=@REPO@/scripts/screen.sh console
+Icon=video-display
+Terminal=false
+Categories=Utility;

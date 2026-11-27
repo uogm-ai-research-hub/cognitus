@@ -1,0 +1,8 @@
+# Search the last seconds of perception for objects by name (open vocabulary).
+string[] queries
+---
+FoundObject[] found           # one per query that was found, newest view first
+FoundObject[] similar         # other objects detected in the newest searched view
+MatchedName[] matched         # per query: the detector labels its name means
+uint32 frames_searched
+float32 elapsed_s

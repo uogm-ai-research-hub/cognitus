@@ -1,0 +1,18 @@
+# Python dependencies of the COGNITUS nodes (x86 CPU image), pinned to the
+# versions the simulation runs were made with.  PyTorch comes from the CPU
+# wheel index (see Dockerfile).
+torch==2.4.1+cpu
+torchvision==0.19.1+cpu
+ultralytics==8.4.173
+numba==0.60.0
+clip @ git+https://github.com/ultralytics/CLIP.git@a13192f8cb767260d7dfd98c843b0716593169e7
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+scipy==1.15.3
+PyYAML==6.0.3
+requests==2.34.2
+faster-whisper==1.2.1
+sounddevice==0.5.6
+remotezip==0.12.6
+aiohttp==3.10.11
+google-genai==2.29.0

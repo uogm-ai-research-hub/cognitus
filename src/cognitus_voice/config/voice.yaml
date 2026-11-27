@@ -1,0 +1,35 @@
+# Offline speech.  Model files come from scripts/download_models.sh; the paths below are the containers' /models
+# mount, and the launch files set them from their models_dir argument (the native robot install passes its own).
+# Sound devices: on the robot the default device is PulseAudio, and scripts/run_stack.sh points it at the screen's
+# speakers (HDMI) and the USB microphone through PulseAudio's WebRTC echo canceller (PULSE_SINK / PULSE_SOURCE;
+# COGNITUS_AUDIO_SINK / COGNITUS_AUDIO_SOURCE choose other devices), so the empty device names below are the right
+# ones there.
+tts:
+  ros__parameters:
+    voice_model: /models/piper/en_US-ryan-medium.onnx
+    effect: subtle               # none | subtle | classic
+    output: speaker              # speaker on the robot; none in simulation
+    save_dir: ""
+    output_device: ""            # sounddevice name or index; empty = system default (PulseAudio, see above)
+
+stt:
+  ros__parameters:
+    model: /models/whisper/small.en  # faster-whisper's CTranslate2 model folder (cognitus_voice/recognizers.py)
+    device: auto                 # auto = the GPU when CTranslate2 was built with CUDA (the robot's), else the CPU
+    compute_type: auto           # auto = float16 on the GPU, int8 on the CPU; int8_float16 halves a large model
+    microphone: true
+    vad_margin_db: 6.0           # speech = speech-band level this far above the tracked noise floor (vad.py)
+    vad_min_level: 0.002         # speech-band RMS that never counts as speech
+    vad_silence_s: 0.8           # pause that ends an utterance
+    echo_guard_s: 0.4            # without the echo canceller: deaf time after the robot's own speech ends
+    input_device: ""             # sounddevice name or index; empty = system default (PulseAudio, see above)
+    hint_words: [""]             # words recognition is biased towards; empty = common indoor object names (cognitus_spatial.INDOOR_VOCABULARY)
+    stop_model: /models/wakeword       # stop.onnx (cognitus_voice.wakeword): "stop" heard while the robot may move,
+                                       # or speaks with its voice echo-cancelled
+    stop_features: /models/openwakeword   # openWakeWord's melspectrogram and embedding models
+    stop_threshold: 0.5
+    # WebRTC noise suppression and gain on each utterance (cleaner.py): on DEMAND's household noises added to
+    # a speaker's recording, word errors 1 point lower on average over nine conditions (7 lower in a kitchen at 0 dB,
+    # 5 in a cafeteria at 10 dB, within 1.3 elsewhere) and the wake check unchanged (97 of 108 either way)
+    noise_suppression: 2         # 1-4; 0 = off
+    auto_gain_dbfs: 6            # towards this many dB below full scale; 0 = off

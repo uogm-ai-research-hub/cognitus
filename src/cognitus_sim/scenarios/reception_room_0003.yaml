@@ -1,0 +1,12 @@
+# Reception room, NYU Depth V2 raw: a couch with pillows, an armchair, a coffee
+# table, side tables with lamps and potted plants.
+scene: reception_room_0003
+title: Reception room
+sequence: data/sequences_full/reception_room_0003
+source_zip: reception_rooms.zip   # NYU Depth V2 raw archive the scene is read from
+playback_rate: 0.25
+questions:
+  - {t: 24, text: "What is on the table?"}                              # relate (support)
+  - {t: 52, text: "Is there a potted plant?"}                           # locate
+  - {t: 88, text: "Which is closer to you, the couch or the chair?"}    # compare depths
+  - {t: 130, text: "Where is the lamp?"}                                 # locate

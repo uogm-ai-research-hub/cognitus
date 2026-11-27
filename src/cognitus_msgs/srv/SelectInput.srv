@@ -1,0 +1,6 @@
+# Choose what perception sees, at run time: the dataset player's recorded scenes or the robot's own camera.
+string source        # dataset | camera
+---
+bool ok
+string message       # why the request was refused; empty when ok
+string active        # the input in use after the request

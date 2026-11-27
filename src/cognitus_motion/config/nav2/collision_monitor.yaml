@@ -1,0 +1,70 @@
+# Nav2's Collision Monitor for COGNITUS: the obstacle safety layer on the live sensors, between every velocity source
+# (Nav2's controller through the velocity smoother, its behaviours, a mission's own request) and the governor.  It
+# runs with the motion launch, not with navigation, so it stays up while navigation restarts for another drive.
+# cognitus_motion.navigation writes the zones from the robot's outline and the distances it needs to stop (its
+# measured reaction time and braking, at the run's speed limits; keys marked "profile").  On the LIMO Pro the zones
+# reach at most 0.39 m from base_link and the depth camera sees nothing nearer than about 0.53 m: the live layer covers
+# the lidar's plane only; low things, overhangs and drops rest on the costmaps (the cloud sources stay for a robot whose
+# camera sees within its zones).
+collision_monitor:
+  ros__parameters:
+    base_frame_id: base_link
+    odom_frame_id: odom
+    cmd_vel_in_topic: /cognitus/motion/cmd
+    cmd_vel_out_topic: /cognitus/motion/request
+    transform_tolerance: 0.2
+    source_timeout: 1.0                           # older data is skipped; the governor stops on a silent sensor
+    base_shift_correction: true
+    stop_pub_timeout: 1.0
+    polygons: ["Stop", "Slow", "Approach"]
+    # anything inside the outline and the distance the robot needs to stop from the slowed speed: stop
+    Stop:
+      type: polygon
+      points: []                                  # profile: the outline grown by the stopping distances
+      action_type: stop
+      max_points: 3                               # more readings than this inside the zone trigger it
+      visualize: false
+      enabled: true
+    # something nearer than the robot needs to brake to half speed before the stop zone: half speed
+    Slow:
+      type: polygon
+      points: []                                  # profile: the stop zone grown by the distance to halve the speed
+      action_type: slowdown
+      max_points: 3
+      slowdown_ratio: 0.5
+      visualize: false
+      enabled: true
+    # the outline moved along the velocity asked: slowed so that no contact happens within time_before_collision
+    # (Nav2 Humble takes an approach zone's outline from the footprint the local costmap publishes)
+    Approach:
+      type: polygon
+      footprint_topic: /local_costmap/published_footprint
+      action_type: approach
+      time_before_collision: 1.2                  # profile: twice the time to stop from the top speed
+      simulation_time_step: 0.05
+      max_points: 3
+      visualize: false
+      enabled: true
+    observation_sources: ["scan", "depth", "drops"]
+    scan:
+      type: scan
+      topic: /scan_filtered
+      enabled: true
+    depth:
+      type: pointcloud
+      topic: /cognitus/depth/points
+      min_height: 0.04                            # above the floor's noise ...
+      max_height: 0.4                             # profile: ... up to the robot's height with a margin
+      enabled: true
+    drops:
+      type: pointcloud
+      topic: /cognitus/drop/points
+      min_height: 0.0
+      max_height: 0.2
+      enabled: true
+
+lifecycle_manager_safety:
+  ros__parameters:
+    autostart: true
+    bond_timeout: 4.0
+    node_names: ["collision_monitor"]

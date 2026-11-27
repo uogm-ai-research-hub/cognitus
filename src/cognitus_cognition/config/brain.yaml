@@ -1,0 +1,19 @@
+# COGNITUS brain.  The language model runs in a separate Ollama server, reached over HTTP.
+brain:
+  ros__parameters:
+    llm_url: http://localhost:11434
+    llm_model: qwen3:1.7b        # 1.4 GB, thinking off
+    narration_model: ""          # empty = same model (one model in memory)
+    llm_threads: 0               # 0 = let Ollama decide (GPU on the Jetson)
+    llm_context: 2048            # tokens of prompt and reply; the prompts take under 1k
+    episodic_db: /workspace/data/cognitus/episodes.sqlite   # launch files: <data_dir>/cognitus/episodes.sqlite
+    object_db: /workspace/data/cognitus/objects.sqlite      # launch files: <data_dir>/cognitus/objects.sqlite
+    min_gap_s: 2.5               # quiet time between two narrated sentences
+    conversation_window_s: 20.0  # after "Hey Kogi", the person's sentences are taken without it for this long
+    narration: quiet             # quiet: speaks on activation, when asked and on meaningful change; full: narrates
+    speaking_timeout_s: 30.0
+    search_timeout_s: 15.0       # a search not answered by then counts as unavailable
+    brain: v2                    # v2: the language model understands each turn and uses the robot's tools;
+                                 # rules: the rule-based conversation, kept until the live trial
+    answer_engine: answer-v2     # answer-v2 (measurement-grounded abstention, default) | answer-v1 (look-up
+                                 # baseline); see answering.py

@@ -1,0 +1,10 @@
+# Change the robot's place library (served by the place manager; meant for the Console and the brain, not called yet).
+string RENAME = "rename"          # give place ``id`` the name ``name``
+string FORGET_ALL = "forget_all"  # forget every place and map (the robot starts afresh)
+
+string command
+string id
+string name
+---
+bool ok
+string message                    # why the request was refused; empty when ok

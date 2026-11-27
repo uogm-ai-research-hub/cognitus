@@ -1,0 +1,75 @@
+# AgileX LIMO Pro (Jetson Orin Nano, ORBBEC Dabai DC1, YDLidar Tmini Plus): what the motion layer needs to drive it.
+# Read by cognitus_motion.robot.load_profile; the governor, executor and motion launch know nothing else of the robot.
+name: limo_pro
+description: AgileX LIMO Pro
+# the outline around base_link (x forward, y left), metres: 0.32 x 0.22 m with a small allowance (the length 0.32 m
+# measured bumper to bumper on the robot, 2026-10-25)
+footprint: {front: 0.18, rear: 0.18, half_width: 0.125}
+# m: the tallest point (the top of the camera, 0.19 m above the floor, measured on the robot 2026-10-25); an overhang
+# lower than this is in the way
+height: 0.19
+# the sound output people hear (screen: the display's HDMI audio; usb, or none declared: a USB sound device when
+# there is one, else the sound server's default): the LIMO Pro is heard through its screen, its USB sound device carries the microphone and no speaker
+# (checked by ear 2026-10-06).  scripts/run_stack.sh plays the voice there, discovery reports it as the speaker
+speaker: screen
+# the drives the base can be in (it reports which), with the governor's careful limits (m/s, rad/s), not the base's.
+# Ackermann: AgileX's driver steers the inner wheel at most 28 degrees (wheelbase 0.2 m, track 0.172 m), a turning
+# radius of 0.46 m at the centre, kept at 0.5 m.  Mecanum ("omni") is driven like differential (never sideways).
+# How it stops (measured 2026-10-09 in the four-wheel differential drive on a wooden floor; the other drives use the
+# same motors and tyres): from 0.20 and 0.24 m/s it stood still 3.5 and 4.4 cm after the last command went out,
+# which fits braking at 1.7 m/s^2 after 0.12 s (the governor's next cycle and the base's response); with the lidar's
+# 0.1 s period and the collision monitor's 0.05 s cycle an obstacle is braked for 0.27 s after it appears.  On the
+# spot it follows a turn command at 84-100 % down to 0.05 rad/s and stands still 0.1-0.2 s after a zero command.
+drives:
+  differential: {max_forward: 0.25, max_reverse: 0.10, max_turn: 0.6, reaction_s: 0.27, brake_decel: 1.7,
+                 turn_follow: 0.84}
+  omni: {max_forward: 0.25, max_reverse: 0.10, max_turn: 0.6, reaction_s: 0.27, brake_decel: 1.7, turn_follow: 0.84}
+  ackermann: {max_forward: 0.25, max_reverse: 0.10, max_turn: 0.6, min_turn_radius: 0.5, reaction_s: 0.27,
+              brake_decel: 1.7}
+preferred: differential
+# the drive is chosen by hand: a latch on each side of the base (AgileX: yellow light four-wheel differential,
+# green Ackermann)
+switch_help:
+  differential: >-
+    Please switch me to four-wheel mode: pull up the latch on each side and turn it 30 degrees, until my light
+    turns yellow.
+  ackermann: >-
+    Please switch me to car mode: pull up the latch on each side and turn it back 30 degrees, until my light turns
+    green.
+# the adapter that turns the base's status message into a base state (cognitus_motion/adapters/<name>.py), and how
+# often the base driver publishes that message (limo_base: about 2 Hz, measured 2026-10-08)
+adapter: agilex_limo
+status_period_s: 0.5
+# the vendor drivers the motion launch starts; cmd_vel names the driver's velocity input, which the launch remaps
+# to the governor's output so nothing else reaches the wheels.  The base keeps executing its last command (AgileX's
+# driver sends one only when a command comes); command_timeout (the installer's patch) stops it once no command came
+# for five of the governor's periods (it sends at 20 Hz without pause): a tick or two late under load never cuts a
+# move short, and a governor stalled or gone for longer leaves the base at most 6 cm further at top speed
+drivers:
+  - package: limo_base
+    executable: limo_base
+    name: limo_base
+    parameters: {port_name: ttyTHS1, odom_frame: odom, base_frame: base_link, pub_odom_tf: false,
+                 use_mcnamu: false, command_timeout: 0.25}
+    cmd_vel: /cmd_vel
+  - package: ydlidar_ros2_driver
+    executable: ydlidar_ros2_driver_node
+    name: ydlidar_ros2_driver_node
+    parameters_file: lidar.yaml
+# where the sensors sit on base_link: x, y, z (m), yaw (rad).  Measured 2026-10-25 (a tape measure, the stack's
+# readings): a flat box square ahead, 0.43 m from the bumper (0.16 m ahead of the centre), read 0.505 m by the lidar
+# at 0 degrees and 0.511 m by the depth at the image centre, which the tape from the box to the lidar's centre and to
+# the camera's glass confirmed; so x = 0.16 + 0.43 - range.  The lidar sits under the camera, its centre 0.12 m above
+# the floor (tape).  Within about 1 cm (the tape); near AgileX's URDF of the older LIMO (laser 0.103, camera 0.084).
+lidar: {model: YDLidar Tmini Plus, frame: laser_link, x: 0.085, y: 0.0, z: 0.12, yaw: 0.0}
+# the camera: its driver's root frame, its own depth topics (camera_dabai.launch.py names the camera dabai) and the
+# range its depth is good in and its depth's field of view (ORBBEC Dabai DC1: 640 x 400 at fx = fy = 477 px)
+camera: {frame: dabai_link, x: 0.079, y: 0.0, z: 0.18, depth_topic: /dabai/depth/image_raw,
+         depth_info_topic: /dabai/depth/camera_info, min_range: 0.35, max_range: 3.0, fov_deg: [68, 45],
+         depth_px: [640, 400]}
+# frames the drivers publish in that are fixed on the base (the base driver's IMU), joined to base_link as is
+fixed_frames: [imu_link]
+# behind the base's driver (hardware discovery reports them, live once motion runs): its IMU and its battery, whose
+# voltage the adapter reads from the base's status
+imu: {name: IMU in the drive base, topic: /imu}
+battery: {name: LIMO Pro battery}

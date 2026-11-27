@@ -1,0 +1,33 @@
+# Showcase cut: title cards + moments of the recorded runs.
+# A clip "moment: n" is utterance n of that session (with the question it
+# answers), cut from the rendered demo of the same session.
+#
+# To be regenerated: every clip below points to the session the robot keeps for
+# its scene (data/sessions/<scene>, a replay of the NYU scene) and to its demo
+# rendered with `make studio`; pick `moment:` from that session's speech.jsonl
+# before cutting.
+sequence:
+  - {type: card, credits: true, duration: 5.5, kicker: "COGNITUS", title: "A modular cognitive platform",
+     lines: ["for robots and autonomous systems on the edge", "· perceive · understand space · remember · converse · act"]}
+  - {type: card, duration: 3.5, kicker: "1 · See and measure", title: "Space, measured",
+     lines: ["Every object gets a metric 3D position from the depth camera,", "and typed relations: on, behind, occludes, near ..."]}
+  - {type: clip, demo: media/demos/office_kitchen_0002.mp4, session: data/sessions/office_kitchen_0002, moment: 1}
+  - {type: clip, demo: media/demos/reception_room_0003.mp4, session: data/sessions/reception_room_0003, moment: 1}
+  - {type: card, duration: 3.5, kicker: "2 · Ask", title: "Answers from measurements",
+     lines: ["Where things are, what is next to what, which is closer."]}
+  - {type: clip, demo: media/demos/kitchen_0010.mp4, session: data/sessions/kitchen_0010, moment: 1}
+  - {type: clip, demo: media/demos/dining_room_0003.mp4, session: data/sessions/dining_room_0003, moment: 4}
+  - {type: clip, demo: media/demos/cafe_0001c.mp4, session: data/sessions/cafe_0001c, moment: 2}
+  - {type: clip, demo: media/demos/office_kitchen_0002.mp4, session: data/sessions/office_kitchen_0002, moment: 5}
+  - {type: card, duration: 3.5, kicker: "3 · Open vocabulary", title: "Ask for anything",
+     lines: ["It searches what it has seen, and measures what it finds."]}
+  - {type: clip, demo: media/demos/furniture_store_0001a.mp4, session: data/sessions/furniture_store_0001a, moment: 2}
+  - {type: clip, demo: media/demos/kitchen_0010.mp4, session: data/sessions/kitchen_0010, moment: 3}
+  - {type: clip, demo: media/demos/study_0002.mp4, session: data/sessions/study_0002, moment: 1}
+  - {type: card, duration: 5.0, kicker: "On the robot", title: "Measured on the robot",
+     lines: ["AgileX LIMO Pro · Jetson Orin Nano · ROS 2",
+             "perception, memory, speech and motion on board",
+             "only text reaches the language model",
+             "Versioned modules: SRM v1 → SRM v2 → SRM v3 → SRM v4"]}
+  - {type: card, credits: true, duration: 5.5, kicker: "COGNITUS", title: "Perceive. Understand. Converse.",
+     lines: ["University of Greater Manchester"]}

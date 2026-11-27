@@ -1,0 +1,550 @@
+# Detector labels reviewed by hand (the ones seen in the demo scenes first): label<TAB>WordNet sense ('-': none, the
+# label is not given a category)<TAB>spoken name (empty: the builder's rule)<TAB>note. A reviewed sense is trusted for
+# speech; others are used only to understand a person's words. Read by tools/vocabulary/build_vocabulary.py.
+chair	chair.n.01		
+shelf	shelf.n.01		
+pillow	pillow.n.01		
+lamp	lamp.n.02		
+picture	picture.n.01		
+lamp shade	lampshade.n.01		
+decorative picture	picture.n.01		
+kitchen table	kitchen_table.n.01		
+thermos	thermos.n.01		
+blackboard	blackboard.n.01		
+bottle	bottle.n.01		
+speaker	loudspeaker.n.01		
+bureau	chest_of_drawers.n.01		
+couch	sofa.n.01		
+drawer	drawer.n.01		
+paper towel	paper_towel.n.01		
+sink	sink.n.01		
+cup	cup.n.01		
+can	can.n.01		
+cocktail table	coffee_table.n.01		
+houseplant	houseplant.n.01		
+cabinet	cabinet.n.01		
+frame	picture_frame.n.01	frame	a picture or photo frame indoors, not a spectacle frame
+faucet	faucet.n.01		
+toaster	toaster.n.02		
+cabinetry	cabinet.n.01	cabinet	cabinets as a whole; WordNet's cabinetry is the craft
+counter	counter.n.01		
+laptop	laptop.n.01		
+fridge	refrigerator.n.01	fridge	the everyday refrigerator; WordNet files the word under "electric refrigerator"
+plate	plate.n.04		
+grater	grater.n.01		
+bowl	bowl.n.03		
+kitchen counter	counter.n.01		
+colander	colander.n.01		
+photo frame	picture_frame.n.01	frame	
+keyboard	computer_keyboard.n.01		
+crt screen	screen.n.03	screen	
+kitchen window	window.n.01		
+coffee machine	coffee_maker.n.01		
+stack	stack.n.01	stack	an orderly pile, not a smokestack
+heater	heater.n.01		
+storage box	box.n.01		
+socket	wall_socket.n.01	socket	the electric outlet
+table top	tabletop.n.01		
+door	door.n.01		
+dishrag	dishrag.n.01		
+can opener	can_opener.n.01		
+pot	pot.n.01		
+remote	remote_control.n.01		
+pack	pack.n.03		
+stool	stool.n.01		
+doormat	doormat.n.02		
+shelve	shelf.n.01	shelf	the detector's spelling of shelves
+cat bed	bed.n.01		
+basket container	basket.n.01	basket	
+slow cooker	cooker.n.01	slow cooker	
+television	television_receiver.n.01	television	the set, not broadcasting
+dish washer	dishwasher.n.01		
+armoire	armoire.n.01		
+fax	facsimile.n.02		
+professional	person.n.01	person	
+kitchen cabinet	cabinet.n.01	cabinet	WordNet's kitchen cabinet is a group of advisers
+inking pad	pad.n.03		
+glass bowl	bowl.n.03	bowl	
+wall clock	wall_clock.n.01		
+ipad	-		
+office desk	desk.n.01		
+pegboard	pegboard.n.01		
+microwave	microwave.n.02		
+home appliance	home_appliance.n.01		
+radar	radar.n.01		
+3D glasses	spectacles.n.01		
+passbook	bankbook.n.01	passbook	
+hassock	ottoman.n.03		
+oak	oak.n.01		
+milk can	milk_can.n.01		
+electric chair	chair.n.01	chair	a detector name for a chair; never said as an execution device
+mug	mug.n.04		
+succulent	succulent.n.01		
+buffet	buffet.n.01		
+wine cabinet	cabinet.n.01		
+bill	bill.n.03	bill	paper money (the detector's bill is not a saw)
+hamper	hamper.n.02		
+handbag	bag.n.04		
+gift wrap	gift_wrap.n.01		
+stethoscope	stethoscope.n.01		
+vase	vase.n.01		
+cigar box	cigar_box.n.01		
+woodworking plane	plane.n.05		
+cooking spray	aerosol.n.02	cooking spray	
+dairy	dairy_product.n.01	dairy	the food, not the farm
+razor	razor.n.01		
+satay	-		
+dishsoap	dishwasher_detergent.n.01		
+insulated cup	cup.n.01		
+yoga mat	mat.n.03		
+exhaust hood	hood.n.06		
+American shorthair	domestic_cat.n.01	cat	
+bulletin board	bulletin_board.n.02		
+handsaw	handsaw.n.01		
+jug	jug.n.01		
+oven	oven.n.01		
+mixing bowl	mixing_bowl.n.01		
+window screen	window_screen.n.01		
+pall	-		unclear which cloth the detector means
+waste	-		
+bookshelf	bookshelf.n.01		
+mountaineering bag	bag.n.01		
+coffee	coffee.n.01		
+hotplate	hot_plate.n.01		
+baby bottle	bottle.n.01		
+lid	lid.n.02		
+step stool	step_stool.n.01		
+clutch bag	clutch_bag.n.01		
+typewriter	typewriter.n.01		
+barrel	barrel.n.02		
+bar stool	stool.n.01		
+nightstand	table.n.02	nightstand	not in WordNet 3.0; a small bedside table
+gift basket	basket.n.01		
+chiffonier	chiffonier.n.01		
+floral arrangement	flower_arrangement.n.01		
+toolbox	toolbox.n.01		
+bedcover	bedspread.n.01		
+gift	-		
+door handle	doorknob.n.01		
+kitchen island	kitchen_island.n.01		
+blender	blender.n.01		
+sensor	detector.n.01		
+crowbar	crowbar.n.01		
+abacus	abacus.n.02	abacus	the calculator, not the column top
+credit card	credit_card.n.01	credit card	
+deadbolt	bolt.n.03		
+bishop	bishop.n.03	bishop	the chess piece
+urn	urn.n.01		
+gas stove	gas_range.n.01		
+sugar bowl	sugar_bowl.n.01		
+wrap dress	dress.n.01		
+ratchet	ratchet.n.01		
+hatbox	hatbox.n.01		
+cream pitcher	cream_pitcher.n.01		
+stove	stove.n.01		
+table	table.n.02		
+side cabinet	cabinet.n.01		
+pocketknife	pocketknife.n.01		
+note	-		a written note: not a physical-object sense
+clock	clock.n.01		
+tobacco pipe	pipe.n.01		
+sand castle	-		
+calendar	calendar.n.02		
+spice rack	spice_rack.n.01		
+drain	drain.n.03	drain	
+griddle	griddle.n.01		
+waste container	ashcan.n.01	trash can	the detector's name for a trash can
+paper bag	sack.n.01		
+chandelier	chandelier.n.01		
+induction cooker	cooker.n.01		
+aloe vera	burn_plant.n.01		
+monkey wrench	monkey-wrench.n.01		
+bichon	dog.n.01	dog	a dog breed, not in WordNet
+ice maker	ice_maker.n.01		
+placard	poster.n.01		
+digital clock	digital_clock.n.01		
+eucalyptus tree	eucalyptus.n.02		
+radiator	radiator.n.03		
+bathroom cabinet	cabinet.n.01		
+milkshake	milkshake.n.01		
+dresser	dresser.n.05		
+iron	iron.n.04		
+hand dryer	dryer.n.01		
+DVD	videodisk.n.01		
+register	cash_register.n.01		
+whiteboard	board.n.03	whiteboard	not in WordNet 3.0
+chinese knot	knot.n.02		
+legging	legging.n.01		
+tool	tool.n.01		
+carton	carton.n.02		
+art print	print.n.02		
+person	person.n.01		
+plug	plug.n.05	plug	the electric plug
+pepper grinder	pepper_mill.n.01		
+food processor	food_processor.n.01		
+ice bag	ice_pack.n.01		
+sake	sake.n.02		
+christmas ball	ball.n.06		
+cane	cane.n.01		
+cat tree	-		cat furniture: not a tree
+keycard	keycard.n.01		
+blind	window_blind.n.01	blind	
+swivel chair	swivel_chair.n.01		
+halloween pumpkin	pumpkin.n.02		
+disciple	person.n.01	person	
+bedside lamp	lamp.n.02		
+bay window	bay_window.n.02		
+shampoo	shampoo.n.01		
+totem pole	totem_pole.n.01		
+reamer	reamer.n.01		
+tissue	tissue.n.02	tissue	
+writing desk	writing_desk.n.02	desk	
+erhu	-		
+waistband	girdle.n.02		
+bed	bed.n.01		
+glass door	door.n.01		
+pizza cutter	-		WordNet's cutter here is a stonecutter
+kitchen knife	knife.n.01		
+folk artist	person.n.01	person	
+martini glass	glass.n.02		
+craftsman	person.n.01	person	
+grocery bag	grocery_bag.n.01		
+twin	person.n.01	person	
+scroll	-		
+solar battery	solar_array.n.01		
+bench	bench.n.01		
+cream cheese	cream_cheese.n.01		
+breadbox	bread-bin.n.01		
+information desk	desk.n.01		
+pencil case	pencil_box.n.01		
+portable battery	battery.n.02		
+pennant	pennant.n.02		
+dustpan	dustpan.n.02		
+appliance	appliance.n.01		
+bamboo	bamboo.n.02		
+throne	throne.n.01		
+napkin	napkin.n.01		
+printer	printer.n.03		
+stirrer	stirrer.n.02		
+machine	machine.n.01		
+pulpit	dais.n.01		
+medicine cabinet	medicine_chest.n.01		
+sandal	sandal.n.01		
+converter	converter.n.01		
+vanity	dressing_table.n.01		
+clipboard	clipboard.n.01		
+tiramisu	tiramisu.n.01		
+liner	-		unclear which liner the detector means
+salt and pepper shakers	saltshaker.n.01	salt and pepper shakers	WordNet's shaker here is a person
+ray	-		a light ray: not an object
+menu	-		a printed menu: not a physical-object sense in WordNet
+kitchenware	kitchenware.n.01		
+writing brush	brush.n.02		
+pen	pen.n.01		
+chocolate milk	chocolate_milk.n.01		
+pan	pan.n.01		
+ceiling fan	fan.n.01		
+towel	towel.n.01		
+king crab	alaska_king_crab.n.01		
+product	-		too vague to name
+floor fan	fan.n.01		
+recycling bin	recycling_bin.n.01		
+underdrawers	drawers.n.01		
+hospital bed	hospital_bed.n.01		
+plectrum	pick.n.05		
+knob	knob.n.02		
+water tank	cistern.n.02		
+beer can	beer_can.n.01		
+flyer	circular.n.01	flyer	the leaflet, not an aviator
+hat	hat.n.01		
+wine cooler	wine_bucket.n.01		
+eyeliner	eyeliner.n.01		
+hinge	hinge.n.01		
+nurse	person.n.01	person	
+handkerchief	handkerchief.n.01		
+album	album.n.02		
+shower door	door.n.01		
+chess	-		the game
+knife	knife.n.01		
+corkboard	corkboard.n.01		
+beret	beret.n.01		
+coffeepot	coffeepot.n.01		
+book	book.n.01		
+subwoofer	subwoofer.n.01		
+magazine	magazine.n.02		
+document	document.n.02		
+gift bag	bag.n.01		
+extractor	extractor.n.01		
+bathroom mirror	mirror.n.01		
+stationery	-		
+wooden spoon	wooden_spoon.n.02		
+gift box	box.n.01		
+computer box	box.n.01		
+bottle opener	bottle_opener.n.01		
+potholder	potholder.n.01		
+receipt	receipt.n.02		
+juicer	reamer.n.01		
+plaque	brass.n.07	plaque	
+metal artist	person.n.01	person	
+glass jar	jar.n.01		
+glass bead	bead.n.01		
+mascara	mascara.n.01		
+drill	drill.n.01		
+potty	toilet.n.02		
+waffle iron	waffle_iron.n.01		
+brass plaque	brass.n.07		
+vacuum	vacuum.n.04		
+lace dress	dress.n.01		
+futon	futon.n.01		
+mouse	mouse.n.04		
+bag	bag.n.01		
+bottle cap	cap.n.02		
+rocking chair	rocking_chair.n.01		
+blossom	flower.n.02		
+flower	flower.n.01		
+ashtray	ashtray.n.01		
+grinder	mill.n.04	grinder	the grinding machine, not a sandwich
+vinegar	vinegar.n.01		
+air conditioning	air_conditioner.n.01		
+tea pot	teapot.n.01		
+skylight	skylight.n.01		
+loom	loom.n.01		
+ballet skirt	ballet_skirt.n.01		
+slipper	slipper.n.01		
+pope	pope.n.01		
+office chair	chair.n.01		
+room divider	partition.n.01	room divider	WordNet's divider here is a taxonomist
+crate	crate.n.01		
+marine invertebrate	invertebrate.n.01		
+woman	person.n.01	person	
+basketball	basketball.n.02		
+conch	conch.n.01		
+bookcase	bookcase.n.01		
+box	box.n.01		
+scale	scale.n.07		
+mirror	mirror.n.01		
+parchment	parchment.n.01		
+wine glass	wineglass.n.01		
+elevator door	door.n.01		
+rugby ball	rugby_ball.n.01		
+leather shoe	shoe.n.01		
+amplifier	amplifier.n.01		
+coatrack	coatrack.n.01		
+hiking equipment	equipment.n.01		
+sparkler	sparkler.n.02		
+ornament	decoration.n.01		
+mousetrap	mousetrap.n.01		
+matchbox	matchbox.n.01		
+steering wheel	steering_wheel.n.01		
+thermostat	thermostat.n.01		
+weight	weight.n.02		
+shirt	shirt.n.01		
+corded phone	telephone.n.01		
+work card	-		a card: unclear sense
+mail slot	mail_slot.n.01		
+footrest	footstool.n.01		
+automobile model	-		a toy or scale car; WordNet's model here is a person
+flag	flag.n.01		
+floor mat	mat.n.01	mat	a floor covering, not a sports mat
+manhole cover	manhole_cover.n.01		
+diaper bag	bag.n.01		
+hose	hose.n.03		
+linen	linen.n.01		
+roll	bun.n.01		
+rice cooker	cooker.n.01		
+water cooler	water_cooler.n.01		
+paper	newspaper.n.01		
+caldron	caldron.n.01		
+facial tissue holder	holder.n.01		
+picture frame	picture_frame.n.01		
+laundry basket	clothes_hamper.n.01		
+curtain	curtain.n.01		
+recorder	recorder.n.01		
+astronaut	astronaut.n.01		
+nailfile	nailfile.n.01		
+mantle	mantel.n.01	mantelpiece	the fireplace shelf
+magnet	magnet.n.01		
+equipment	equipment.n.01		
+easel	easel.n.01		
+dolly	dolly.n.01		
+feeding chair	highchair.n.01		
+container	container.n.01		
+beaker	beaker.n.01		
+bronze statue	statue.n.01		
+air conditioner	air_conditioner.n.01		
+boiler	kettle.n.01		
+preacher	preacher.n.01		
+barista	person.n.01	person	
+coffee cup	coffee_cup.n.01		
+envelope	envelope.n.01		
+pressure cooker	pressure_cooker.n.01		
+supermarket shelf	shelf.n.01		
+bowling ball	bowling_ball.n.01		
+wedding invitation	-		
+glass plate	plate.n.04		
+tick	-		unclear (a check mark or the insect)
+elevator	elevator.n.01		
+miniskirt	miniskirt.n.01		
+vending machine	vending_machine.n.01		
+halter top	halter.n.03		
+unicorn	unicorn.n.01		
+sponge	sponge.n.01		
+pencil	pencil.n.01		
+philosopher	philosopher.n.01		
+buddha	buddha.n.01		
+pointer	pointer.n.02		
+hand towel	hand_towel.n.01		
+payphone	-		
+rubik's cube	cube.n.05		
+penny	penny.n.02		
+humidifier	-		
+peeler	peeler.n.03		
+screw	screw.n.02	screw	the fastener, not a prison guard
+workbench	workbench.n.01		
+pizza pan	pan.n.01		
+music stool	music_stool.n.01		
+car	car.n.01		
+cat food	cat_food.n.01		
+basket	basket.n.01		
+tablecloth	tablecloth.n.01		
+daisy	daisy.n.01		
+salt shaker	saltshaker.n.01		
+cassette deck	cassette_deck.n.01		
+tape	tape.n.01		
+starfruit	-		
+gauge	gauge.n.01		
+cleaner	cleansing_agent.n.01		
+tea set	tea_service.n.01		
+electronic	-		
+bin	bin.n.01		
+wood-burning stove	stove.n.01		
+coaster	coaster.n.03		
+knocker	knocker.n.05		
+window	window.n.01		
+condom	condom.n.01		
+tassel	tassel.n.01		
+closet	cupboard.n.01		
+origami	-		
+printed page	-		WordNet's page here is a person
+mermaid	mermaid.n.01		
+candle	candle.n.01		
+game board	board.n.09		
+jack	-		unclear (a tool or a plug); WordNet's first sense is a sailor
+coloring material	coloring_material.n.01		
+chocolate bar	chocolate_bar.n.01		
+tablet computer	computer.n.01	tablet	
+alarm clock	alarm_clock.n.01		
+sewing machine	sewing_machine.n.01		
+fume hood	hood.n.06		
+cork	cork.n.04		
+almond	almond.n.02		
+spoon	spoon.n.01		
+wisteria	wisteria.n.01		
+samoyed	samoyed.n.03	dog	the dog breed
+bus window	window.n.01		
+sunshade	parasol.n.01		
+wine rack	rack.n.01		
+pants	trouser.n.01		
+bud	bud.n.01		
+bunk bed	bunk_bed.n.01		
+barbecue grill	grill.n.02		
+shaving cream	shaving_cream.n.01		
+porthole	porthole.n.01		
+water purifier	purifier.n.01		
+neon light	light.n.02		
+florist	florist.n.01		
+crock pot	crock.n.03		
+octopus	octopus.n.01		
+squid	squid.n.01		
+tee	-		probably a T-shirt; WordNet's tee is a golf term
+bento	-		
+weight scale	scale.n.07		
+test tube	test_tube.n.01		
+crab	crab.n.01		
+chalice	chalice.n.01		
+martini	martini.n.01		
+easter egg	easter_egg.n.01		
+baby seat	seat.n.03		
+beach ball	beach_ball.n.01		
+floss	dental_floss.n.01		
+safe	safe.n.01		
+jar	jar.n.01		
+plumbing fixture	plumbing_fixture.n.01		
+bust	bust.n.03		
+broom	broom.n.01		
+dart	dart.n.01		
+shutter	shutter.n.02	shutter	the window shutter
+pint	-		a measure, not an object sense
+shopping basket	shopping_basket.n.01		
+screen door	screen_door.n.01		
+ironing board	ironing_board.n.01		
+handle	handle.n.01		
+certificate	-		a document: not a physical-object sense
+tinsel	tinsel.n.01		
+extension cord	extension_cord.n.01		
+saddlebag	saddlebag.n.01		
+banknote	bill.n.03	banknote	
+spray can	aerosol.n.02		
+server	waiter.n.01		
+hardware	hardware.n.02	hardware	
+clothespin	clothespin.n.01		
+chessboard	chessboard.n.01		
+paper cutter	paper_cutter.n.01		
+magnifying glass	hand_glass.n.02		
+denim jacket	jacket.n.01		
+shot glass	shot_glass.n.01		
+zombie	zombi.n.03		
+angel	angel.n.01		
+kangaroo	kangaroo.n.01		
+router	router.n.02		
+passion fruit	passion_fruit.n.01		
+switch	switch.n.01		
+mat	mat.n.01	mat	indoors a floor mat rather than LVIS's sports mat
+inhalator	inhaler.n.01		
+pendulum	pendulum.n.01		
+terrarium	terrarium.n.01		
+chisel	chisel.n.01		
+stand	base.n.08		
+connector	connection.n.03		
+wand	wand.n.01		
+binder	binder.n.03		
+perfume	perfume.n.02		
+backpack	backpack.n.01		
+bedroom window	window.n.01		
+lego	lego.n.01		
+shower cap	shower_cap.n.01		
+antique	-		an old object; WordNet's first sense is an elderly man
+soap bubble	soap_bubble.n.01		
+christmas light	light.n.02		
+tongs	tongs.n.01		
+wall lamp	lamp.n.02		
+condiment	condiment.n.01		
+bucket cabinet	cabinet.n.01		
+vent	vent.n.01		
+frying pan	frying_pan.n.01		
+tabasco sauce	tabasco.n.02		
+mineral water	mineral_water.n.01		
+duct tape	duct_tape.n.01		
+sardine	sardine.n.01		
+stylus	stylus.n.02		
+furniture	furniture.n.01		
+knitting needle	knitting_needle.n.01		
+label	-		a printed label: not a physical-object sense
+soybean milk	soya_milk.n.01		
+walnut	walnut.n.01		
+statue	statue.n.01		
+character sculpture	sculpture.n.01		
+chrysanthemum	chrysanthemum.n.01		
+scaffold	scaffold.n.02	scaffold	
+limo	limousine.n.01		
+tights	tights.n.01		
+piano	piano.n.01		
+national flag	flag.n.01		
+basin	washbasin.n.01		
+shorts	short_pants.n.01		
+mechanical fan	fan.n.01		
+hand glass	hand_glass.n.01		
+glasses	spectacles.n.01		
+tray	tray.n.01		
+pitcher plant	pitcher_plant.n.01		
+plant	plant.n.02		a living plant indoors; WordNet's most frequent sense is a factory

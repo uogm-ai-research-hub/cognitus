@@ -1,0 +1,15 @@
+# Dining room, NYU Depth V2 raw: a long table with chairs and things left on
+# it, lamps on a sideboard, a monitor by the window.
+# HELD-OUT SCENE: questions were written from the preview frames only, before
+# perception was ever run on this sequence, and no code was changed after
+# seeing the result.
+scene: dining_room_0003
+title: Dining room
+sequence: data/sequences_full/dining_room_0003
+source_zip: dining_rooms_part1.zip   # NYU Depth V2 raw archive the scene is read from
+playback_rate: 0.25
+questions:
+  - {t: 24, text: "What is on the table?"}
+  - {t: 64, text: "Is there a lamp?"}
+  - {t: 104, text: "Which is closer to you, the table or the lamp?"}
+  - {t: 144, text: "Is there a laptop?"}

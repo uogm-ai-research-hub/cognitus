@@ -1,0 +1,21 @@
+# COGNITUS stack on the robot: perception, brain and voice (no base, motor or navigation driver; no cmd_vel).
+# Installed into ~/.config/systemd/user/ by scripts/install.sh, which replaces @REPO@ with the repository path;
+# started at boot through the user's lingering systemd instance.
+[Unit]
+Description=COGNITUS stack (perception, brain, voice)
+
+[Service]
+Type=simple
+ExecStart=@REPO@/scripts/run_stack.sh stack
+WorkingDirectory=@REPO@
+Restart=on-failure
+RestartSec=10
+# ros2 launch (the main process: run_stack.sh execs it) stops its nodes with one SIGINT each; mixed sends SIGINT to it
+# alone (to every process at once, a node would get a second one in the middle of writing its memories), SIGKILL to
+# whatever is left after TimeoutStopSec
+KillMode=mixed
+KillSignal=SIGINT
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target

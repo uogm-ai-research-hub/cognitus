@@ -1,0 +1,17 @@
+# COGNITUS robot screen: never blanked, dimmed, locked or put to sleep, in the desktop as in the kiosk.  Installed
+# into /etc/dconf/db/local.d/ by scripts/install.sh (system settings, locked by 00-cognitus-screen.locks).
+[org/gnome/desktop/session]
+idle-delay=uint32 0
+
+[org/gnome/desktop/screensaver]
+lock-enabled=false
+idle-activation-enabled=false
+ubuntu-lock-on-suspend=false
+
+[org/gnome/desktop/lockdown]
+disable-lock-screen=true
+
+[org/gnome/settings-daemon/plugins/power]
+idle-dim=false
+sleep-inactive-ac-type='nothing'
+sleep-inactive-battery-type='nothing'

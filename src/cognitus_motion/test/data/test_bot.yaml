@@ -1,0 +1,22 @@
+# A made-up robot for the tests: the motion layer must work from a profile alone.
+name: test_bot
+description: test robot
+footprint: {front: 0.18, rear: 0.18, half_width: 0.125}
+height: 0.3
+drives:
+  differential: {max_forward: 0.25, max_reverse: 0.10, max_turn: 0.6, reaction_s: 0.3, brake_decel: 1.0}
+  ackermann: {max_forward: 0.25, max_reverse: 0.10, max_turn: 0.6, min_turn_radius: 0.5, reaction_s: 0.3,
+              brake_decel: 1.0}
+preferred: differential
+switch_help:
+  differential: Please switch me to the drive that turns in place.
+adapter: test_adapter
+drivers:
+  - {package: test_base, executable: test_base_node, name: test_base, parameters: {port: none}, cmd_vel: /base_cmd,
+     remappings: {/wheel/odometry: /odom}}
+  - {package: test_lidar, executable: test_lidar_node, name: test_lidar, parameters_file: lidar.yaml}
+lidar: {frame: test_laser, x: 0.18, y: 0.0, z: 0.1, yaw: 0.0}
+camera: {frame: test_camera_link, x: 0.18, y: 0.0, z: 0.18, depth_topic: /test_camera/depth/image_raw,
+         depth_info_topic: /test_camera/depth/camera_info, min_range: 0.3, max_range: 4.0, fov_deg: [60, 45],
+         depth_px: [640, 480]}
+fixed_frames: [test_imu]

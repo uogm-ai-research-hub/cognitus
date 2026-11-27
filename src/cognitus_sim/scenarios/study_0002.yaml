@@ -1,0 +1,12 @@
+# Study, NYU Depth V2 raw: a desk with a laptop and monitor, bookshelves, a
+# couch with pillows.
+scene: study_0002
+title: Study
+sequence: data/sequences_full/study_0002
+source_zip: studies.zip   # NYU Depth V2 raw archive the scene is read from
+playback_rate: 0.25
+questions:
+  - {t: 18, text: "Is there a laptop here?"}                         # locate
+  - {t: 42, text: "What is in front of the picture frame?"}         # relate (depth order)
+  - {t: 64, text: "Which is closer to you, the chair or the tv?"}   # compare depths
+  - {t: 86, text: "Where is the pillow?"}                           # locate

@@ -1,0 +1,111 @@
+diff --git a/limo_base/include/limo_base/limo_driver.h b/limo_base/include/limo_base/limo_driver.h
+index 3ebc232..4696d2f 100644
+--- a/limo_base/include/limo_base/limo_driver.h
++++ b/limo_base/include/limo_base/limo_driver.h
+@@ -93,6 +93,12 @@ private:
+     rclcpp::Node *node_;
+     std::shared_ptr<SerialPort> port_;
+     std::shared_ptr<std::thread> read_data_thread_;
++    // COGNITUS: the command watchdog (checkCommand): when the last velocity command came, and how old it may be
++    rclcpp::Time last_cmd_time_;
++    double command_timeout_ = 0.0;
++    bool command_held_ = false;
++    rclcpp::TimerBase::SharedPtr command_watchdog_;
++    void checkCommand();
+ 
+     std::atomic<bool> keep_running_;
+ 
+diff --git a/limo_base/src/limo_driver.cpp b/limo_base/src/limo_driver.cpp
+index bd8eb8d..6b3f23b 100644
+--- a/limo_base/src/limo_driver.cpp
++++ b/limo_base/src/limo_driver.cpp
+@@ -50,6 +50,16 @@ LimoDriver::LimoDriver(std::string node_name):rclcpp::Node(node_name),keep_runni
+     this->get_parameter_or<std::string>("base_frame", base_frame_, "base_link");
+     this->get_parameter_or<bool>("pub_odom_tf", pub_odom_tf_, "false");
+     this->get_parameter_or<bool>("use_mcnamu", use_mcnamu_, "false");
++    // COGNITUS: a velocity command older than command_timeout (s; 0: none) is replaced by zero. The driver sends a
++    // frame only when a command comes and the base keeps the last one, so a stalled or dead governor (the only
++    // source of commands) left the base driving on.
++    this->declare_parameter("command_timeout", 0.0);
++    this->get_parameter("command_timeout", command_timeout_);
++    last_cmd_time_ = this->get_clock()->now();
++    if (command_timeout_ > 0.0) {
++        command_watchdog_ = this->create_wall_timer(std::chrono::duration<double>(command_timeout_ / 2.0),
++                                                    std::bind(&LimoDriver::checkCommand, this));
++    }
+     
+ 
+     std::cout << "Loading parameters: " << std::endl;
+@@ -89,8 +99,24 @@ LimoDriver::LimoDriver(std::string node_name):rclcpp::Node(node_name),keep_runni
+     }
+ }
+ 
+-LimoDriver::~LimoDriver() {
++void LimoDriver::checkCommand() {
++    // COGNITUS: zero at every check while no command comes (a frame lost on the line is sent again)
++    if ((this->get_clock()->now() - last_cmd_time_).seconds() <= command_timeout_) {
++        return;
++    }
++    setMotionCommand(0, 0, 0, 0);
++    if (!command_held_) {
++        command_held_ = true;
++        RCLCPP_WARN(this->get_logger(), "no velocity command for %.2f s: the base is stopped", command_timeout_);
++    }
++}
+ 
++LimoDriver::~LimoDriver() {
++    // COGNITUS: the read thread ends once the node shuts down (its reads time out); a joinable std::thread destroyed
++    // calls std::terminate, which aborted the driver at every stop
++    if (read_data_thread_ && read_data_thread_->joinable()) {
++        read_data_thread_->join();
++    }
+ }
+ 
+ void LimoDriver::run(){
+@@ -422,12 +448,20 @@ void LimoDriver::sendFrame(const LimoFrame& frame) {
+ }
+ void LimoDriver::twistCmdCallback(const geometry_msgs::msg::Twist::SharedPtr msg)
+ {
++    last_cmd_time_ = this->get_clock()->now();  // COGNITUS: the command watchdog (checkCommand)
++    command_held_ = false;
+     switch (motion_mode_) {
+         case MODE_FOUR_DIFF: {
+             setMotionCommand(msg->linear.x, msg->angular.z, 0, 0);
+             break;
+         }
+         case MODE_ACKERMANN: {
++            // COGNITUS: straight or standing still steers straight; the radius below would divide zero by zero
++            // (a NaN steering angle) for the zero command and by zero for a straight one
++            if (std::fabs(msg->angular.z) < 1e-6 || std::fabs(msg->linear.x) < 1e-6) {
++                setMotionCommand(msg->linear.x, 0, 0, 0);
++                break;
++            }
+             double r = msg->linear.x / msg->angular.z;
+             if(fabs(r) < track_/2.0)
+             {
+@@ -517,6 +551,8 @@ void LimoDriver::publishIMUData(double stamp) {
+     imu_msg.orientation_covariance[8] = 1e-6;
+ 
+     imu_publisher_->publish(imu_msg);
++    return;  // COGNITUS: imu_link is joined to the base once by the motion launch; sending it on /tf_static with
++             // every IMU sample (100 Hz) made every transform listener of the robot read it again and again
+ 
+     geometry_msgs::msg::TransformStamped imu_tf;
+     rclcpp::Time now = this->get_clock()->now();
+diff --git a/limo_base/src/serial_port.cpp b/limo_base/src/serial_port.cpp
+index 4f03484..906c095 100644
+--- a/limo_base/src/serial_port.cpp
++++ b/limo_base/src/serial_port.cpp
+@@ -64,8 +64,10 @@ int SerialPort::openPort() {
+ 
+     //set stopbits
+     termios_opt.c_cflag &= ~CSTOPB;
+-    termios_opt.c_cc[VTIME] = 0;
+-    termios_opt.c_cc[VMIN] = 1;
++    // COGNITUS: a read returns after 0.1 s without data (it waited for a byte forever), so the read thread sees the
++    // node shutting down and can be joined
++    termios_opt.c_cc[VTIME] = 1;
++    termios_opt.c_cc[VMIN] = 0;
+     tcflush(fd_,TCIFLUSH);
+ 
+     if (tcsetattr(fd_, TCSANOW, &termios_opt) != 0) {

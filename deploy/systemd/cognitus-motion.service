@@ -1,0 +1,29 @@
+# COGNITUS motion (stage 3): the base and lidar drivers, mapping, navigation, the collision monitor and the governor
+# (docs/MODULES.md, module 6). Installed into ~/.config/systemd/user/ by scripts/install.sh,
+# which replaces @REPO@ with the repository path, but never enabled: it runs only when started (scripts/motion.sh),
+# with the run's settings in @REPO@/data/cognitus/motion.env, read once: the file is removed as the run starts, so a
+# bare start or restart of the unit falls back to the governor disabled. Stopping it stops every process it started:
+# SIGINT to the launch, which passes it on once to everything it started (the governor sends zero, the mapping closes
+# its files, the helper process stops Nav2's own launch the same way; SIGINT to every process as well reached each node
+# twice, and the second cut their shutdown short: as for the stack's unit), SIGKILL to whatever is left in the unit
+# after TimeoutStopSec, so nothing is ever left running to publish a map or a transform.
+[Unit]
+StartLimitIntervalSec=300
+StartLimitBurst=3
+Description=COGNITUS motion (started on demand)
+After=cognitus-stack.service
+
+[Service]
+Type=simple
+Environment=COGNITUS_MOTION_ENABLED=false COGNITUS_SPEED_SCALE=1.0
+EnvironmentFile=-@REPO@/data/cognitus/motion.env
+ExecStart=@REPO@/scripts/run_stack.sh motion enabled:=${COGNITUS_MOTION_ENABLED} speed_scale:=${COGNITUS_SPEED_SCALE}
+ExecStartPost=/bin/rm -f @REPO@/data/cognitus/motion.env
+WorkingDirectory=@REPO@
+# a component container that ends (a crash) ends the motion launch (motion.launch.py): started again with its
+# components loaded and, the run's settings read once, the governor disabled; three times in five minutes at most
+Restart=always
+RestartSec=10
+KillMode=mixed
+KillSignal=SIGINT
+TimeoutStopSec=45

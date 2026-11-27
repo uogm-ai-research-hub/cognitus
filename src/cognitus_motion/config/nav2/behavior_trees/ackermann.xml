@@ -1,0 +1,46 @@
+<!--
+  NavigateToPose for a base steered like a car: as differential.xml (the path planned again only when the goal changes
+  or the path is no longer valid), without turning in place (the planner's paths already reverse where they must, in
+  space the sensors have seen); recoveries clear the costmaps beyond the camera's blind square round the robot, as in
+  differential.xml, or wait (BackUp is left out as in differential.xml: it refuses the unseen space behind the robot).
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="4" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="2.0">
+          <RecoveryNode number_of_retries="1" name="ComputePathToPose">
+            <Fallback name="PlanOnlyWhenNeeded">
+              <ReactiveSequence name="PathStillGood">
+                <Inverter>
+                  <GlobalUpdatedGoal/>
+                </Inverter>
+                <IsPathValid path="{path}"/>
+              </ReactiveSequence>
+              <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+            </Fallback>
+            <ClearCostmapExceptRegion name="ClearGlobalCostmap-Context"
+                service_name="global_costmap/clear_except_global_costmap" reset_distance="KEPT_NEAR"/>
+          </RecoveryNode>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{path}" controller_id="FollowPath"/>
+          <ClearCostmapExceptRegion name="ClearLocalCostmap-Context"
+              service_name="local_costmap/clear_except_local_costmap" reset_distance="KEPT_NEAR"/>
+        </RecoveryNode>
+      </PipelineSequence>
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <Sequence name="ClearingActions">
+            <ClearCostmapExceptRegion name="ClearLocalCostmap-Subtree"
+                service_name="local_costmap/clear_except_local_costmap" reset_distance="KEPT_NEAR"/>
+            <ClearCostmapExceptRegion name="ClearGlobalCostmap-Subtree"
+                service_name="global_costmap/clear_except_global_costmap" reset_distance="KEPT_NEAR"/>
+          </Sequence>
+          <Wait wait_duration="3"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

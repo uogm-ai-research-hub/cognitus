@@ -1,0 +1,29 @@
+# The LIMO Pro's YDLidar: a Tmini Plus (model code 151, firmware 1.2, read from the lidar on 2026-10-08) on a CP2102
+# serial bridge, 230400 baud, two-way protocol; the settings of the X2 (115200, single channel) time out on it.  The
+# port is the bridge's stable name, the frame the one the motion launch places.  reversion: false puts the scan's
+# zero ahead of the robot (checked on the robot 2026-10-08: with true a cushion 40 cm ahead appeared straight
+# behind and a wall on the left on the right; with false both where they are).  Behind the lidar the robot's own
+# body hides about 90 degrees straight back (returns 5-13 cm from the lidar).
+ydlidar_ros2_driver_node:
+  ros__parameters:
+    port: /dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0
+    frame_id: laser_link
+    ignore_array: ""
+    baudrate: 230400
+    lidar_type: 1
+    device_type: 0
+    sample_rate: 4
+    abnormal_check_count: 4
+    resolution_fixed: true
+    reversion: false
+    inverted: true
+    auto_reconnect: true
+    isSingleChannel: false
+    intensity: false
+    support_motor_dtr: false
+    angle_max: 180.0
+    angle_min: -180.0
+    range_max: 12.0
+    range_min: 0.01
+    frequency: 10.0
+    invalid_range_is_inf: false

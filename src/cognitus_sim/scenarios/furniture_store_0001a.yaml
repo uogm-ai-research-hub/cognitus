@@ -1,0 +1,13 @@
+# Furniture store, NYU Depth V2 raw: armchairs, a chaise longue, shelves and
+# a shopper walking through.
+# HELD-OUT SCENE: questions were written from the preview frames only, before
+# perception was ever run on this sequence, and no code was changed after
+# seeing the result.
+scene: furniture_store_0001a
+title: Furniture store
+sequence: data/sequences_full/furniture_store_0001a
+source_zip: furniture_stores.zip   # NYU Depth V2 raw archive the scene is read from
+playback_rate: 0.25
+questions:
+  - {t: 18, text: "Is there anyone here?"}
+  - {t: 40, text: "What is next to the couch?"}
