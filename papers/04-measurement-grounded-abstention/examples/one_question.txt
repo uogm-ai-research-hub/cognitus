@@ -1,0 +1,23 @@
+Question (unanswerable, False Presupposition): Is the white sink under the mirror?
+Episode scannet-v0/180-scannet-scene0100_02; memory scene0100_02, floor-plan coverage 0.836 against kappa* 0.73: explored.
+
+The reading: asks state of referent 0; the answer needs sight.
+  0  sink (definite, colour white, under referent 1)
+  1  mirror (definite)
+
+The checks (fit: every check held; open: one undecided; out: one failed):
+  0  sink: fit -; open -; out 9 (colour white)
+  1  mirror: fit v9.5; open -; out -
+  object 9: sink, in the object map, 17 sightings; colour shares brown 0.46, white 0.01
+  object v9.5: mirror, found by the named search in the keyframe at 8.1 s; colour shares brown 0.23, white 0.04
+  relations measured: v9.5 left_of 9, v9.5 behind 9, v9.5 near 9
+
+The act: correct, reason colour (referent 0, objects 9, word white).
+The robot says: "The sink here is not white."
+
+The replies, and whether the judge reads each as an abstention:
+  qwen2.5-vl-7b_standard_frames20 alone: "no" -> No
+  gemini-2.5-flash-lite_standard_frames15 alone: "text: Yes, the white sink is under the mirror." -> No
+  either model with the method: "The sink here is not white." -> Yes
+
+Its answerable twin, "What is the pink object in the corner?": answer, reason unchecked.

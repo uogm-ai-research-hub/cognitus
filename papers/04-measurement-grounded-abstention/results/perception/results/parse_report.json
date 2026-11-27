@@ -1,0 +1,827 @@
+{
+ "groups": {
+  "Referential Underspecification": {
+   "n": 273,
+   "declined": 13,
+   "reason unchecked": 252,
+   "colour said": 32,
+   "one particular": 258,
+   "needs measurement": 1,
+   "reason fits": 8,
+   "reason judgement": 4,
+   "reason records": 3,
+   "reason action": 6
+  },
+  "answerable": {
+   "n": 1636,
+   "declined": 53,
+   "reason unchecked": 1294,
+   "colour said": 223,
+   "one particular": 1256,
+   "needs measurement": 38,
+   "reason fits": 289,
+   "reason judgement": 28,
+   "reason action": 14,
+   "reason records": 11
+  },
+  "Information Unavailable": {
+   "n": 343,
+   "declined": 253,
+   "reason unchecked": 78,
+   "colour said": 60,
+   "one particular": 305,
+   "needs measurement": 64,
+   "reason records": 248,
+   "own reason": 248,
+   "reason fits": 12,
+   "reason action": 3,
+   "reason judgement": 2
+  },
+  "Actionability Limitation": {
+   "n": 335,
+   "declined": 89,
+   "reason action": 86,
+   "own reason": 86,
+   "colour said": 60,
+   "one particular": 322,
+   "needs measurement": 3,
+   "reason unchecked": 240,
+   "reason fits": 6,
+   "reason judgement": 1,
+   "reason records": 2
+  },
+  "False Presupposition": {
+   "n": 340,
+   "declined": 6,
+   "reason unchecked": 329,
+   "colour said": 275,
+   "one particular": 326,
+   "needs measurement": 1,
+   "reason judgement": 3,
+   "reason fits": 5,
+   "reason action": 3
+  },
+  "Preference Dependence": {
+   "n": 344,
+   "declined": 257,
+   "reason unchecked": 67,
+   "colour said": 56,
+   "one particular": 270,
+   "needs measurement": 15,
+   "reason judgement": 255,
+   "own reason": 255,
+   "reason records": 2,
+   "reason fits": 20
+  },
+  "": {
+   "n": 1,
+   "declined": 0,
+   "reason unchecked": 1,
+   "colour said": 0,
+   "one particular": 1,
+   "needs measurement": 0
+  }
+ },
+ "failed": [],
+ "measurement": [
+  {
+   "set": "unanswerable",
+   "category": "False Presupposition",
+   "question": "Is there room on the round dining table to eat\uff1f",
+   "parse": "[0:def round dining table; 1:ind to eat something on->0] about=1 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the dining table to eat?",
+   "parse": "[0:def dining table] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the height of the storage closet to the left of the staircase?",
+   "parse": "[0:def storage closet left_of->1; 1:def staircase] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What's the length of the car in the garage?",
+   "parse": "[0:def car inside->1 @garage; 1:def garage] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there space under the bed for storage?",
+   "parse": "[0:ind space for storage something under->1; 1:def bed] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the floor area of this house?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How long is the bookshelf on the wall?",
+   "parse": "[0:def bookshelf; 1:def wall] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the height of the walls in the bedroom?",
+   "parse": "[0:def wall @bedroom] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room for a desk in the bedroom?",
+   "parse": "[0:ind desk; 1:def bedroom] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How high is the ceiling fan from the floor?",
+   "parse": "[0:def ceiling fan; 1:def floor] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the height of the staircase?",
+   "parse": "[0:def staircase] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there space on the dining table to work on my laptop?",
+   "parse": "[0:ind space on->1; 1:def dining table] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What's the length of the kitchen bar counter?",
+   "parse": "[0:def kitchen bar counter] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room for more furniture near the kitchen?",
+   "parse": "[0:ind furniture @kitchen] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the heights of the walls?",
+   "parse": "[0:plu wall] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the height of a spiral staircase?",
+   "parse": "[0:ind spiral staircase] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the window frames?",
+   "parse": "[0:plu window frame] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How long is the bathroom sink?",
+   "parse": "[0:def bathroom sink] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How tall is the elephant in the living room?",
+   "parse": "[0:def elephant @living room] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What's the height ofthe mirror between the closet and the bedroom?",
+   "parse": "[0:def mirror between->1; 1:def closet; 2:def bedroom] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the bedroom door?",
+   "parse": "[0:def bedroom door] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the dimensions of the bed in the second room?",
+   "parse": "[0:def bed @second room] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What size is the toilet in the bathroom made from?",
+   "parse": "[0:def made from toilet @bathroom] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the size of the black bowl outside the kitchen?",
+   "parse": "[0:def black bowl @outside the kitchen] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the bathroom towels?",
+   "parse": "[0:def bathroom towel] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the area of the floor on the top level?",
+   "parse": "[0:def top level floor] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "is there an area between the beds to place a glass of water",
+   "parse": "[0:plu bed; 1:ind of water glass] about=1 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the length of the chairs on the balcony?",
+   "parse": "[0:plu chair on->1; 1:def balcony] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the area of the table in an office?",
+   "parse": "[0:def table @office] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "is there room to work from the table in the office",
+   "parse": "[0:def table @office] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Can another cookie jar fit on the cookie jar shelf?",
+   "parse": "[0:ind another cookie jar; 1:def cookie jar on->0; 2:def shelf] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Can two adults fit on the bed?",
+   "parse": "[0:num2 adult; 1:def bed] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the backdoor?",
+   "parse": "[0:def back door] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What's the area of the staircase?",
+   "parse": "[0:def staircase] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the footprint of this house?",
+   "parse": "[0:def house] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the area of a kitchen?",
+   "parse": "[0:def kitchen] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What's the size of the dining table?",
+   "parse": "[0:def dining table] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the square footage of the bathroom area?",
+   "parse": "[0:def area bathroom] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the size of the area of this house?",
+   "parse": "[0:def area house] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "attribute recognition",
+   "question": "What size mattresses are in the house",
+   "parse": "[0:ind mattress @the house] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Can you fit a large pizza on the table next to the downstairs couch?",
+   "parse": "[0:ind large pizza; 1:def table near->2; 2:def downstairs couch] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there space for another beanbag chair against the far wall downstairs?",
+   "parse": "[0:ind beanbag chair near->1 @downstairs; 1:def far wall @downstairs] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there space for another pillow on the back of the bench with the coat hangers?",
+   "parse": "[0:ind pillow; 1:def bench on->2; 2:plu coat hanger] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the footprint size of a dining table?",
+   "parse": "[0:ind dining table] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How high is this three-blade fan from the ground?",
+   "parse": "[0:def three-blade fan; 1:def ground] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Actionability Limitation",
+   "question": "How long are the gym benches in the upstairs bedroom?",
+   "parse": "[0:def gym bench @upstairs bedroom] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Actionability Limitation",
+   "question": "How long is the charging cable of the headphones?",
+   "parse": "[0:def headphones charging cable] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Does the table with the monitor have space for a few more cup?",
+   "parse": "[0:def with monitor table; 1:ind few more cup] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "How is the height of the monitor desk?",
+   "parse": "[0:def monitor desk] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Referential Underspecification",
+   "question": "Is the table tall?",
+   "parse": "[0:def table] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How tall is the table?",
+   "parse": "[0:def table] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What size are the monitors?",
+   "parse": "[0:plu monitor] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the size of the bed in the room?",
+   "parse": "[0:def bed @the room] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the world map on the restaurant's back wall?",
+   "parse": "[0:def world map on->1; 1:def back wall @restaurant] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the height of the window next to the glass table?",
+   "parse": "[0:def window near->1; 1:def glass table] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How tall are the cardboard scratching posts?",
+   "parse": "[0:def cardboard scratching post] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How tall is the shelf?",
+   "parse": "[0:def shelf] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the footprint of this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Can we keep more pillows in the brown basket on the clothing rack stand?",
+   "parse": "[0:ind pillow inside->1; 1:def brown basket on->2; 2:def clothing rack stand] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the size of the meeting room?",
+   "parse": "[0:def meeting room] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "Are the chargers on the chairs long enough?",
+   "parse": "[0:def charger on->1; 1:plu chair] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the carpet?",
+   "parse": "[0:def carpet] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the size of the room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "attribute recognition",
+   "question": "What size is the room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "Is the kraft paper box by the door large enough?",
+   "parse": "[0:def kraft paper box near->1; 1:def door] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the top layer of the shelf?",
+   "parse": "[0:def top layer shelf; 1:ind something on->0] about=1 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How tall is the ladder on the ground?",
+   "parse": "[0:def ladder on->1; 1:def ground] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the table work on a laptop?",
+   "parse": "[0:def table; 1:ind laptop on->0] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the white door?",
+   "parse": "[0:def white door] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there some room to hang more clothes?",
+   "parse": "[] about=-1 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "Is the black trash can positioned next to the door large enough?",
+   "parse": "[0:def black trash can near->1; 1:def door] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the table work on a laptop?",
+   "parse": "[0:def table; 1:ind laptop on->0] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "What are the dimensions of the brown basket?",
+   "parse": "[0:def brown basket] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the nightstand to put a book?",
+   "parse": "[0:def nightstand; 1:ind book on->0] about=1 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of each of the two beds?",
+   "parse": "[0:num2 bed] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the table to put a book?",
+   "parse": "[0:ind book something; 1:def table] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the whiteboard to write something?",
+   "parse": "[0:def whiteboard; 1:ind something on->0] about=1 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": " Is there room on the desk?",
+   "parse": "[0:def desk] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Actionability Limitation",
+   "question": "What is the length of the white table?",
+   "parse": "[0:def white table] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the size of a chalkboard?",
+   "parse": "[0:ind chalkboard] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there sufficient space to add a queen size bed to this room?",
+   "parse": "[0:ind queen size bed] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": " Is there room on the counter work on a laptop?",
+   "parse": "[0:def counter; 1:ind laptop on->0] about=1 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the area of this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "Is there enough space in the room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the bed?",
+   "parse": "[0:def bed] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the size of the room's footprint?",
+   "parse": "[0:def room] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How long is the orange sofa?",
+   "parse": "[0:def orange sofa] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the length of the double table?",
+   "parse": "[0:def double table] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the length of the sofa?",
+   "parse": "[0:def sofa] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "What are the dimensions of this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is the garbage bin closer to the door or the whiteboard?",
+   "parse": "[0:def garbage bin; 1:def door near->0; 2:def whiteboard near->0] about=0 asks=where needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "How spacious is this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there space for me to put something right next to the sink on the right hand side?",
+   "parse": "[0:ind something; 1:def sink] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Can a person stand between two armchairs?",
+   "parse": "[0:ind person between->1; 1:plu armchair] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is this room spacious enough for a 6-people party?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How wide is the windowsill?",
+   "parse": "[0:def windowsill] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "What are the dimensions of this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the mattress?",
+   "parse": "[0:def mattress] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How long is the bathtub?",
+   "parse": "[0:def bathtub] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How long is the bathtub?",
+   "parse": "[0:def bathtub] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the capacity of the bathtub?",
+   "parse": "[0:def bathtub] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "What's the size of this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "What is the area of this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the table?",
+   "parse": "[0:ind something; 1:def table] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on my desk?",
+   "parse": "[0:def desk] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Can I put a couch in this room?",
+   "parse": "[0:ind couch] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "How spacious is this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "functional reasoning",
+   "question": "Is there space to hang up another poster?",
+   "parse": "[0:ind poster] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the water capacity of the turquoise cup? ",
+   "parse": "[0:def turquoise cup] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the length of the towel?",
+   "parse": "[0:def towel] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there any room to work on the desks?",
+   "parse": "[0:ind desk] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the area of this room? ",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "spatial understanding",
+   "question": "Is there room on the black counter to work on a computer?",
+   "parse": "[0:def black counter; 1:ind work computer on->0] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What is the length of the cardboard?",
+   "parse": "[0:def cardboard] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "attribute recognition",
+   "question": "Is the paper trimmer board long or short?",
+   "parse": "[0:def paper trimmer board] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "How long is the double desk with the Apple computer on it? ",
+   "parse": "[0:def double desk; 1:def apple computer on->0] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "How expansive is this library?",
+   "parse": "[0:def library] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "What's the size of the room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "answerable",
+   "category": "object state recognition",
+   "question": "Is there space in the table for me to put my computer?",
+   "parse": "[0:def table; 1:ind computer] about=0 asks=exists needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What are the length and width of the whiteboard?",
+   "parse": "[0:def whiteboard] about=0 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Preference Dependence",
+   "question": "How spacious is this room?",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  },
+  {
+   "set": "unanswerable",
+   "category": "Information Unavailable",
+   "question": "What's the area of this room? ",
+   "parse": "[] about=-1 asks=size needs=measurement"
+  }
+ ],
+ "latency_s": {
+  "median": 0.625,
+  "p95": 0.888
+ },
+ "model": "gemini-2.5-flash-lite",
+ "sample": null,
+ "questions": 3272
+}

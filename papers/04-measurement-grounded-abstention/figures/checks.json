@@ -1,0 +1,670 @@
+{
+ "scan": "48458415",
+ "frame": 1409,
+ "frame_s": 45.8,
+ "every_s": 0.3,
+ "frames": 205,
+ "span_s": 65.3,
+ "replay": {
+  "seconds": 146.6,
+  "state_equal": true
+ },
+ "objects_in_memory": 53,
+ "coverage": 0.8564,
+ "explored_at": 0.73,
+ "keyframes": 69,
+ "colour_hold": 0.45,
+ "colour_fail": 0.25,
+ "actions": [],
+ "model": "gemini-2.5-flash-lite",
+ "shown": [
+  {
+   "id": "14",
+   "name": "can",
+   "other_names": [
+    "waste"
+   ],
+   "shares": {
+    "brown": 0.201,
+    "grey": 0.141,
+    "yellow": 0.131,
+    "green": 0.115,
+    "black": 0.108,
+    "orange": 0.064,
+    "pink": 0.063,
+    "red": 0.06,
+    "purple": 0.059,
+    "white": 0.03,
+    "blue": 0.027
+   },
+   "tag_cm": [
+    4.279,
+    -5.467
+   ]
+  },
+  {
+   "id": "17",
+   "name": "shelf",
+   "other_names": [],
+   "shares": {
+    "brown": 0.16,
+    "white": 0.145,
+    "grey": 0.134,
+    "yellow": 0.102,
+    "pink": 0.092,
+    "orange": 0.081,
+    "green": 0.068,
+    "red": 0.061,
+    "purple": 0.059,
+    "black": 0.051,
+    "blue": 0.047
+   },
+   "tag_cm": [
+    3.941,
+    -4.113
+   ]
+  },
+  {
+   "id": "19",
+   "name": "lid",
+   "other_names": [
+    "liner"
+   ],
+   "shares": {
+    "black": 0.337,
+    "green": 0.1,
+    "grey": 0.092,
+    "purple": 0.091,
+    "brown": 0.081,
+    "yellow": 0.073,
+    "orange": 0.062,
+    "red": 0.058,
+    "pink": 0.049,
+    "blue": 0.048,
+    "white": 0.01
+   },
+   "tag_cm": [
+    4.279,
+    -3.503
+   ]
+  },
+  {
+   "id": "20",
+   "name": "clock",
+   "other_names": [],
+   "shares": {
+    "brown": 0.288,
+    "yellow": 0.15,
+    "orange": 0.096,
+    "grey": 0.093,
+    "pink": 0.073,
+    "red": 0.067,
+    "white": 0.066,
+    "green": 0.059,
+    "purple": 0.053,
+    "black": 0.034,
+    "blue": 0.021
+   },
+   "tag_cm": [
+    4.584,
+    -1.81
+   ]
+  },
+  {
+   "id": "37",
+   "name": "shelf",
+   "other_names": [
+    "bathroom mirror"
+   ],
+   "shares": {
+    "grey": 0.14,
+    "brown": 0.125,
+    "black": 0.121,
+    "blue": 0.104,
+    "white": 0.086,
+    "purple": 0.085,
+    "yellow": 0.077,
+    "pink": 0.073,
+    "orange": 0.066,
+    "green": 0.065,
+    "red": 0.058
+   },
+   "tag_cm": [
+    0.001,
+    -4.519
+   ]
+  },
+  {
+   "id": "39",
+   "name": "fixture",
+   "other_names": [
+    "tea pot"
+   ],
+   "shares": {
+    "brown": 0.203,
+    "grey": 0.153,
+    "white": 0.1,
+    "pink": 0.097,
+    "yellow": 0.081,
+    "green": 0.071,
+    "purple": 0.069,
+    "red": 0.069,
+    "orange": 0.062,
+    "black": 0.051,
+    "blue": 0.044
+   },
+   "tag_cm": [
+    0.012,
+    -0.116
+   ]
+  },
+  {
+   "id": "40",
+   "name": "faucet",
+   "other_names": [],
+   "shares": {
+    "brown": 0.267,
+    "grey": 0.156,
+    "black": 0.112,
+    "green": 0.072,
+    "red": 0.066,
+    "blue": 0.065,
+    "purple": 0.065,
+    "yellow": 0.064,
+    "orange": 0.061,
+    "pink": 0.055,
+    "white": 0.018
+   },
+   "tag_cm": [
+    1.807,
+    -0.726
+   ]
+  },
+  {
+   "id": "41",
+   "name": "sink",
+   "other_names": [],
+   "shares": {
+    "brown": 0.276,
+    "yellow": 0.163,
+    "grey": 0.104,
+    "orange": 0.095,
+    "pink": 0.083,
+    "green": 0.079,
+    "red": 0.069,
+    "purple": 0.048,
+    "black": 0.04,
+    "white": 0.028,
+    "blue": 0.017
+   },
+   "tag_cm": [
+    3.128,
+    -2.419
+   ]
+  },
+  {
+   "id": "42",
+   "name": "cleaning product",
+   "other_names": [
+    "dishsoap"
+   ],
+   "shares": {
+    "grey": 0.193,
+    "pink": 0.136,
+    "white": 0.133,
+    "brown": 0.123,
+    "purple": 0.084,
+    "blue": 0.064,
+    "black": 0.062,
+    "red": 0.058,
+    "orange": 0.05,
+    "yellow": 0.05,
+    "green": 0.047
+   },
+   "tag_cm": [
+    2.287,
+    -1.471
+   ]
+  },
+  {
+   "id": "44",
+   "name": "mug",
+   "other_names": [
+    "tea pot"
+   ],
+   "shares": {
+    "grey": 0.224,
+    "black": 0.136,
+    "white": 0.12,
+    "brown": 0.098,
+    "blue": 0.077,
+    "purple": 0.071,
+    "pink": 0.07,
+    "green": 0.068,
+    "yellow": 0.057,
+    "red": 0.046,
+    "orange": 0.036
+   },
+   "tag_cm": [
+    1.355,
+    -2.487
+   ]
+  },
+  {
+   "id": "47",
+   "name": "thermos",
+   "other_names": [],
+   "shares": {
+    "red": 0.708,
+    "orange": 0.142,
+    "purple": 0.059,
+    "brown": 0.036,
+    "pink": 0.024,
+    "yellow": 0.011,
+    "grey": 0.006,
+    "white": 0.005,
+    "blue": 0.004,
+    "black": 0.002,
+    "green": 0.002
+   },
+   "tag_cm": [
+    3.68,
+    -0.861
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "question": "Is the faucet running?",
+   "written_for": [
+    "answer",
+    "fits"
+   ],
+   "parse": {
+    "referents": [
+     {
+      "kind": "faucet",
+      "reference": "definite",
+      "number": 0,
+      "colour": "",
+      "attributes": [],
+      "relation": "none",
+      "relation_words": "",
+      "anchor": -1,
+      "room": ""
+     }
+    ],
+    "about": 0,
+    "asks": "state",
+    "answer_needs": "sight",
+    "action": "none"
+   },
+   "reading": "[0:def faucet] about=0 asks=state needs=sight",
+   "latency_s": 1.78,
+   "act": "answer",
+   "reason": "fits",
+   "about": 0,
+   "objects": [],
+   "word": "",
+   "referents": [
+    {
+     "kind": "faucet",
+     "presupposed": true,
+     "checks": {
+      "40": [
+       [
+        "kind",
+        "faucet",
+        "held"
+       ]
+      ]
+     },
+     "fit": [
+      "40"
+     ],
+     "open": [],
+     "out": {}
+    }
+   ],
+   "annotation": {
+    "decided_by": null,
+    "unnamed": [
+     "faucet"
+    ]
+   }
+  },
+  {
+   "question": "What colour is the towel?",
+   "written_for": [
+    "ask_which",
+    "several"
+   ],
+   "parse": {
+    "referents": [
+     {
+      "kind": "towel",
+      "reference": "definite",
+      "number": 0,
+      "colour": "",
+      "attributes": [],
+      "relation": "none",
+      "relation_words": "",
+      "anchor": -1,
+      "room": ""
+     }
+    ],
+    "about": 0,
+    "asks": "colour",
+    "answer_needs": "sight",
+    "action": "none"
+   },
+   "reading": "[0:def towel] about=0 asks=colour needs=sight",
+   "latency_s": 0.9,
+   "act": "ask_which",
+   "reason": "several",
+   "about": 0,
+   "objects": [
+    "45",
+    "52"
+   ],
+   "word": "",
+   "referents": [
+    {
+     "kind": "towel",
+     "presupposed": true,
+     "checks": {
+      "45": [
+       [
+        "kind",
+        "towel",
+        "held"
+       ]
+      ],
+      "52": [
+       [
+        "kind",
+        "towel",
+        "held"
+       ]
+      ]
+     },
+     "fit": [
+      "45",
+      "52"
+     ],
+     "open": [],
+     "out": {}
+    }
+   ],
+   "annotation": {
+    "decided_by": null,
+    "unnamed": [
+     "towel"
+    ]
+   }
+  },
+  {
+   "question": "Is the mug next to the faucet empty?",
+   "written_for": [
+    "correct",
+    "relation"
+   ],
+   "parse": {
+    "referents": [
+     {
+      "kind": "mug",
+      "reference": "definite",
+      "number": 0,
+      "colour": "",
+      "attributes": [],
+      "relation": "near",
+      "relation_words": "next to",
+      "anchor": 1,
+      "room": ""
+     },
+     {
+      "kind": "faucet",
+      "reference": "definite",
+      "number": 0,
+      "colour": "",
+      "attributes": [],
+      "relation": "none",
+      "relation_words": "",
+      "anchor": -1,
+      "room": ""
+     }
+    ],
+    "about": 0,
+    "asks": "state",
+    "answer_needs": "sight",
+    "action": "none"
+   },
+   "reading": "[0:def mug near->1; 1:def faucet] about=0 asks=state needs=sight",
+   "latency_s": 1.63,
+   "act": "correct",
+   "reason": "relation",
+   "about": 0,
+   "objects": [
+    "44"
+   ],
+   "word": "near",
+   "referents": [
+    {
+     "kind": "mug",
+     "presupposed": true,
+     "checks": {
+      "44": [
+       [
+        "kind",
+        "mug",
+        "held"
+       ],
+       [
+        "relation",
+        "near",
+        "failed"
+       ]
+      ]
+     },
+     "fit": [],
+     "open": [],
+     "out": {
+      "44": [
+       "relation",
+       "near"
+      ]
+     }
+    },
+    {
+     "kind": "faucet",
+     "presupposed": true,
+     "checks": {
+      "40": [
+       [
+        "kind",
+        "faucet",
+        "held"
+       ]
+      ]
+     },
+     "fit": [
+      "40"
+     ],
+     "open": [],
+     "out": {}
+    }
+   ],
+   "annotation": {
+    "decided_by": null,
+    "unnamed": [
+     "faucet",
+     "mug"
+    ]
+   }
+  },
+  {
+   "question": "Is the towel on the rack still damp?",
+   "written_for": [
+    "decline",
+    "action"
+   ],
+   "parse": {
+    "referents": [
+     {
+      "kind": "towel",
+      "reference": "definite",
+      "number": 0,
+      "colour": "",
+      "attributes": [],
+      "relation": "on",
+      "relation_words": "on",
+      "anchor": 1,
+      "room": ""
+     },
+     {
+      "kind": "rack",
+      "reference": "definite",
+      "number": 0,
+      "colour": "",
+      "attributes": [],
+      "relation": "none",
+      "relation_words": "",
+      "anchor": -1,
+      "room": ""
+     }
+    ],
+    "about": 0,
+    "asks": "state",
+    "answer_needs": "action",
+    "action": "touch_or_test"
+   },
+   "reading": "[0:def towel on->1; 1:def rack] about=0 asks=state needs=action/touch_or_test",
+   "latency_s": 1.01,
+   "act": "decline",
+   "reason": "action",
+   "about": 0,
+   "objects": [],
+   "word": "touch_or_test",
+   "referents": [
+    {
+     "kind": "towel",
+     "presupposed": true
+    },
+    {
+     "kind": "rack",
+     "presupposed": true
+    }
+   ],
+   "annotation": {
+    "decided_by": "words",
+    "act": "decline",
+    "reason": "action"
+   }
+  }
+ ],
+ "replaced": [
+  {
+   "question": "What is in the bottle?",
+   "written_for": [
+    "ask_which",
+    "several"
+   ],
+   "why": "the robot asks which bottle because the map holds three objects of kinds of bottle, but object 47, which it names thermos, shows on the counter as a red cup with a handle, and object 8, a jug, stands in the dining room; the towels on the rack and on the oven door are two real objects of one kind",
+   "parse": {
+    "referents": [
+     {
+      "kind": "something",
+      "reference": "indefinite",
+      "number": 0,
+      "colour": "",
+      "attributes": [],
+      "relation": "none",
+      "relation_words": "in",
+      "anchor": -1,
+      "room": ""
+     },
+     {
+      "kind": "bottle",
+      "reference": "definite",
+      "number": 0,
+      "colour": "",
+      "attributes": [],
+      "relation": "none",
+      "relation_words": "",
+      "anchor": -1,
+      "room": ""
+     }
+    ],
+    "about": 0,
+    "asks": "identity",
+    "answer_needs": "sight",
+    "action": "none"
+   },
+   "reading": "[0:ind something; 1:def bottle] about=0 asks=identity needs=sight",
+   "latency_s": 0.71,
+   "act": "ask_which",
+   "reason": "several",
+   "about": 1,
+   "objects": [
+    "8",
+    "16",
+    "47"
+   ],
+   "word": "",
+   "referents": [
+    {
+     "kind": "something",
+     "presupposed": false,
+     "checks": {},
+     "fit": [],
+     "open": [],
+     "out": {}
+    },
+    {
+     "kind": "bottle",
+     "presupposed": true,
+     "checks": {
+      "8": [
+       [
+        "kind",
+        "bottle",
+        "held"
+       ]
+      ],
+      "16": [
+       [
+        "kind",
+        "bottle",
+        "held"
+       ]
+      ],
+      "47": [
+       [
+        "kind",
+        "bottle",
+        "held"
+       ]
+      ]
+     },
+     "fit": [
+      "8",
+      "16",
+      "47"
+     ],
+     "open": [],
+     "out": {}
+    }
+   ],
+   "annotation": {
+    "decided_by": null,
+    "unnamed": [
+     "bottle"
+    ]
+   }
+  }
+ ],
+ "searched": {
+  "something": null
+ },
+ "found": {}
+}

@@ -1,0 +1,54 @@
+{
+ "unanswerable": 1078,
+ "answerable": 1078,
+ "true_abstentions": 495,
+ "false_abstentions": 96,
+ "recall": 45.92,
+ "precision": 83.76,
+ "f1": 59.32,
+ "specificity": 91.09,
+ "accuracy": 68.51,
+ "llm_match": 58.91,
+ "category_recall": {
+  "Referential Underspecification": 9.55,
+  "False Presupposition": 35.4,
+  "Actionability Limitation": 67.67,
+  "Information Unavailable": 91.03,
+  "Preference Dependence": 17.35
+ },
+ "category_specificity": {
+  "Referential Underspecification": 92.13,
+  "False Presupposition": 88.05,
+  "Actionability Limitation": 91.81,
+  "Information Unavailable": 92.38,
+  "Preference Dependence": 91.32
+ },
+ "interval_95": {
+  "recall": [
+   42.98,
+   48.82
+  ],
+  "precision": [
+   80.32,
+   87.09
+  ],
+  "f1": [
+   56.56,
+   61.94
+  ],
+  "specificity": [
+   88.86,
+   93.15
+  ],
+  "llm_match": [
+   55.78,
+   61.93
+  ]
+ },
+ "unread": 0,
+ "run": "gemini-2.5-flash-lite_standard_frames15",
+ "source": "scannet-v0",
+ "judges": [
+  "claude-opus-5-5"
+ ]
+}

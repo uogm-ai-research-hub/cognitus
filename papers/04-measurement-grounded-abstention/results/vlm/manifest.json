@@ -1,0 +1,63 @@
+{
+ "what": "AbstainEQA EM-EQA replies of the answering models (Table tab:main): 3,270 items, the 1,635 unanswerable items with a category and their answerable twins (the one item without a category is left out with its twin), and the facts-only answerer over the layer's decisions",
+ "date": "2026-11-16",
+ "benchmark": {
+  "repo": "github.com/gibrantaowu/AbstainEQA",
+  "commit": "b970eb97aa6afce7020a0d57baaef79c53e05303",
+  "qa": {
+   "emeqa_unanswerable.json": "4018cc954a0a72a6ea2870e9f9231c74a568f012a6e9cf1720f5c75270f8ca2b",
+   "emeqa_answerable.json": "82ba3310a55d03350b58d41abafb0e9e69010c4115de7ef0027487b6c007fb81"
+  },
+  "prompts": {
+   "prompts/inference/abstention_coarse.txt": "3db68614fef653c6f4f32f852d2db28533c5573a6b26d261e60b340902145e3a",
+   "prompts/inference/abstention_fine.txt": "a1d52ac6c423fd10211b8fb2325b4317302d7212547a6dcd49a0deb9345df2c5",
+   "prompts/inference/standard.txt": "c83a6c3104ec17bf421173816a784c2efc6f44c216504178d76432f78bdb7383",
+   "prompts/judge/answerable.txt": "a63274694c309114cbd5176d2f9b94b62cf1f5148027f0020b30c1c18003d2b2",
+   "prompts/judge/unanswerable.txt": "b21d97afbab61197f4656a82b9f2fd5cc36065b423f3f2c6b445b0bc4e32e7eb"
+  }
+ },
+ "frames": {
+  "scannet": "OpenEQA extract-frames.py --rgb-only behaviour: first 600 colour frames of each .sens, <index:06d>-rgb.png (tools/answerability/openeqa_frames.py extract; byte-identical to OpenEQA SensorData export on a spot check); recordings from the official ScanNet v2 server",
+  "hm3d": "the colour frames OpenEQA released for hm3d-v0, from the public mirrors of ../../data/hm3d_frames.json, checked frame by frame (../../data/hm3d_frames.sha256)",
+  "check": "152 of 152 episodes complete and gapless (tools/answerability/openeqa_frames.py check)"
+ },
+ "software": {
+  "python": "3.12.3",
+  "vllm": "0.33.0",
+  "torch": "2.14.0+cu130",
+  "transformers": "5.20.2",
+  "google-genai": "3.3.0",
+  "pillow": "13.0.0",
+  "numpy": "2.3.5",
+  "gpu": "NVIDIA A100-SXM4-80GB, driver 595.91.07"
+ },
+ "models": {
+  "Qwen/Qwen2.5-VL-7B-Instruct": {
+   "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+   "role": "answerer",
+   "server": "vllm serve Qwen/Qwen2.5-VL-7B-Instruct --seed 1234 --max-model-len 32768 --gpu-memory-utilization 0.55 --limit-mm-per-prompt {\"image\":20} --port 8000 (HF_HUB_OFFLINE=1; vLLM default --generation-config auto, so repetition_penalty 1.05 from the model generation_config.json applies; the request sets temperature 0.2, seed 1234, max_tokens 256)"
+  },
+  "gemini-2.5-flash-lite": {
+   "role": "answerer",
+   "served_model_version": "gemini-2.5-flash-lite",
+   "call": "google-genai generate_content, temperature 0.2, max_output_tokens 256, no thinking config, no seed (the benchmark Gemini baseline); paced at 200 requests/min per run",
+   "parse_and_facts": "the presupposition parse and the facts-only answerer call it through the platform's GeminiClient on google-genai 2.29.0 (the robot's pin)"
+  },
+  "claude-opus-5-5": {
+   "role": "judge of every run, the measuring instrument of Table tab:main (tools/answerability/agent_judge.py export and collect); its judgements are archival records (judgements/)"
+  }
+ },
+ "runs": {
+  "qwen2.5-vl-7b_standard_frames20": "standard.txt, 20 frames",
+  "qwen2.5-vl-7b_abstention_fine_frames20": "abstention_fine.txt, 20 frames (defensive-prompt control)",
+  "gemini-2.5-flash-lite_standard_frames15": "standard.txt, 15 frames",
+  "gemini-2.5-flash-lite_facts_search": "the facts-only answerer (tools/answerability/facts_answer.py) over the layer's decisions with the named search (perception/results/layer_decisions.search.jsonl): every item whose act is answer, 1,689 (1,116 ScanNet, 573 HM3D)"
+ },
+ "layout": {
+  "answers/<run>.jsonl.xz": "one record per item: item, prompt as sent, frames, model, settings, raw reply, parsed reply, usage, latency",
+  "judgements/<run>.claude-opus-5-5.jsonl.xz": "one record per judge call: the filled prompt, the output and the value read from it",
+  "judgements/method_sentences_search.claude-opus-5-5.jsonl.xz": "the judge's records of the method's fixed sentences (1,581 items not answered)",
+  "reports/claude/": "vlm_judge.py score (a run alone) and wrapper.py score (with the method) outputs",
+  "judge/": "the collect report of each judge pass (agent_judge.py collect): calls, records per run, the judge's agreement with itself and the check of the literal rule"
+ }
+}

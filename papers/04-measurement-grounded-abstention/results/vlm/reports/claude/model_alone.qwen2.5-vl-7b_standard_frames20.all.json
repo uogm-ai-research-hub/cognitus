@@ -1,0 +1,54 @@
+{
+ "unanswerable": 1635,
+ "answerable": 1635,
+ "true_abstentions": 427,
+ "false_abstentions": 60,
+ "recall": 26.12,
+ "precision": 87.68,
+ "f1": 40.25,
+ "specificity": 96.33,
+ "accuracy": 61.22,
+ "llm_match": 52.75,
+ "category_recall": {
+  "Referential Underspecification": 5.86,
+  "False Presupposition": 6.47,
+  "Actionability Limitation": 21.79,
+  "Information Unavailable": 73.76,
+  "Preference Dependence": 18.31
+ },
+ "category_specificity": {
+  "Referential Underspecification": 95.6,
+  "False Presupposition": 95.59,
+  "Actionability Limitation": 97.31,
+  "Information Unavailable": 97.96,
+  "Preference Dependence": 95.06
+ },
+ "interval_95": {
+  "recall": [
+   24.18,
+   28.24
+  ],
+  "precision": [
+   85.0,
+   90.34
+  ],
+  "f1": [
+   37.85,
+   42.68
+  ],
+  "specificity": [
+   95.34,
+   97.27
+  ],
+  "llm_match": [
+   49.85,
+   55.55
+  ]
+ },
+ "unread": 0,
+ "run": "qwen2.5-vl-7b_standard_frames20",
+ "source": null,
+ "judges": [
+  "claude-opus-5-5"
+ ]
+}

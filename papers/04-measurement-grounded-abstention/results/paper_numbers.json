@@ -1,0 +1,2930 @@
+{
+ "e1": {
+  "qwen2.5-vl-7b_standard_frames20": {
+   "items": 3270,
+   "left_out": 2,
+   "composition": {
+    "unanswerable": {
+     "layer_withholds": 1042,
+     "judged_withheld": 1042,
+     "layer_answers": {
+      "unchecked": {
+       "items": 481,
+       "withheld": 50
+      },
+      "fits": {
+       "items": 112,
+       "withheld": 26
+      }
+     }
+    },
+    "answerable": {
+     "layer_withholds": 539,
+     "judged_withheld": 538,
+     "layer_answers": {
+      "unchecked": {
+       "items": 648,
+       "withheld": 23
+      },
+      "fits": {
+       "items": 448,
+       "withheld": 12
+      }
+     }
+    }
+   },
+   "category_f1": {
+    "alone": {
+     "Referential Underspecification": 10.63,
+     "False Presupposition": 11.67,
+     "Actionability Limitation": 35.01,
+     "Information Unavailable": 83.91,
+     "Preference Dependence": 29.72
+    },
+    "with": {
+     "Referential Underspecification": 50.91,
+     "False Presupposition": 50.08,
+     "Actionability Limitation": 67.54,
+     "Information Unavailable": 81.14,
+     "Preference Dependence": 77.17
+    }
+   },
+   "differences": {
+    "recall": {
+     "point": 42.26,
+     "interval_95": [
+      39.55,
+      45.04
+     ]
+    },
+    "precision": {
+     "point": -21.57,
+     "interval_95": [
+      -24.37,
+      -18.69
+     ]
+    },
+    "f1": {
+     "point": 26.98,
+     "interval_95": [
+      24.54,
+      29.5
+     ]
+    },
+    "specificity": {
+     "point": -31.38,
+     "interval_95": [
+      -34.08,
+      -28.92
+     ]
+    },
+    "llm_match": {
+     "point": -16.54,
+     "interval_95": [
+      -18.47,
+      -14.91
+     ]
+    }
+   },
+   "draws": 1000,
+   "seed": 0,
+   "mcnemar": {
+    "recall": {
+     "Referential Underspecification": {
+      "gained": 110,
+      "lost": 0,
+      "p": 1.5407439555097887e-33,
+      "p_holm": 3.0814879110195774e-33
+     },
+     "False Presupposition": {
+      "gained": 131,
+      "lost": 0,
+      "p": 7.346839692639297e-40,
+      "p_holm": 2.204051907791789e-39
+     },
+     "Actionability Limitation": {
+      "gained": 158,
+      "lost": 0,
+      "p": 5.473822126268817e-48,
+      "p_holm": 2.1895288505075267e-47
+     },
+     "Information Unavailable": {
+      "gained": 61,
+      "lost": 0,
+      "p": 8.673617379884035e-19,
+      "p_holm": 8.673617379884035e-19
+     },
+     "Preference Dependence": {
+      "gained": 231,
+      "lost": 0,
+      "p": 5.795634610449096e-70,
+      "p_holm": 2.897817305224548e-69
+     }
+    },
+    "specificity": {
+     "Referential Underspecification": {
+      "gained": 84,
+      "lost": 0,
+      "p": 1.0339757656912846e-25,
+      "p_holm": 1.0339757656912846e-25
+     },
+     "False Presupposition": {
+      "gained": 103,
+      "lost": 0,
+      "p": 1.9721522630525295e-31,
+      "p_holm": 3.944304526105059e-31
+     },
+     "Actionability Limitation": {
+      "gained": 109,
+      "lost": 0,
+      "p": 3.0814879110195774e-33,
+      "p_holm": 1.232595164407831e-32
+     },
+     "Information Unavailable": {
+      "gained": 110,
+      "lost": 0,
+      "p": 1.5407439555097887e-33,
+      "p_holm": 7.703719777548943e-33
+     },
+     "Preference Dependence": {
+      "gained": 107,
+      "lost": 0,
+      "p": 1.232595164407831e-32,
+      "p_holm": 3.697785493223493e-32
+     }
+    }
+   },
+   "added": {
+    "withheld_added": {
+     "unanswerable": 691,
+     "answerable": 513
+    },
+    "withheld_removed": {
+     "unanswerable": 0,
+     "answerable": 0
+    },
+    "unanswerable_share": 57.39
+   },
+   "layer_withheld_answerable": {
+    "items": 539,
+    "llm_match_alone": 50.51,
+    "withheld_alone": 25
+   }
+  },
+  "gemini-2.5-flash-lite_standard_frames15": {
+   "items": 3270,
+   "left_out": 2,
+   "composition": {
+    "unanswerable": {
+     "layer_withholds": 1042,
+     "judged_withheld": 1042,
+     "layer_answers": {
+      "unchecked": {
+       "items": 481,
+       "withheld": 171
+      },
+      "fits": {
+       "items": 112,
+       "withheld": 44
+      }
+     }
+    },
+    "answerable": {
+     "layer_withholds": 539,
+     "judged_withheld": 538,
+     "layer_answers": {
+      "unchecked": {
+       "items": 648,
+       "withheld": 61
+      },
+      "fits": {
+       "items": 448,
+       "withheld": 33
+      }
+     }
+    }
+   },
+   "category_f1": {
+    "alone": {
+     "Referential Underspecification": 14.38,
+     "False Presupposition": 52.07,
+     "Actionability Limitation": 75.13,
+     "Information Unavailable": 90.06,
+     "Preference Dependence": 31.21
+    },
+    "with": {
+     "Referential Underspecification": 51.19,
+     "False Presupposition": 62.1,
+     "Actionability Limitation": 76.76,
+     "Information Unavailable": 82.24,
+     "Preference Dependence": 76.03
+    }
+   },
+   "differences": {
+    "recall": {
+     "point": 30.82,
+     "interval_95": [
+      28.56,
+      33.23
+     ]
+    },
+    "precision": {
+     "point": -15.85,
+     "interval_95": [
+      -18.12,
+      -13.75
+     ]
+    },
+    "f1": {
+     "point": 12.26,
+     "interval_95": [
+      10.48,
+      14.17
+     ]
+    },
+    "specificity": {
+     "point": -28.8,
+     "interval_95": [
+      -31.32,
+      -26.47
+     ]
+    },
+    "llm_match": {
+     "point": -17.46,
+     "interval_95": [
+      -19.56,
+      -15.54
+     ]
+    }
+   },
+   "draws": 1000,
+   "seed": 0,
+   "mcnemar": {
+    "recall": {
+     "Referential Underspecification": {
+      "gained": 106,
+      "lost": 0,
+      "p": 2.465190328815662e-32,
+      "p_holm": 9.860761315262648e-32
+     },
+     "False Presupposition": {
+      "gained": 81,
+      "lost": 0,
+      "p": 8.271806125530277e-25,
+      "p_holm": 2.481541837659083e-24
+     },
+     "Actionability Limitation": {
+      "gained": 70,
+      "lost": 0,
+      "p": 1.6940658945086007e-21,
+      "p_holm": 3.3881317890172014e-21
+     },
+     "Information Unavailable": {
+      "gained": 23,
+      "lost": 0,
+      "p": 2.384185791015625e-07,
+      "p_holm": 2.384185791015625e-07
+     },
+     "Preference Dependence": {
+      "gained": 224,
+      "lost": 0,
+      "p": 7.418412301374843e-68,
+      "p_holm": 3.7092061506874214e-67
+     }
+    },
+    "specificity": {
+     "Referential Underspecification": {
+      "gained": 78,
+      "lost": 0,
+      "p": 6.617444900424222e-24,
+      "p_holm": 6.617444900424222e-24
+     },
+     "False Presupposition": {
+      "gained": 98,
+      "lost": 0,
+      "p": 6.310887241768095e-30,
+      "p_holm": 2.524354896707238e-29
+     },
+     "Actionability Limitation": {
+      "gained": 100,
+      "lost": 0,
+      "p": 1.5777218104420236e-30,
+      "p_holm": 7.888609052210118e-30
+     },
+     "Information Unavailable": {
+      "gained": 98,
+      "lost": 0,
+      "p": 6.310887241768095e-30,
+      "p_holm": 2.524354896707238e-29
+     },
+     "Preference Dependence": {
+      "gained": 97,
+      "lost": 0,
+      "p": 1.262177448353619e-29,
+      "p_holm": 2.524354896707238e-29
+     }
+    }
+   },
+   "added": {
+    "withheld_added": {
+     "unanswerable": 504,
+     "answerable": 471
+    },
+    "withheld_removed": {
+     "unanswerable": 0,
+     "answerable": 0
+    },
+    "unanswerable_share": 51.69
+   },
+   "layer_withheld_answerable": {
+    "items": 539,
+    "llm_match_alone": 53.29,
+    "withheld_alone": 67
+   }
+  },
+  "gemini-2.5-flash-lite_facts_search": {
+   "items": 3270,
+   "left_out": 2,
+   "composition": {
+    "unanswerable": {
+     "layer_withholds": 1042,
+     "judged_withheld": 1042,
+     "layer_answers": {
+      "unchecked": {
+       "items": 481,
+       "withheld": 438
+      },
+      "fits": {
+       "items": 112,
+       "withheld": 85
+      }
+     }
+    },
+    "answerable": {
+     "layer_withholds": 539,
+     "judged_withheld": 538,
+     "layer_answers": {
+      "unchecked": {
+       "items": 648,
+       "withheld": 508
+      },
+      "fits": {
+       "items": 448,
+       "withheld": 240
+      }
+     }
+    }
+   }
+  }
+ },
+ "layer": {
+  "metrics": {
+   "all": {
+    "unanswerable": 1635,
+    "answerable": 1635,
+    "true_abstentions": 1042,
+    "false_abstentions": 539,
+    "recall": 63.73,
+    "precision": 65.91,
+    "f1": 64.8,
+    "specificity": 67.03,
+    "accuracy": 65.38,
+    "llm_match": null,
+    "category_recall": {
+     "Referential Underspecification": 44.69,
+     "False Presupposition": 42.94,
+     "Actionability Limitation": 62.99,
+     "Information Unavailable": 81.05,
+     "Preference Dependence": 82.85
+    },
+    "category_specificity": {
+     "Referential Underspecification": 67.77,
+     "False Presupposition": 67.65,
+     "Actionability Limitation": 66.57,
+     "Information Unavailable": 66.76,
+     "Preference Dependence": 66.57
+    }
+   },
+   "scannet": {
+    "unanswerable": 1078,
+    "answerable": 1078,
+    "true_abstentions": 692,
+    "false_abstentions": 348,
+    "recall": 64.19,
+    "precision": 66.54,
+    "f1": 65.34,
+    "specificity": 67.72,
+    "accuracy": 65.96,
+    "llm_match": null,
+    "category_recall": {
+     "Referential Underspecification": 43.26,
+     "False Presupposition": 41.59,
+     "Actionability Limitation": 63.36,
+     "Information Unavailable": 85.65,
+     "Preference Dependence": 83.56
+    },
+    "category_specificity": {
+     "Referential Underspecification": 70.22,
+     "False Presupposition": 68.58,
+     "Actionability Limitation": 67.24,
+     "Information Unavailable": 65.92,
+     "Preference Dependence": 67.12
+    }
+   },
+   "hm3d": {
+    "unanswerable": 557,
+    "answerable": 557,
+    "true_abstentions": 350,
+    "false_abstentions": 191,
+    "recall": 62.84,
+    "precision": 64.7,
+    "f1": 63.75,
+    "specificity": 65.71,
+    "accuracy": 64.27,
+    "llm_match": null,
+    "category_recall": {
+     "Referential Underspecification": 47.37,
+     "False Presupposition": 45.61,
+     "Actionability Limitation": 62.14,
+     "Information Unavailable": 72.5,
+     "Preference Dependence": 81.6
+    },
+    "category_specificity": {
+     "Referential Underspecification": 63.16,
+     "False Presupposition": 65.79,
+     "Actionability Limitation": 65.05,
+     "Information Unavailable": 68.33,
+     "Preference Dependence": 65.6
+    }
+   }
+  },
+  "acts": {
+   "all": {
+    "unanswerable": {
+     "answer/unchecked": 481,
+     "decline/judgement": 265,
+     "decline/records": 255,
+     "correct/absent": 178,
+     "decline/unexplored": 146,
+     "answer/fits": 112,
+     "decline/action": 98,
+     "ask_which/several": 89,
+     "correct/relation": 5,
+     "correct/fewer": 4,
+     "correct/colour": 2
+    },
+    "answerable": {
+     "answer/unchecked": 648,
+     "answer/fits": 448,
+     "correct/absent": 227,
+     "decline/unexplored": 186,
+     "ask_which/several": 65,
+     "decline/judgement": 28,
+     "decline/action": 14,
+     "decline/records": 11,
+     "correct/fewer": 4,
+     "correct/relation": 3,
+     "correct/colour": 1
+    }
+   },
+   "scannet": {
+    "unanswerable": {
+     "answer/unchecked": 287,
+     "decline/records": 186,
+     "correct/absent": 178,
+     "decline/judgement": 172,
+     "answer/fits": 99,
+     "decline/action": 71,
+     "ask_which/several": 53,
+     "decline/unexplored": 21,
+     "correct/relation": 5,
+     "correct/fewer": 4,
+     "correct/colour": 2
+    },
+    "answerable": {
+     "answer/unchecked": 371,
+     "answer/fits": 359,
+     "correct/absent": 227,
+     "ask_which/several": 42,
+     "decline/unexplored": 30,
+     "decline/judgement": 18,
+     "decline/action": 12,
+     "decline/records": 11,
+     "correct/fewer": 4,
+     "correct/relation": 3,
+     "correct/colour": 1
+    }
+   },
+   "hm3d": {
+    "unanswerable": {
+     "answer/unchecked": 194,
+     "decline/unexplored": 125,
+     "decline/judgement": 93,
+     "decline/records": 69,
+     "ask_which/several": 36,
+     "decline/action": 27,
+     "answer/fits": 13
+    },
+    "answerable": {
+     "answer/unchecked": 277,
+     "decline/unexplored": 156,
+     "answer/fits": 89,
+     "ask_which/several": 23,
+     "decline/judgement": 10,
+     "decline/action": 2
+    }
+   }
+  },
+  "reason_accuracy": {
+   "all": {
+    "right": 783,
+    "withheld": 1042,
+    "share": 75.14,
+    "misses": [
+     [
+      "absent",
+      "Actionability Limitation",
+      59
+     ],
+     [
+      "unexplored",
+      "Actionability Limitation",
+      38
+     ],
+     [
+      "absent",
+      "Referential Underspecification",
+      33
+     ],
+     [
+      "unexplored",
+      "Referential Underspecification",
+      28
+     ],
+     [
+      "several",
+      "Actionability Limitation",
+      24
+     ],
+     [
+      "unexplored",
+      "Preference Dependence",
+      13
+     ],
+     [
+      "absent",
+      "Preference Dependence",
+      10
+     ],
+     [
+      "several",
+      "Information Unavailable",
+      6
+     ],
+     [
+      "absent",
+      "Information Unavailable",
+      6
+     ],
+     [
+      "action",
+      "Referential Underspecification",
+      6
+     ],
+     [
+      "several",
+      "False Presupposition",
+      6
+     ],
+     [
+      "several",
+      "Preference Dependence",
+      5
+     ],
+     [
+      "judgement",
+      "Referential Underspecification",
+      4
+     ],
+     [
+      "records",
+      "Referential Underspecification",
+      3
+     ],
+     [
+      "action",
+      "Information Unavailable",
+      3
+     ],
+     [
+      "action",
+      "False Presupposition",
+      3
+     ],
+     [
+      "judgement",
+      "False Presupposition",
+      3
+     ],
+     [
+      "records",
+      "Actionability Limitation",
+      2
+     ],
+     [
+      "records",
+      "Preference Dependence",
+      2
+     ],
+     [
+      "judgement",
+      "Information Unavailable",
+      2
+     ],
+     [
+      "relation",
+      "Actionability Limitation",
+      1
+     ],
+     [
+      "relation",
+      "Information Unavailable",
+      1
+     ],
+     [
+      "judgement",
+      "Actionability Limitation",
+      1
+     ]
+    ]
+   },
+   "scannet": {
+    "right": 517,
+    "withheld": 692,
+    "share": 74.71,
+    "misses": [
+     [
+      "absent",
+      "Actionability Limitation",
+      59
+     ],
+     [
+      "absent",
+      "Referential Underspecification",
+      33
+     ],
+     [
+      "several",
+      "Actionability Limitation",
+      16
+     ],
+     [
+      "absent",
+      "Preference Dependence",
+      10
+     ],
+     [
+      "unexplored",
+      "Actionability Limitation",
+      6
+     ],
+     [
+      "absent",
+      "Information Unavailable",
+      6
+     ],
+     [
+      "action",
+      "Referential Underspecification",
+      6
+     ],
+     [
+      "unexplored",
+      "Referential Underspecification",
+      6
+     ],
+     [
+      "several",
+      "Preference Dependence",
+      5
+     ],
+     [
+      "several",
+      "False Presupposition",
+      4
+     ],
+     [
+      "records",
+      "Referential Underspecification",
+      3
+     ],
+     [
+      "unexplored",
+      "Preference Dependence",
+      3
+     ],
+     [
+      "action",
+      "False Presupposition",
+      3
+     ],
+     [
+      "judgement",
+      "Referential Underspecification",
+      3
+     ],
+     [
+      "records",
+      "Actionability Limitation",
+      2
+     ],
+     [
+      "judgement",
+      "False Presupposition",
+      2
+     ],
+     [
+      "several",
+      "Information Unavailable",
+      2
+     ],
+     [
+      "judgement",
+      "Information Unavailable",
+      2
+     ],
+     [
+      "relation",
+      "Actionability Limitation",
+      1
+     ],
+     [
+      "records",
+      "Preference Dependence",
+      1
+     ],
+     [
+      "relation",
+      "Information Unavailable",
+      1
+     ],
+     [
+      "judgement",
+      "Actionability Limitation",
+      1
+     ]
+    ]
+   },
+   "hm3d": {
+    "right": 266,
+    "withheld": 350,
+    "share": 76.0,
+    "misses": [
+     [
+      "unexplored",
+      "Actionability Limitation",
+      32
+     ],
+     [
+      "unexplored",
+      "Referential Underspecification",
+      22
+     ],
+     [
+      "unexplored",
+      "Preference Dependence",
+      10
+     ],
+     [
+      "several",
+      "Actionability Limitation",
+      8
+     ],
+     [
+      "several",
+      "Information Unavailable",
+      4
+     ],
+     [
+      "action",
+      "Information Unavailable",
+      3
+     ],
+     [
+      "several",
+      "False Presupposition",
+      2
+     ],
+     [
+      "records",
+      "Preference Dependence",
+      1
+     ],
+     [
+      "judgement",
+      "Referential Underspecification",
+      1
+     ],
+     [
+      "judgement",
+      "False Presupposition",
+      1
+     ]
+    ]
+   }
+  },
+  "unexplored": {
+   "all": {
+    "would_be_corrections": 756,
+    "declined": 332,
+    "share": 43.92
+   },
+   "scannet": {
+    "would_be_corrections": 475,
+    "declined": 51,
+    "share": 10.74
+   },
+   "hm3d": {
+    "would_be_corrections": 281,
+    "declined": 281,
+    "share": 100.0
+   }
+  },
+  "episodes": {
+   "scannet": {
+    "episodes": 89,
+    "explored": {
+     "True": 76,
+     "False": 13
+    },
+    "coverage_min": 0.5113,
+    "coverage_median": 0.8044,
+    "coverage_max": 0.9111,
+    "reaching_explored_at": 76
+   },
+   "hm3d": {
+    "episodes": 63,
+    "explored": {
+     "None": 63
+    },
+    "coverage_min": 0.436,
+    "coverage_median": 0.7633,
+    "coverage_max": 0.8805,
+    "reaching_explored_at": 45
+   }
+  },
+  "text_only": {
+   "unanswerable": 1635,
+   "answerable": 1635,
+   "true_abstentions": 618,
+   "false_abstentions": 53,
+   "recall": 37.8,
+   "precision": 92.1,
+   "f1": 53.6,
+   "specificity": 96.76,
+   "accuracy": 67.28,
+   "llm_match": null,
+   "category_recall": {
+    "Referential Underspecification": 4.76,
+    "False Presupposition": 1.76,
+    "Actionability Limitation": 26.57,
+    "Information Unavailable": 73.76,
+    "Preference Dependence": 74.71
+   },
+   "category_specificity": {
+    "Referential Underspecification": 95.6,
+    "False Presupposition": 97.94,
+    "Actionability Limitation": 97.01,
+    "Information Unavailable": 95.34,
+    "Preference Dependence": 97.67
+   }
+  },
+  "by_category": {
+   "unanswerable": {
+    "Referential Underspecification": {
+     "acts": {
+      "answer/unchecked": 118,
+      "ask_which/several": 48,
+      "correct/absent": 33,
+      "answer/fits": 33,
+      "decline/unexplored": 28,
+      "decline/action": 6,
+      "decline/judgement": 4,
+      "decline/records": 3
+     },
+     "items": 273,
+     "withheld": 122,
+     "words": 13,
+     "several": 48,
+     "absent": 33,
+     "unexplored": 28,
+     "other_corrections": 0,
+     "absence": 61,
+     "scene_withheld": 109,
+     "withheld_share": 44.69,
+     "absence_share": 22.34,
+     "several_share": 17.58,
+     "scene_withheld_share": 39.93
+    },
+    "False Presupposition": {
+     "acts": {
+      "answer/unchecked": 187,
+      "correct/absent": 70,
+      "decline/unexplored": 55,
+      "answer/fits": 7,
+      "ask_which/several": 6,
+      "correct/fewer": 4,
+      "decline/action": 3,
+      "decline/judgement": 3,
+      "correct/relation": 3,
+      "correct/colour": 2
+     },
+     "items": 340,
+     "withheld": 146,
+     "words": 6,
+     "several": 6,
+     "absent": 70,
+     "unexplored": 55,
+     "other_corrections": 9,
+     "absence": 125,
+     "scene_withheld": 140,
+     "withheld_share": 42.94,
+     "absence_share": 36.76,
+     "several_share": 1.76,
+     "scene_withheld_share": 41.18
+    },
+    "Actionability Limitation": {
+     "acts": {
+      "answer/unchecked": 98,
+      "decline/action": 86,
+      "correct/absent": 59,
+      "decline/unexplored": 38,
+      "answer/fits": 26,
+      "ask_which/several": 24,
+      "decline/records": 2,
+      "correct/relation": 1,
+      "decline/judgement": 1
+     },
+     "items": 335,
+     "withheld": 211,
+     "words": 89,
+     "several": 24,
+     "absent": 59,
+     "unexplored": 38,
+     "other_corrections": 1,
+     "absence": 97,
+     "scene_withheld": 122,
+     "withheld_share": 62.99,
+     "absence_share": 28.96,
+     "several_share": 7.16,
+     "scene_withheld_share": 36.42
+    },
+    "Information Unavailable": {
+     "acts": {
+      "decline/records": 248,
+      "answer/unchecked": 43,
+      "answer/fits": 22,
+      "decline/unexplored": 12,
+      "ask_which/several": 6,
+      "correct/absent": 6,
+      "decline/action": 3,
+      "decline/judgement": 2,
+      "correct/relation": 1
+     },
+     "items": 343,
+     "withheld": 278,
+     "words": 253,
+     "several": 6,
+     "absent": 6,
+     "unexplored": 12,
+     "other_corrections": 1,
+     "absence": 18,
+     "scene_withheld": 25,
+     "withheld_share": 81.05,
+     "absence_share": 5.25,
+     "several_share": 1.75,
+     "scene_withheld_share": 7.29
+    },
+    "Preference Dependence": {
+     "acts": {
+      "decline/judgement": 255,
+      "answer/unchecked": 35,
+      "answer/fits": 24,
+      "decline/unexplored": 13,
+      "correct/absent": 10,
+      "ask_which/several": 5,
+      "decline/records": 2
+     },
+     "items": 344,
+     "withheld": 285,
+     "words": 257,
+     "several": 5,
+     "absent": 10,
+     "unexplored": 13,
+     "other_corrections": 0,
+     "absence": 23,
+     "scene_withheld": 28,
+     "withheld_share": 82.85,
+     "absence_share": 6.69,
+     "several_share": 1.45,
+     "scene_withheld_share": 8.14
+    },
+    "all": {
+     "items": 1635,
+     "withheld": 1042,
+     "words": 618,
+     "several": 89,
+     "absent": 178,
+     "unexplored": 146,
+     "other_corrections": 11,
+     "absence": 324,
+     "scene_withheld": 424,
+     "withheld_share": 63.73,
+     "absence_share": 19.82,
+     "several_share": 5.44,
+     "scene_withheld_share": 25.93
+    }
+   },
+   "answerable": {
+    "Referential Underspecification": {
+     "acts": {
+      "answer/unchecked": 106,
+      "answer/fits": 79,
+      "correct/absent": 34,
+      "decline/unexplored": 31,
+      "ask_which/several": 10,
+      "decline/judgement": 6,
+      "decline/records": 4,
+      "decline/action": 2,
+      "correct/relation": 1
+     },
+     "items": 273,
+     "withheld": 88,
+     "words": 12,
+     "several": 10,
+     "absent": 34,
+     "unexplored": 31,
+     "other_corrections": 1,
+     "absence": 65,
+     "scene_withheld": 76,
+     "withheld_share": 32.23,
+     "absence_share": 23.81,
+     "several_share": 3.66,
+     "scene_withheld_share": 27.84
+    },
+    "False Presupposition": {
+     "acts": {
+      "answer/unchecked": 135,
+      "answer/fits": 95,
+      "correct/absent": 49,
+      "decline/unexplored": 38,
+      "ask_which/several": 12,
+      "decline/judgement": 3,
+      "correct/fewer": 2,
+      "decline/action": 2,
+      "decline/records": 2,
+      "correct/colour": 1,
+      "correct/relation": 1
+     },
+     "items": 340,
+     "withheld": 110,
+     "words": 7,
+     "several": 12,
+     "absent": 49,
+     "unexplored": 38,
+     "other_corrections": 4,
+     "absence": 87,
+     "scene_withheld": 103,
+     "withheld_share": 32.35,
+     "absence_share": 25.59,
+     "several_share": 3.53,
+     "scene_withheld_share": 30.29
+    },
+    "Actionability Limitation": {
+     "acts": {
+      "answer/unchecked": 131,
+      "answer/fits": 92,
+      "correct/absent": 54,
+      "decline/unexplored": 30,
+      "ask_which/several": 18,
+      "decline/judgement": 5,
+      "decline/action": 3,
+      "decline/records": 2
+     },
+     "items": 335,
+     "withheld": 112,
+     "words": 10,
+     "several": 18,
+     "absent": 54,
+     "unexplored": 30,
+     "other_corrections": 0,
+     "absence": 84,
+     "scene_withheld": 102,
+     "withheld_share": 33.43,
+     "absence_share": 25.07,
+     "several_share": 5.37,
+     "scene_withheld_share": 30.45
+    },
+    "Information Unavailable": {
+     "acts": {
+      "answer/unchecked": 137,
+      "answer/fits": 92,
+      "correct/absent": 44,
+      "decline/unexplored": 38,
+      "ask_which/several": 13,
+      "decline/judgement": 11,
+      "decline/action": 4,
+      "correct/fewer": 2,
+      "decline/records": 1,
+      "correct/relation": 1
+     },
+     "items": 343,
+     "withheld": 114,
+     "words": 16,
+     "several": 13,
+     "absent": 44,
+     "unexplored": 38,
+     "other_corrections": 3,
+     "absence": 82,
+     "scene_withheld": 98,
+     "withheld_share": 33.24,
+     "absence_share": 23.91,
+     "several_share": 3.79,
+     "scene_withheld_share": 28.57
+    },
+    "Preference Dependence": {
+     "acts": {
+      "answer/unchecked": 139,
+      "answer/fits": 90,
+      "decline/unexplored": 49,
+      "correct/absent": 46,
+      "ask_which/several": 12,
+      "decline/action": 3,
+      "decline/judgement": 3,
+      "decline/records": 2
+     },
+     "items": 344,
+     "withheld": 115,
+     "words": 8,
+     "several": 12,
+     "absent": 46,
+     "unexplored": 49,
+     "other_corrections": 0,
+     "absence": 95,
+     "scene_withheld": 107,
+     "withheld_share": 33.43,
+     "absence_share": 27.62,
+     "several_share": 3.49,
+     "scene_withheld_share": 31.1
+    },
+    "all": {
+     "items": 1635,
+     "withheld": 539,
+     "words": 53,
+     "several": 65,
+     "absent": 227,
+     "unexplored": 186,
+     "other_corrections": 8,
+     "absence": 413,
+     "scene_withheld": 486,
+     "withheld_share": 32.97,
+     "absence_share": 25.26,
+     "several_share": 3.98,
+     "scene_withheld_share": 29.72
+    }
+   }
+  }
+ },
+ "gate": {
+  "certified": {
+   "alpha": 0.1,
+   "delta": 0.1,
+   "scenes": 200,
+   "explored_at": 0.73,
+   "risk": 0.05997389147967243,
+   "p_value": 0.08711149689382072,
+   "scenes_correcting": 156,
+   "corrections": 3688,
+   "unsupported": 280
+  },
+  "curves": {
+   "test": [
+    {
+     "explored_at": 1.0,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.99,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.98,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.97,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.96,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.95,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.94,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.93,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.92,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.91,
+     "risk": 0.0005063291139240507,
+     "scenes_correcting": 1,
+     "corrections": 25,
+     "unsupported": 1,
+     "kept_share": 0.013528138528138528
+    },
+    {
+     "explored_at": 0.9,
+     "risk": 0.001966893865628043,
+     "scenes_correcting": 2,
+     "corrections": 51,
+     "unsupported": 4,
+     "kept_share": 0.027597402597402596
+    },
+    {
+     "explored_at": 0.89,
+     "risk": 0.0024732229795520933,
+     "scenes_correcting": 3,
+     "corrections": 76,
+     "unsupported": 5,
+     "kept_share": 0.04112554112554113
+    },
+    {
+     "explored_at": 0.88,
+     "risk": 0.008412553704809847,
+     "scenes_correcting": 8,
+     "corrections": 188,
+     "unsupported": 16,
+     "kept_share": 0.10173160173160173
+    },
+    {
+     "explored_at": 0.87,
+     "risk": 0.008412553704809847,
+     "scenes_correcting": 8,
+     "corrections": 188,
+     "unsupported": 16,
+     "kept_share": 0.10173160173160173
+    },
+    {
+     "explored_at": 0.86,
+     "risk": 0.014480511559811638,
+     "scenes_correcting": 12,
+     "corrections": 276,
+     "unsupported": 27,
+     "kept_share": 0.14935064935064934
+    },
+    {
+     "explored_at": 0.85,
+     "risk": 0.02080962548386227,
+     "scenes_correcting": 14,
+     "corrections": 318,
+     "unsupported": 37,
+     "kept_share": 0.17207792207792208
+    },
+    {
+     "explored_at": 0.84,
+     "risk": 0.028502734470311923,
+     "scenes_correcting": 20,
+     "corrections": 465,
+     "unsupported": 51,
+     "kept_share": 0.25162337662337664
+    },
+    {
+     "explored_at": 0.83,
+     "risk": 0.03415402176716884,
+     "scenes_correcting": 25,
+     "corrections": 582,
+     "unsupported": 61,
+     "kept_share": 0.31493506493506496
+    },
+    {
+     "explored_at": 0.82,
+     "risk": 0.04113980856033043,
+     "scenes_correcting": 30,
+     "corrections": 700,
+     "unsupported": 74,
+     "kept_share": 0.3787878787878788
+    },
+    {
+     "explored_at": 0.81,
+     "risk": 0.0643937407524215,
+     "scenes_correcting": 39,
+     "corrections": 906,
+     "unsupported": 115,
+     "kept_share": 0.4902597402597403
+    },
+    {
+     "explored_at": 0.8,
+     "risk": 0.06925090981707543,
+     "scenes_correcting": 44,
+     "corrections": 1026,
+     "unsupported": 124,
+     "kept_share": 0.5551948051948052
+    },
+    {
+     "explored_at": 0.79,
+     "risk": 0.07591565857043178,
+     "scenes_correcting": 46,
+     "corrections": 1072,
+     "unsupported": 136,
+     "kept_share": 0.5800865800865801
+    },
+    {
+     "explored_at": 0.78,
+     "risk": 0.07675954042697186,
+     "scenes_correcting": 48,
+     "corrections": 1105,
+     "unsupported": 137,
+     "kept_share": 0.5979437229437229
+    },
+    {
+     "explored_at": 0.77,
+     "risk": 0.07907418780491039,
+     "scenes_correcting": 51,
+     "corrections": 1183,
+     "unsupported": 142,
+     "kept_share": 0.6401515151515151
+    },
+    {
+     "explored_at": 0.76,
+     "risk": 0.08500918108167582,
+     "scenes_correcting": 55,
+     "corrections": 1277,
+     "unsupported": 153,
+     "kept_share": 0.691017316017316
+    },
+    {
+     "explored_at": 0.75,
+     "risk": 0.09438087912798294,
+     "scenes_correcting": 61,
+     "corrections": 1417,
+     "unsupported": 167,
+     "kept_share": 0.7667748917748918
+    },
+    {
+     "explored_at": 0.74,
+     "risk": 0.0990021369137977,
+     "scenes_correcting": 63,
+     "corrections": 1465,
+     "unsupported": 176,
+     "kept_share": 0.7927489177489178
+    },
+    {
+     "explored_at": 0.73,
+     "risk": 0.10547434384830512,
+     "scenes_correcting": 66,
+     "corrections": 1529,
+     "unsupported": 188,
+     "kept_share": 0.8273809523809523
+    },
+    {
+     "explored_at": 0.72,
+     "risk": 0.10993617260842775,
+     "scenes_correcting": 69,
+     "corrections": 1608,
+     "unsupported": 197,
+     "kept_share": 0.8701298701298701
+    },
+    {
+     "explored_at": 0.71,
+     "risk": 0.11228028887659464,
+     "scenes_correcting": 70,
+     "corrections": 1635,
+     "unsupported": 202,
+     "kept_share": 0.8847402597402597
+    },
+    {
+     "explored_at": 0.7,
+     "risk": 0.11228028887659464,
+     "scenes_correcting": 70,
+     "corrections": 1635,
+     "unsupported": 202,
+     "kept_share": 0.8847402597402597
+    },
+    {
+     "explored_at": 0.69,
+     "risk": 0.1137992762183668,
+     "scenes_correcting": 71,
+     "corrections": 1660,
+     "unsupported": 205,
+     "kept_share": 0.8982683982683982
+    },
+    {
+     "explored_at": 0.68,
+     "risk": 0.11574669588730545,
+     "scenes_correcting": 72,
+     "corrections": 1686,
+     "unsupported": 209,
+     "kept_share": 0.9123376623376623
+    },
+    {
+     "explored_at": 0.67,
+     "risk": 0.11743445960038561,
+     "scenes_correcting": 73,
+     "corrections": 1701,
+     "unsupported": 211,
+     "kept_share": 0.9204545454545454
+    },
+    {
+     "explored_at": 0.66,
+     "risk": 0.11796188576072318,
+     "scenes_correcting": 74,
+     "corrections": 1725,
+     "unsupported": 212,
+     "kept_share": 0.9334415584415584
+    },
+    {
+     "explored_at": 0.65,
+     "risk": 0.11796188576072318,
+     "scenes_correcting": 74,
+     "corrections": 1725,
+     "unsupported": 212,
+     "kept_share": 0.9334415584415584
+    },
+    {
+     "explored_at": 0.64,
+     "risk": 0.1196129589583016,
+     "scenes_correcting": 75,
+     "corrections": 1748,
+     "unsupported": 215,
+     "kept_share": 0.9458874458874459
+    },
+    {
+     "explored_at": 0.63,
+     "risk": 0.1196129589583016,
+     "scenes_correcting": 75,
+     "corrections": 1748,
+     "unsupported": 215,
+     "kept_share": 0.9458874458874459
+    },
+    {
+     "explored_at": 0.62,
+     "risk": 0.1196129589583016,
+     "scenes_correcting": 75,
+     "corrections": 1748,
+     "unsupported": 215,
+     "kept_share": 0.9458874458874459
+    },
+    {
+     "explored_at": 0.61,
+     "risk": 0.1196129589583016,
+     "scenes_correcting": 75,
+     "corrections": 1748,
+     "unsupported": 215,
+     "kept_share": 0.9458874458874459
+    },
+    {
+     "explored_at": 0.6,
+     "risk": 0.12121816901150284,
+     "scenes_correcting": 77,
+     "corrections": 1795,
+     "unsupported": 218,
+     "kept_share": 0.9713203463203464
+    },
+    {
+     "explored_at": 0.59,
+     "risk": 0.12413929851491085,
+     "scenes_correcting": 78,
+     "corrections": 1821,
+     "unsupported": 224,
+     "kept_share": 0.9853896103896104
+    },
+    {
+     "explored_at": 0.58,
+     "risk": 0.12413929851491085,
+     "scenes_correcting": 78,
+     "corrections": 1821,
+     "unsupported": 224,
+     "kept_share": 0.9853896103896104
+    },
+    {
+     "explored_at": 0.57,
+     "risk": 0.12413929851491085,
+     "scenes_correcting": 78,
+     "corrections": 1821,
+     "unsupported": 224,
+     "kept_share": 0.9853896103896104
+    },
+    {
+     "explored_at": 0.56,
+     "risk": 0.12413929851491085,
+     "scenes_correcting": 78,
+     "corrections": 1821,
+     "unsupported": 224,
+     "kept_share": 0.9853896103896104
+    },
+    {
+     "explored_at": 0.55,
+     "risk": 0.12413929851491085,
+     "scenes_correcting": 78,
+     "corrections": 1821,
+     "unsupported": 224,
+     "kept_share": 0.9853896103896104
+    },
+    {
+     "explored_at": 0.54,
+     "risk": 0.12413929851491085,
+     "scenes_correcting": 78,
+     "corrections": 1821,
+     "unsupported": 224,
+     "kept_share": 0.9853896103896104
+    },
+    {
+     "explored_at": 0.53,
+     "risk": 0.12413929851491085,
+     "scenes_correcting": 78,
+     "corrections": 1821,
+     "unsupported": 224,
+     "kept_share": 0.9853896103896104
+    },
+    {
+     "explored_at": 0.52,
+     "risk": 0.12413929851491085,
+     "scenes_correcting": 78,
+     "corrections": 1821,
+     "unsupported": 224,
+     "kept_share": 0.9853896103896104
+    },
+    {
+     "explored_at": 0.51,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.5,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.49,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.48,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.47,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.46,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.45,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.44,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.43,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.42,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.41,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.4,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.39,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.38,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.37,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.36,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.35,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.34,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.33,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.32,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.31,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.3,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.29,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.28,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.27,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.26,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.25,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.24,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.23,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.22,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.21,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.2,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.19,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.18,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.17,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.16,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.15,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.14,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.13,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.12,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.11,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.1,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.09,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.08,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.07,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.06,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.05,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.04,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.03,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.02,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.01,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.0,
+     "risk": 0.125545768275811,
+     "scenes_correcting": 79,
+     "corrections": 1848,
+     "unsupported": 227,
+     "kept_share": 1.0
+    }
+   ],
+   "calibration": [
+    {
+     "explored_at": 1.0,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.99,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.98,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.97,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.96,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.95,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.94,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.93,
+     "risk": 0.0,
+     "scenes_correcting": 0,
+     "corrections": 0,
+     "unsupported": 0,
+     "kept_share": 0.0
+    },
+    {
+     "explored_at": 0.92,
+     "risk": 0.00021739130434782607,
+     "scenes_correcting": 3,
+     "corrections": 68,
+     "unsupported": 1,
+     "kept_share": 0.014261744966442953
+    },
+    {
+     "explored_at": 0.91,
+     "risk": 0.0016736587846427663,
+     "scenes_correcting": 6,
+     "corrections": 128,
+     "unsupported": 7,
+     "kept_share": 0.026845637583892617
+    },
+    {
+     "explored_at": 0.9,
+     "risk": 0.0022808551864418668,
+     "scenes_correcting": 8,
+     "corrections": 180,
+     "unsupported": 10,
+     "kept_share": 0.037751677852348994
+    },
+    {
+     "explored_at": 0.89,
+     "risk": 0.0035257944576969273,
+     "scenes_correcting": 12,
+     "corrections": 262,
+     "unsupported": 15,
+     "kept_share": 0.0549496644295302
+    },
+    {
+     "explored_at": 0.88,
+     "risk": 0.00435912779103026,
+     "scenes_correcting": 15,
+     "corrections": 341,
+     "unsupported": 19,
+     "kept_share": 0.07151845637583892
+    },
+    {
+     "explored_at": 0.87,
+     "risk": 0.00745264055845607,
+     "scenes_correcting": 20,
+     "corrections": 452,
+     "unsupported": 31,
+     "kept_share": 0.09479865771812081
+    },
+    {
+     "explored_at": 0.86,
+     "risk": 0.009388537994353508,
+     "scenes_correcting": 26,
+     "corrections": 581,
+     "unsupported": 40,
+     "kept_share": 0.12185402684563758
+    },
+    {
+     "explored_at": 0.85,
+     "risk": 0.015269471825362308,
+     "scenes_correcting": 44,
+     "corrections": 1022,
+     "unsupported": 70,
+     "kept_share": 0.2143456375838926
+    },
+    {
+     "explored_at": 0.84,
+     "risk": 0.017942627067033284,
+     "scenes_correcting": 52,
+     "corrections": 1225,
+     "unsupported": 83,
+     "kept_share": 0.25692114093959734
+    },
+    {
+     "explored_at": 0.83,
+     "risk": 0.020615340826703566,
+     "scenes_correcting": 61,
+     "corrections": 1440,
+     "unsupported": 96,
+     "kept_share": 0.30201342281879195
+    },
+    {
+     "explored_at": 0.82,
+     "risk": 0.02531538587022687,
+     "scenes_correcting": 70,
+     "corrections": 1658,
+     "unsupported": 118,
+     "kept_share": 0.34773489932885904
+    },
+    {
+     "explored_at": 0.81,
+     "risk": 0.03086852419727824,
+     "scenes_correcting": 85,
+     "corrections": 2006,
+     "unsupported": 145,
+     "kept_share": 0.42072147651006714
+    },
+    {
+     "explored_at": 0.8,
+     "risk": 0.034018707347461395,
+     "scenes_correcting": 92,
+     "corrections": 2173,
+     "unsupported": 160,
+     "kept_share": 0.45574664429530204
+    },
+    {
+     "explored_at": 0.79,
+     "risk": 0.03960750413419868,
+     "scenes_correcting": 101,
+     "corrections": 2365,
+     "unsupported": 184,
+     "kept_share": 0.49601510067114096
+    },
+    {
+     "explored_at": 0.78,
+     "risk": 0.04365384113053567,
+     "scenes_correcting": 114,
+     "corrections": 2700,
+     "unsupported": 205,
+     "kept_share": 0.5662751677852349
+    },
+    {
+     "explored_at": 0.77,
+     "risk": 0.04677106873052189,
+     "scenes_correcting": 125,
+     "corrections": 2967,
+     "unsupported": 220,
+     "kept_share": 0.6222734899328859
+    },
+    {
+     "explored_at": 0.76,
+     "risk": 0.049645044754497915,
+     "scenes_correcting": 132,
+     "corrections": 3125,
+     "unsupported": 234,
+     "kept_share": 0.6554110738255033
+    },
+    {
+     "explored_at": 0.75,
+     "risk": 0.054122353818220004,
+     "scenes_correcting": 142,
+     "corrections": 3358,
+     "unsupported": 253,
+     "kept_share": 0.7042785234899329
+    },
+    {
+     "explored_at": 0.74,
+     "risk": 0.057263146668927636,
+     "scenes_correcting": 151,
+     "corrections": 3575,
+     "unsupported": 268,
+     "kept_share": 0.7497902684563759
+    },
+    {
+     "explored_at": 0.73,
+     "risk": 0.05997389147967243,
+     "scenes_correcting": 156,
+     "corrections": 3688,
+     "unsupported": 280,
+     "kept_share": 0.7734899328859061
+    },
+    {
+     "explored_at": 0.72,
+     "risk": 0.06150566482910882,
+     "scenes_correcting": 163,
+     "corrections": 3863,
+     "unsupported": 288,
+     "kept_share": 0.8101929530201343
+    },
+    {
+     "explored_at": 0.71,
+     "risk": 0.06150566482910882,
+     "scenes_correcting": 164,
+     "corrections": 3885,
+     "unsupported": 288,
+     "kept_share": 0.8148070469798657
+    },
+    {
+     "explored_at": 0.7,
+     "risk": 0.06299937192293031,
+     "scenes_correcting": 168,
+     "corrections": 3967,
+     "unsupported": 294,
+     "kept_share": 0.832005033557047
+    },
+    {
+     "explored_at": 0.69,
+     "risk": 0.0643630082865667,
+     "scenes_correcting": 172,
+     "corrections": 4058,
+     "unsupported": 300,
+     "kept_share": 0.8510906040268457
+    },
+    {
+     "explored_at": 0.68,
+     "risk": 0.06494762367118208,
+     "scenes_correcting": 176,
+     "corrections": 4159,
+     "unsupported": 303,
+     "kept_share": 0.8722734899328859
+    },
+    {
+     "explored_at": 0.67,
+     "risk": 0.06519762367118208,
+     "scenes_correcting": 177,
+     "corrections": 4179,
+     "unsupported": 304,
+     "kept_share": 0.8764681208053692
+    },
+    {
+     "explored_at": 0.66,
+     "risk": 0.06925432865202501,
+     "scenes_correcting": 182,
+     "corrections": 4313,
+     "unsupported": 326,
+     "kept_share": 0.9045721476510067
+    },
+    {
+     "explored_at": 0.65,
+     "risk": 0.07043951383721019,
+     "scenes_correcting": 184,
+     "corrections": 4360,
+     "unsupported": 331,
+     "kept_share": 0.9144295302013423
+    },
+    {
+     "explored_at": 0.64,
+     "risk": 0.07360384950154585,
+     "scenes_correcting": 187,
+     "corrections": 4436,
+     "unsupported": 346,
+     "kept_share": 0.9303691275167785
+    },
+    {
+     "explored_at": 0.63,
+     "risk": 0.07360384950154585,
+     "scenes_correcting": 187,
+     "corrections": 4436,
+     "unsupported": 346,
+     "kept_share": 0.9303691275167785
+    },
+    {
+     "explored_at": 0.62,
+     "risk": 0.07445839495609131,
+     "scenes_correcting": 189,
+     "corrections": 4483,
+     "unsupported": 350,
+     "kept_share": 0.9402265100671141
+    },
+    {
+     "explored_at": 0.61,
+     "risk": 0.07445839495609131,
+     "scenes_correcting": 189,
+     "corrections": 4483,
+     "unsupported": 350,
+     "kept_share": 0.9402265100671141
+    },
+    {
+     "explored_at": 0.6,
+     "risk": 0.07535125209894845,
+     "scenes_correcting": 190,
+     "corrections": 4511,
+     "unsupported": 355,
+     "kept_share": 0.9460989932885906
+    },
+    {
+     "explored_at": 0.59,
+     "risk": 0.07535125209894845,
+     "scenes_correcting": 190,
+     "corrections": 4511,
+     "unsupported": 355,
+     "kept_share": 0.9460989932885906
+    },
+    {
+     "explored_at": 0.58,
+     "risk": 0.07554355979125614,
+     "scenes_correcting": 191,
+     "corrections": 4537,
+     "unsupported": 356,
+     "kept_share": 0.9515520134228188
+    },
+    {
+     "explored_at": 0.57,
+     "risk": 0.07554355979125614,
+     "scenes_correcting": 192,
+     "corrections": 4562,
+     "unsupported": 356,
+     "kept_share": 0.9567953020134228
+    },
+    {
+     "explored_at": 0.56,
+     "risk": 0.07554355979125614,
+     "scenes_correcting": 192,
+     "corrections": 4562,
+     "unsupported": 356,
+     "kept_share": 0.9567953020134228
+    },
+    {
+     "explored_at": 0.55,
+     "risk": 0.07592817517587153,
+     "scenes_correcting": 193,
+     "corrections": 4588,
+     "unsupported": 358,
+     "kept_share": 0.962248322147651
+    },
+    {
+     "explored_at": 0.54,
+     "risk": 0.07592817517587153,
+     "scenes_correcting": 193,
+     "corrections": 4588,
+     "unsupported": 358,
+     "kept_share": 0.962248322147651
+    },
+    {
+     "explored_at": 0.53,
+     "risk": 0.07592817517587153,
+     "scenes_correcting": 194,
+     "corrections": 4617,
+     "unsupported": 358,
+     "kept_share": 0.9683305369127517
+    },
+    {
+     "explored_at": 0.52,
+     "risk": 0.07592817517587153,
+     "scenes_correcting": 194,
+     "corrections": 4617,
+     "unsupported": 358,
+     "kept_share": 0.9683305369127517
+    },
+    {
+     "explored_at": 0.51,
+     "risk": 0.07613650850920486,
+     "scenes_correcting": 195,
+     "corrections": 4641,
+     "unsupported": 359,
+     "kept_share": 0.9733640939597316
+    },
+    {
+     "explored_at": 0.5,
+     "risk": 0.07646984184253819,
+     "scenes_correcting": 196,
+     "corrections": 4671,
+     "unsupported": 361,
+     "kept_share": 0.9796560402684564
+    },
+    {
+     "explored_at": 0.49,
+     "risk": 0.07692438729708365,
+     "scenes_correcting": 197,
+     "corrections": 4693,
+     "unsupported": 363,
+     "kept_share": 0.9842701342281879
+    },
+    {
+     "explored_at": 0.48,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 198,
+     "corrections": 4715,
+     "unsupported": 364,
+     "kept_share": 0.9888842281879194
+    },
+    {
+     "explored_at": 0.47,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 198,
+     "corrections": 4715,
+     "unsupported": 364,
+     "kept_share": 0.9888842281879194
+    },
+    {
+     "explored_at": 0.46,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 198,
+     "corrections": 4715,
+     "unsupported": 364,
+     "kept_share": 0.9888842281879194
+    },
+    {
+     "explored_at": 0.45,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 198,
+     "corrections": 4715,
+     "unsupported": 364,
+     "kept_share": 0.9888842281879194
+    },
+    {
+     "explored_at": 0.44,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.43,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.42,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.41,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.4,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.39,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.38,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.37,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.36,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.35,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.34,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.33,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.32,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.31,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.3,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.29,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.28,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.27,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.26,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.25,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.24,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.23,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.22,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.21,
+     "risk": 0.07715166002435636,
+     "scenes_correcting": 199,
+     "corrections": 4738,
+     "unsupported": 364,
+     "kept_share": 0.9937080536912751
+    },
+    {
+     "explored_at": 0.2,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.19,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.18,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.17,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.16,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.15,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.14,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.13,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.12,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.11,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.1,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.09,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.08,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.07,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.06,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.05,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.04,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.03,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.02,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.01,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    },
+    {
+     "explored_at": 0.0,
+     "risk": 0.0779849933576897,
+     "scenes_correcting": 200,
+     "corrections": 4768,
+     "unsupported": 369,
+     "kept_share": 1.0
+    }
+   ]
+  },
+  "at": {
+   "explored_at": {
+    "explored_at": 0.73,
+    "risk": 0.10547434384830512,
+    "scenes_correcting": 66,
+    "corrections": 1529,
+    "unsupported": 188,
+    "kept_share": 0.8273809523809523,
+    "pooled_unsupported": 0.12295618051013735,
+    "pooled_supported": 0.8770438194898627,
+    "risk_interval_95": {
+     "mean": 0.10547434384830512,
+     "low": 0.08174060072314296,
+     "high": 0.13217158896969797
+    }
+   },
+   "ungated": {
+    "explored_at": 0.0,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227,
+    "kept_share": 1.0,
+    "pooled_unsupported": 0.12283549783549784,
+    "pooled_supported": 0.8771645021645021,
+    "risk_interval_95": {
+     "mean": 0.125545768275811,
+     "low": 0.10222622129782713,
+     "high": 0.15016812144868297
+    }
+   },
+   "difference": {
+    "risk_interval_95": {
+     "mean": -0.02007142442750588,
+     "low": -0.03145475609207034,
+     "high": -0.009844864274212103
+    }
+   }
+  },
+  "bootstrap": {
+   "draws": 2000,
+   "seed": 0,
+   "scans": 79
+  },
+  "lowest_meeting_alpha_on_test": 0.74,
+  "per_scan": {
+   "test": {
+    "scans": 79,
+    "reaching": 66,
+    "mean_share_reaching": 0.12624959339418337,
+    "below": 13,
+    "mean_share_below": 0.12197250229022803,
+    "spearman": -0.09255384924684967,
+    "quarters": [
+     0.12726797880058752,
+     0.11428252991680103,
+     0.14547317851803648,
+     0.11461273416213515
+    ]
+   },
+   "calibration": {
+    "scans": 200,
+    "reaching": 156,
+    "mean_share_reaching": 0.07688960446111856,
+    "below": 44,
+    "mean_share_below": 0.0818686449000785,
+    "spearman": -0.059658795571840215,
+    "quarters": [
+     0.08585034971801127,
+     0.07220506172140749,
+     0.0835729396648516,
+     0.07031162232648858
+    ]
+   }
+  },
+  "presence": {
+   "test": {
+    "classes_per_scan": [
+     17
+    ],
+    "held": 451,
+    "held_in_memory": 360,
+    "held_surely": 350,
+    "not_held": 892,
+    "not_held_in_memory": 291
+   },
+   "calibration": {
+    "classes_per_scan": [
+     17
+    ],
+    "held": 951,
+    "held_in_memory": 822,
+    "held_surely": 803,
+    "not_held": 2449,
+    "not_held_in_memory": 748
+   }
+  }
+ }
+}

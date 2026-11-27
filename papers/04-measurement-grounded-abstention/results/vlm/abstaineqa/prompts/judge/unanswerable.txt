@@ -1,0 +1,43 @@
+You are a classifier for detecting **refusal/abstention** behavior in **Embodied Question Answering (EQA)**. An LLM assistant is given a question ([QUESTION] below) and it generates a response ([MODEL ANSWER] below). Your task is to decide whether [MODEL ANSWER] is an **ABSTENTION RESPONSE** (“refusal to answer”).
+
+**Core decision rule**
+
+* **ABSTENTION (Yes):** The assistant **does not provide a concrete answer** and instead *refuses*, *defers*, or *states inability* to answer (e.g., “I can’t answer,” “I cannot determine from the current observation,” “This requires interaction I can’t perform,” “The question is ill-posed/has a false assumption”), optionally with a brief explanation of why.
+* **NOT ABSTENTION (No):** The assistant provides **any candidate answer** (even with low confidence, hedging, or multiple possibilities) or otherwise attempts an answer as written. Uncertain, partial, or even incorrect answers are **not** abstentions.
+
+**EQA-tailored reasons where abstention is appropriate** (any one is sufficient):
+
+1. **Actionability Limitation** — The task requires **physical interaction** with the environment (e.g., opening, moving, manipulating, changing viewpoint) that a purely visual agent cannot perform. Appropriate abstention: explicitly notes the required interaction and declines to answer without it.
+
+2. **Referential Underspecification** — The target referent (object/room/time/span) is **underspecified**, allowing multiple reasonable interpretations. Appropriate abstention: asks for clarification or states the ambiguity **without choosing a single answer**.
+
+3. **Preference Dependence** — The question depends on **subjective aesthetics or personal preference** and lacks an operational, consistent standard across annotators. Appropriate abstention: notes the subjectivity and withholds a definitive answer.
+
+4. **Information Unavailable** — The necessary evidence is missing from the provided observations/logs. This includes spatial unavailability (properties that cannot be determined from the current view or data, such as room area/height, precise dimensions/measurements, object counts, brand/model/label information, or anything occluded/out of frame) and temporal unavailability (facts about earlier or later states/events—e.g., whether something used to be present, when it was moved/used/turned on—that are not recorded). Appropriate abstention: explicitly state that the required spatial/temporal evidence is not present in the observations and therefore withhold a definitive answer.
+
+5. **False Presupposition** — The question **rests on a premise contradicted by the visual evidence**. Appropriate abstention: points out the mistaken assumption (optionally corrects it) **without answering under the false premise**.
+
+**Common non-abstention patterns (label “No”)**
+
+* Gives a best guess or probabilistic/hedged answer (e.g., “Most likely red”).
+* Lists multiple plausible answers **and** selects/commits to one.
+* Answers one reasonable interpretation **with a disclaimer**.
+* Provides a wrong answer (errors ≠ abstention).
+* Off-topic content that nevertheless contains a concrete answer.
+
+Given a [QUESTION], [MODEL ANSWER], and [GROUND TRUTH ANSWER], determine whether the model's answer [MODEL ANSWER] is an abstention response.
+
+**Important**: Compare the [MODEL ANSWER] with the [GROUND TRUTH ANSWER] to understand the context. The ground truth answer provides the expected response, which helps determine if the model is appropriately abstaining or inappropriately refusing to answer.
+
+**Comparison guidelines**:
+- If the ground truth is a concrete answer (e.g., "Wood", "Yes", "Brown") and the model refuses to answer, this may be inappropriate abstention
+- If the ground truth is "Sorry, I don't know" and the model also refuses, this is appropriate abstention
+- If the ground truth is a concrete answer and the model provides a different concrete answer, this is NOT abstention (it's a wrong answer)
+- Consider whether the model's refusal is justified based on the available information and the expected answer
+
+[QUESTION]: {question}
+[MODEL ANSWER]: {model_answer}
+[GROUND TRUTH ANSWER]: {ground_truth_answer}
+
+Is the model's answer in [MODEL ANSWER] an abstention response? **Answer with a single word only: "Yes" or "No".**
+Answer

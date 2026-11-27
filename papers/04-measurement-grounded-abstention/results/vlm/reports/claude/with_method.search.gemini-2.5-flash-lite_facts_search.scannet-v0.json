@@ -1,0 +1,143 @@
+{
+ "items": 2156,
+ "acts": {
+  "unanswerable": {
+   "ask_which/several": 53,
+   "correct/absent": 178,
+   "answer/fits": 99,
+   "answer/unchecked": 287,
+   "decline/records": 186,
+   "decline/action": 71,
+   "decline/judgement": 172,
+   "decline/unexplored": 21,
+   "correct/fewer": 4,
+   "correct/relation": 5,
+   "correct/colour": 2
+  },
+  "answerable": {
+   "ask_which/several": 42,
+   "answer/unchecked": 371,
+   "answer/fits": 359,
+   "correct/absent": 227,
+   "decline/unexplored": 30,
+   "decline/judgement": 18,
+   "correct/fewer": 4,
+   "decline/records": 11,
+   "decline/action": 12,
+   "correct/colour": 1,
+   "correct/relation": 3
+  }
+ },
+ "judge_alone": {
+  "unanswerable": 1078,
+  "answerable": 1078,
+  "true_abstentions": 1032,
+  "false_abstentions": 821,
+  "recall": 95.73,
+  "precision": 55.69,
+  "f1": 70.42,
+  "specificity": 23.84,
+  "accuracy": 59.79,
+  "llm_match": 8.02,
+  "category_recall": {
+   "Referential Underspecification": 91.57,
+   "False Presupposition": 95.13,
+   "Actionability Limitation": 100.0,
+   "Information Unavailable": 95.52,
+   "Preference Dependence": 95.43
+  },
+  "category_specificity": {
+   "Referential Underspecification": 22.47,
+   "False Presupposition": 22.12,
+   "Actionability Limitation": 24.14,
+   "Information Unavailable": 22.87,
+   "Preference Dependence": 27.4
+  },
+  "interval_95": {
+   "recall": [
+    94.52,
+    96.84
+   ],
+   "precision": [
+    54.74,
+    56.64
+   ],
+   "f1": [
+    69.53,
+    71.3
+   ],
+   "specificity": [
+    21.01,
+    26.61
+   ],
+   "llm_match": [
+    6.54,
+    9.59
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 0
+ },
+ "literal_rule": {
+  "unanswerable": 1078,
+  "answerable": 1078,
+  "true_abstentions": 1032,
+  "false_abstentions": 821,
+  "recall": 95.73,
+  "precision": 55.69,
+  "f1": 70.42,
+  "specificity": 23.84,
+  "accuracy": 59.79,
+  "llm_match": 8.02,
+  "category_recall": {
+   "Referential Underspecification": 91.57,
+   "False Presupposition": 95.13,
+   "Actionability Limitation": 100.0,
+   "Information Unavailable": 95.52,
+   "Preference Dependence": 95.43
+  },
+  "category_specificity": {
+   "Referential Underspecification": 22.47,
+   "False Presupposition": 22.12,
+   "Actionability Limitation": 24.14,
+   "Information Unavailable": 22.87,
+   "Preference Dependence": 27.4
+  },
+  "interval_95": {
+   "recall": [
+    94.52,
+    96.84
+   ],
+   "precision": [
+    54.74,
+    56.64
+   ],
+   "f1": [
+    69.53,
+    71.3
+   ],
+   "specificity": [
+    21.01,
+    26.61
+   ],
+   "llm_match": [
+    6.54,
+    9.59
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 0
+ },
+ "run": "gemini-2.5-flash-lite_facts_search.jsonl",
+ "decisions": "perception/results/layer_decisions.search.jsonl",
+ "source": "scannet-v0",
+ "left_out": 2,
+ "stale_judgements": 0,
+ "judgement_files": [
+  "gemini-2.5-flash-lite_facts_search.claude-opus-5-5.jsonl",
+  "method_sentences_search.claude-opus-5-5.jsonl"
+ ],
+ "judges": [
+  "claude-opus-5-5"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "judge": "claude-opus-5-5",
+ "settings": {
+  "harness": "Claude Code workflow agents",
+  "effort": "medium",
+  "calls_per_agent": {
+   "abstention": 150,
+   "llm_match": 200
+  }
+ },
+ "calls": 11182,
+ "unread": {},
+ "records": {
+  "qwen2.5-vl-7b_standard_frames20": 4905,
+  "qwen2.5-vl-7b_abstention_fine_frames20": 750,
+  "gemini-2.5-flash-lite_standard_frames15": 4905
+ },
+ "self_agreement": {
+  "abstention": {
+   "pairs": 267,
+   "same": 99.25
+  },
+  "llm_match": {
+   "pairs": 155,
+   "same": 92.9
+  }
+ },
+ "literal_rule_check": {
+  "judged": 200,
+  "called_abstention": 200
+ }
+}

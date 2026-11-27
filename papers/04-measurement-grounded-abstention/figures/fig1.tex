@@ -1,0 +1,78 @@
+% Fig. 3 (fig:coverage): one ARKitScenes scan seen from above (its floor plan by coverage, the structure above the
+% floor, the camera's path and views, and an annotated object the map never took) beside one question decided without
+% and with the coverage gate. fig1_scan.pdf (the plan, 3.4 x 3.107 in, 300 dpi), fig1_view.pdf (the inset) and every
+% number here come from tools/figures/answerability_coverage.py (fig1.json); the plan's labels are set in inches from
+% its lower left corner at fig1.json's plan.*_in places, its scale bar from plan.in_per_m; the colours below are that
+% script's COVERED, MEASURED, STRUCTURE and PATH. Needs in the preamble: \usepackage{tikz} and
+% \usetikzlibrary{arrows.meta,calc}.
+\begin{figure*}[t]
+\centering
+\definecolor{fcCovered}{RGB}{0,114,178}\definecolor{fcMeasured}{RGB}{240,228,66}%
+\definecolor{fcStructure}{RGB}{60,60,60}\definecolor{fcPath}{RGB}{110,40,130}%
+\newcommand*{\fcT}[1]{{\fontsize{7.4}{8.8}\selectfont\bfseries #1}}%
+\begin{tikzpicture}[x=1cm,y=1cm,
+  txt/.style={font=\fontsize{7}{8.4}\selectfont\sffamily,anchor=north west,align=flush left,inner sep=0pt},
+  tag/.style={font=\fontsize{7}{8.4}\selectfont\sffamily,align=flush left,inner sep=0pt},
+  frame/.style={draw=black!50,line width=.4pt,rounded corners=1.5pt,anchor=north west,inner sep=0pt},
+  flow/.style={-{Latex[length=1.5mm,width=1.2mm]},line width=.65pt,black!70},
+]
+% ---------- the plan: 3.4 x 3.107 in from (0,0) down and to the right; labels in its own inches ----------
+\node[anchor=north west,inner sep=0pt] at (0,0) {\includegraphics[width=3.4in]{figures/fig1_scan.pdf}};
+\begin{scope}[x=1in,y=1in,shift={(0,-3.107in)}]
+  % the sofa's footprint, plan.object_in: [[0.05, 2.45], [1.434, 2.97]]
+  \node[tag,anchor=west] at (.11,2.71) {\fcT{Sofa}};
+  % the nearest camera position and the footprint's nearest point, plan.nearest_in
+  \coordinate (cam) at (2.583,2.2); \coordinate (obj) at (1.427,2.45);
+  \node[tag,anchor=north,fill=white,inner sep=.7pt] at ($(cam)!.74!(obj)+(0,-.025)$) {2.25\,m};
+  % the inset: the frame that showed most of the sofa
+  \node[anchor=south west,inner sep=0pt,draw=black!50,line width=.4pt] (view) at (.02,.02)
+    {\includegraphics[height=1.04in]{figures/fig1_view.pdf}};
+  \node[txt] at (.90,1.06) {\fcT{Best view}, 50.2\,s (darker fan):\\11.5\% of the sofa shown,\\
+    where showing takes half};
+  % 1 m at plan.in_per_m
+  \draw[line width=.6pt] (.90,.14)--++(.5248,0);
+  \draw[line width=.5pt] (.90,.10)--++(0,.08) (1.4248,.10)--++(0,.08);
+  \node[tag,anchor=west] at (1.48,.14) {1\,m};
+\end{scope}
+
+% ---------- the question, the scene memory, the two decisions and the key ----------
+\node[frame,minimum width=9.15cm,minimum height=.80cm] (q) at (8.95,-.05) {};
+\node[txt] at (9.07,-.17) {\fcT{Question}\\[1pt]Where is the sofa?};
+\node[frame,minimum width=9.15cm,minimum height=1.78cm] (m) at (8.95,-1.22) {};
+\node[txt,text width=8.90cm] at (9.07,-1.34) {\fcT{Scene memory}, built by the robot's perception from the frames\\[1pt]
+  object map: 15 objects, none of them a sofa\\
+  named search over its 61 keyframes: a couch at 57.1\,s, confidence 0.34\\
+  floor plan: 768 of 1,228 measured cells covered\\
+  coverage $\kappa$ = 768/1,228 = 0.625};
+\draw[flow] (q.south)--(m.north);
+\node[frame,minimum width=4.50cm,minimum height=2.10cm] (a) at (8.95,-3.42) {};
+\node[txt,text width=4.26cm] at (9.07,-3.54) {\fcT{Without the coverage gate}\\[3pt]
+  \fcT{Answer}\\\textit{fits}\\[3pt]
+  the couch the search found is the one sofa, so the robot answers};
+\node[frame,minimum width=4.50cm,minimum height=2.10cm] (b) at (13.60,-3.42) {};
+\node[txt,text width=4.26cm] at (13.72,-3.54) {\fcT{With the coverage gate}\\[3pt]
+  \fcT{Answer}\\\textit{unchecked}\\[3pt]
+  $\kappa$ = 0.625 $<$ $\kappa^{*}$: a sofa was found, but whether it is the only one is left open};
+\draw[flow] (a.north|-m.south)--(a.north); \draw[flow] (b.north|-m.south)--(b.north);
+\begin{scope}[shift={(9.01,-6.02)}]
+  \fill[fcCovered] (0,0) rectangle (.36,-.24);       \node[txt] at (.48,-.02) {covered: $\geq$\,4 frames over $\geq$\,1\,s};
+  \fill[fcMeasured] (0,-.42) rectangle (.36,-.66);   \node[txt] at (.48,-.44) {measured, not covered};
+  \fill[fcStructure] (0,-.84) rectangle (.36,-1.08); \node[txt] at (.48,-.86) {depth 1.1 to 1.5\,m up};
+  \fill[fcStructure!30] (0,-1.26) rectangle (.36,-1.50); \node[txt] at (.48,-1.28) {depth only 0.1 to 1.1\,m up};
+  \draw[white,line width=2pt] (4.75,-.12)--(5.11,-.12); \draw[fcPath,line width=1pt] (4.75,-.12)--(5.11,-.12);
+  \fill[fcPath] (4.75,-.12) circle (.065); \fill[fcPath] (5.05,-.18) rectangle (5.17,-.06);
+  \node[txt] at (5.27,-.02) {camera path, start to end};
+  \filldraw[fill=fcPath!12,draw=fcPath,line width=.45pt] (4.75,-.54)--(5.11,-.42)--(5.11,-.66)--cycle;
+  \node[txt] at (5.27,-.44) {a frame's view, every 10\,s};
+  \draw[black,line width=1.1pt] (4.77,-.86) rectangle (5.09,-1.06); \node[txt] at (5.27,-.86) {annotated footprint};
+  \draw[black,line width=.6pt,dash pattern=on 2.5pt off 2.5pt] (4.75,-1.38)--(5.11,-1.38);
+  \node[txt] at (5.27,-1.28) {nearest camera position};
+\end{scope}
+\end{tikzpicture}
+\caption{An object that is missing from the robot's map may still be in the room. Left: an ARKitScenes scan (48018368)
+seen from above, with the cells of the floor plan coloured by coverage, the camera's path, and the footprint of an
+annotated sofa that the object map does not contain. Right: the question ``Where is the sofa?'' decided without and
+with the coverage gate. The named search finds the sofa in a keyframe, and the gate leaves open whether it is the only
+one.}
+\label{fig:coverage}
+\end{figure*}

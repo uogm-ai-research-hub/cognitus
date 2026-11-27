@@ -1,0 +1,85 @@
+% Fig. 2 (fig:chain): the method's chain, from the question and the robot's frames to the act and its reason.
+% Needs in the preamble: \usepackage{tikz} and \usetikzlibrary{arrows.meta,calc}.
+\begin{figure}[t]
+\centering
+\definecolor{chHeld}{HTML}{1B5E20}\definecolor{chFailed}{HTML}{EF5350}\definecolor{chUndec}{HTML}{BDBDBD}%
+\newcommand*{\chT}[1]{{\fontsize{7}{8.2}\selectfont\bfseries #1}}%
+% \chBox{name}{x}{y}{width}{height}{text}: a box with its top-left corner at (x,y), its text set from the top.
+\newcommand*{\chBox}[6]{%
+  \node[frame,minimum width=#4cm,minimum height=#5cm] (#1) at (#2,#3) {};
+  \node[txt,text width=#4cm-5pt] at ($(#1.north west)+(2.5pt,-2.2pt)$) {#6};}%
+\begin{tikzpicture}[
+  txt/.style={font=\fontsize{6.3}{7.4}\selectfont\sffamily,anchor=north west,align=flush left,inner sep=0pt,
+    execute at begin node={\hyphenpenalty=10000\relax\exhyphenpenalty=10000\relax}},
+  frame/.style={draw=black!50,line width=.4pt,rounded corners=1.5pt,fill=white,anchor=north west,inner sep=0pt},
+  hd/.style={txt,font=\fontsize{6.3}{7.4}\selectfont\sffamily\itshape,text=black!65},
+  lane/.style={draw=black!30,dashed,line width=.45pt,rounded corners=3pt,fill=black!3},
+  flow/.style={-{Latex[length=1.5mm,width=1.2mm]},line width=.65pt,black!70},
+  val/.style={font=\fontsize{6.3}{7}\selectfont\sffamily\bfseries,rounded corners=1pt,inner xsep=2.2pt,
+    inner ysep=1.3pt,anchor=east},
+]
+% ---------- the two lanes ----------
+\draw[lane] (0,0) rectangle (3.08,-4.72); \draw[lane] (3.24,0) rectangle (8.80,-4.72);
+\node[hd] at (.10,-.10) {Question parsing (\ref{sec:parse})};
+\node[hd] at (3.34,-.10) {Measuring the scene (\ref{sec:memory}, \ref{sec:absence})};
+
+% reading the question: it never sees the scene
+\chBox{q}{.10}{-.40}{2.88}{.42}{\chT{Question} $q$, in words}
+\chBox{lm}{.10}{-1.06}{2.88}{.92}{\chT{Language model}\\[1pt]
+  writes it into a fixed schema; never sees the scene}
+\chBox{pp}{.10}{-2.22}{2.88}{2.40}{\chT{Reading}\\[1pt]
+  per referent: category, how it is meant, number, colour, attributes, anchor relation\\[2pt]
+  which referents the question takes for granted\\[2pt]
+  what is asked, and what finding out the answer needs}
+\draw[flow] (q)--(lm); \draw[flow] (lm)--(pp);
+
+% measuring the scene: it never sees the question
+\chBox{fr}{3.34}{-.40}{5.36}{.42}{\chT{RGB-D frames} with the camera's pose}
+\chBox{det}{3.34}{-1.06}{3.11}{.92}{\chT{Open-vocabulary detector}\\[1pt]
+  prompt-free: a label and a mask for every instance}
+\chBox{rel}{6.65}{-1.06}{2.05}{.92}{\chT{Relation engine}\\[1pt]
+  on depth: held, failed or undecided}
+\chBox{trk}{3.34}{-2.22}{5.36}{.42}{\chT{Tracker}\ \ follows instances, confirms after 3 detections}
+\node[frame,draw=black!45,minimum width=5.36cm,minimum height=1.74cm] (mem) at (3.34,-2.88) {};
+\node[hd] at (3.44,-2.95) {Scene memory $\mathcal{M}$ (never sees the question)};
+\chBox{map}{3.42}{-3.24}{2.56}{.62}{\chT{Object map}\ \ objects seen 4 times over $\geq1$\,s}
+\chBox{col}{6.06}{-3.24}{2.56}{.62}{\chT{Colour shares}\ \ of 11 basic colour terms}
+\chBox{flp}{3.42}{-3.92}{2.56}{.62}{\chT{Floor plan}\ \ 10\,cm cells; coverage~$\kappa$}
+\chBox{kf}{6.06}{-3.92}{2.56}{.62}{\chT{Keyframes}\ \ $\geq0.7$\,s apart, with their detections}
+\draw[flow] (fr.south-|det.north)--(det.north); \draw[flow] (det)--(rel);
+\draw[flow] (rel.south)--(rel.south|-trk.north);
+\draw[flow] (8.40,-2.64)--(8.40,-2.88);
+
+% ---------- the checks: the only place where the two meet ----------
+\node[frame,minimum width=8.38cm,minimum height=1.50cm] (chk) at (.42,-5.12) {};
+\node[txt] at (.52,-5.20) {\chT{Three-valued checks} (\ref{sec:checks}, \ref{sec:search}, \ref{sec:absence})};
+\node[val,fill=chUndec,text=black] (vu) at (8.70,-5.30) {undecided};
+\node[val,fill=chFailed,text=black] (vf) at ($(vu.west)+(-1.2mm,0)$) {failed};
+\node[val,fill=chHeld,text=white] (vh) at ($(vf.west)+(-1.2mm,0)$) {held};
+\node[txt,text width=2.00cm] at (.52,-5.53) {\textbf{category}\\labels against the word; else a search by name};
+\node[txt,text width=1.75cm] at (2.62,-5.53) {\textbf{colour}\\colour shares against the word};
+\node[txt,text width=2.20cm] at (4.47,-5.53) {\textbf{relation}\\support chains; relations measured over time};
+\node[txt,text width=1.90cm] at (6.77,-5.53) {\textbf{coverage gate}\\explored or not:\\$\kappa\ge\kappa^{*}$};
+\draw[flow] (1.56,-4.62)--(1.56,-5.12);
+\draw[flow] (mem.south)--(mem.south|-chk.north);
+
+% ---------- the decision rule and the four acts ----------
+\node[frame,minimum width=8.80cm,minimum height=1.95cm] (rule) at (0,-7.09) {};
+\node[txt,text width=8.6cm] at (.10,-7.17) {\chT{Decision rule} (\ref{sec:rule}, Algorithm~\ref{alg:decide})\ \ four
+  tests in a fixed order; the first that applies gives the act and its reason. The first test reads only what the
+  answer needs and the actions the robot can take.};
+\draw[flow] (1.56,-6.62)--(1.56,-7.09) node[midway,right=1.5mm,txt,anchor=west] {$F_i$, $O_i$, $X_i$ for each
+  referent; explored or not};
+\draw[flow] (.28,-4.62)--(.28,-7.09);
+\chBox{aa}{.10}{-8.04}{1.58}{.92}{\chT{Answer}\\[1pt]\textit{fits, unchecked}}
+\chBox{ak}{1.76}{-8.04}{1.82}{.92}{\chT{Ask which one}\\[1pt]\textit{several}}
+\chBox{ac}{3.66}{-8.04}{2.62}{.92}{\chT{Correct the premise}\\[1pt]\textit{absent, colour, relation, fewer}}
+\chBox{ad}{6.36}{-8.04}{2.34}{.92}{\chT{Decline}\\[1pt]\textit{judgement, records, action, unexplored}}
+\chBox{am}{.10}{-9.34}{2.6}{.42}{\chT{Answering model}}
+\draw[flow] (.6,-8.96)--(.6,-9.34);
+\end{tikzpicture}
+\caption{Overview of the method, from a question and the robot's frames to an act and its reason. The labels in
+brackets name the subsections that describe each part. The question and the scene stay apart until the three-valued
+checks. Reason codes are in italics. Only an answer is passed on to the answering model.}
+\label{fig:chain}
+\end{figure}

@@ -1,0 +1,31 @@
+{
+ "what": "OpenEQA HM3D episode frames (hm3d-v0, RGB only), as OpenEQA renders them with habitat-sim, taken from two public mirrors because the links of OpenEQA's README no longer resolve",
+ "mirrors": [
+  {
+   "hf_dataset": "the-Lin/openeqa",
+   "file": "hm3d-v0.zip",
+   "commit": "b8032a4541a185f14995861d39a2b1bc8745a622",
+   "sha256": "af6ac090ddac44256c24d0eaaaeca1666d7553c876634e92ca532e8d6dbb0c21",
+   "used_for": "the frames the runs read (unzipped)"
+  },
+  {
+   "hf_dataset": "AIGeeksGroup/OpenEQA",
+   "files": "hm3d-v0/<episode>.tar (63)",
+   "commit": "9b127cf58e564fe2468bb140c10b20dd937a97f8",
+   "used_for": "byte-for-byte cross-check"
+  }
+ ],
+ "cross_check": {
+  "zip_frames": 10267,
+  "tar_frames": 10267,
+  "identical": 10267,
+  "only_zip": 0,
+  "only_tar": 0,
+  "differ": 0
+ },
+ "episodes": 63,
+ "frames": 10267,
+ "frame_sha256": "hm3d_frames.sha256 (per frame, path relative to hm3d-v0/; sha256sum -c from that folder)",
+ "layout": "<episode>/<index:05d>-rgb.png, numbered from 0 without a gap",
+ "checked": "2026-11-16T16:31:03Z"
+}

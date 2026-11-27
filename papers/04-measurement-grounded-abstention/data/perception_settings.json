@@ -1,0 +1,41 @@
+{
+ "configuration": "src/cognitus_perception/config/perception.yaml, as on the robot",
+ "detector": {
+  "model": "models/yolo/yoloe-26s-seg-pf.pt",
+  "vocabulary": [
+   ""
+  ],
+  "confidence": 0.25,
+  "image_size": 640
+ },
+ "relation_engine": "srm-v4",
+ "tracker": {
+  "min_hits": 3,
+  "max_age_s": 2.0
+ },
+ "keyframes_every_s": 0.7,
+ "name_matching": {
+  "text_encoder": "models/yolo/mobileclip_blt.ts (ultralytics v8.3.0 release asset)",
+  "name_index": "python3 -m cognitus_spatial.naming"
+ },
+ "colour_table": "w2c.txt of ColorNaming.tar (inputs.sha256)",
+ "every_s": 0.3,
+ "profiles": {
+  "scannet-v0": "scannet_structure",
+  "hm3d-v0": "hm3d_render",
+  "arkitscenes (figures)": "arkit_lidar"
+ },
+ "scannet_max_frames": 600,
+ "calibration": {
+  "alpha": 0.1,
+  "delta": 0.1,
+  "grid": "1.00 to 0.00, step 0.01",
+  "bound": "Hoeffding-Bentkus"
+ },
+ "software": {
+  "python": "3.12.3",
+  "ultralytics": "8.4.173",
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA A100-SXM4-80GB"
+ }
+}

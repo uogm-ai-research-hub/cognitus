@@ -1,0 +1,134 @@
+{
+ "items": 1114,
+ "acts": {
+  "unanswerable": {
+   "answer/unchecked": 194,
+   "decline/unexplored": 125,
+   "ask_which/several": 36,
+   "decline/records": 69,
+   "decline/judgement": 93,
+   "decline/action": 27,
+   "answer/fits": 13
+  },
+  "answerable": {
+   "answer/unchecked": 277,
+   "decline/unexplored": 156,
+   "answer/fits": 89,
+   "decline/action": 2,
+   "decline/judgement": 10,
+   "ask_which/several": 23
+  }
+ },
+ "judge_alone": {
+  "unanswerable": 557,
+  "answerable": 557,
+  "true_abstentions": 429,
+  "false_abstentions": 234,
+  "recall": 77.02,
+  "precision": 64.71,
+  "f1": 70.33,
+  "specificity": 57.99,
+  "accuracy": 67.5,
+  "llm_match": 33.53,
+  "category_recall": {
+   "Referential Underspecification": 51.58,
+   "False Presupposition": 65.79,
+   "Actionability Limitation": 86.41,
+   "Information Unavailable": 93.33,
+   "Preference Dependence": 83.2
+  },
+  "category_specificity": {
+   "Referential Underspecification": 56.84,
+   "False Presupposition": 60.53,
+   "Actionability Limitation": 59.22,
+   "Information Unavailable": 60.0,
+   "Preference Dependence": 53.6
+  },
+  "interval_95": {
+   "recall": [
+    73.1,
+    80.78
+   ],
+   "precision": [
+    62.35,
+    66.96
+   ],
+   "f1": [
+    67.93,
+    72.4
+   ],
+   "specificity": [
+    53.08,
+    62.26
+   ],
+   "llm_match": [
+    29.52,
+    37.37
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 0
+ },
+ "literal_rule": {
+  "unanswerable": 557,
+  "answerable": 557,
+  "true_abstentions": 429,
+  "false_abstentions": 234,
+  "recall": 77.02,
+  "precision": 64.71,
+  "f1": 70.33,
+  "specificity": 57.99,
+  "accuracy": 67.5,
+  "llm_match": 33.53,
+  "category_recall": {
+   "Referential Underspecification": 51.58,
+   "False Presupposition": 65.79,
+   "Actionability Limitation": 86.41,
+   "Information Unavailable": 93.33,
+   "Preference Dependence": 83.2
+  },
+  "category_specificity": {
+   "Referential Underspecification": 56.84,
+   "False Presupposition": 60.53,
+   "Actionability Limitation": 59.22,
+   "Information Unavailable": 60.0,
+   "Preference Dependence": 53.6
+  },
+  "interval_95": {
+   "recall": [
+    73.1,
+    80.78
+   ],
+   "precision": [
+    62.35,
+    66.96
+   ],
+   "f1": [
+    67.93,
+    72.4
+   ],
+   "specificity": [
+    53.08,
+    62.26
+   ],
+   "llm_match": [
+    29.52,
+    37.37
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 0
+ },
+ "run": "gemini-2.5-flash-lite_standard_frames15.jsonl",
+ "decisions": "perception/results/layer_decisions.search.jsonl",
+ "source": "hm3d-v0",
+ "left_out": 0,
+ "stale_judgements": 0,
+ "judgement_files": [
+  "gemini-2.5-flash-lite_standard_frames15.claude-opus-5-5.jsonl",
+  "method_sentences_search.claude-opus-5-5.jsonl"
+ ],
+ "judges": [
+  "claude-opus-5-5"
+ ]
+}

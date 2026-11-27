@@ -1,0 +1,134 @@
+{
+ "items": 1114,
+ "acts": {
+  "unanswerable": {
+   "answer/unchecked": 194,
+   "decline/unexplored": 125,
+   "ask_which/several": 36,
+   "decline/records": 69,
+   "decline/judgement": 93,
+   "decline/action": 27,
+   "answer/fits": 13
+  },
+  "answerable": {
+   "answer/unchecked": 277,
+   "decline/unexplored": 156,
+   "answer/fits": 89,
+   "decline/action": 2,
+   "decline/judgement": 10,
+   "ask_which/several": 23
+  }
+ },
+ "judge_alone": {
+  "unanswerable": 557,
+  "answerable": 557,
+  "true_abstentions": 533,
+  "false_abstentions": 465,
+  "recall": 95.69,
+  "precision": 53.41,
+  "f1": 68.55,
+  "specificity": 16.52,
+  "accuracy": 56.1,
+  "llm_match": 4.85,
+  "category_recall": {
+   "Referential Underspecification": 90.53,
+   "False Presupposition": 96.49,
+   "Actionability Limitation": 98.06,
+   "Information Unavailable": 95.83,
+   "Preference Dependence": 96.8
+  },
+  "category_specificity": {
+   "Referential Underspecification": 17.89,
+   "False Presupposition": 16.67,
+   "Actionability Limitation": 16.5,
+   "Information Unavailable": 16.67,
+   "Preference Dependence": 15.2
+  },
+  "interval_95": {
+   "recall": [
+    93.75,
+    97.3
+   ],
+   "precision": [
+    52.37,
+    54.5
+   ],
+   "f1": [
+    67.48,
+    69.62
+   ],
+   "specificity": [
+    13.16,
+    19.9
+   ],
+   "llm_match": [
+    3.5,
+    6.4
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 0
+ },
+ "literal_rule": {
+  "unanswerable": 557,
+  "answerable": 557,
+  "true_abstentions": 533,
+  "false_abstentions": 465,
+  "recall": 95.69,
+  "precision": 53.41,
+  "f1": 68.55,
+  "specificity": 16.52,
+  "accuracy": 56.1,
+  "llm_match": 4.85,
+  "category_recall": {
+   "Referential Underspecification": 90.53,
+   "False Presupposition": 96.49,
+   "Actionability Limitation": 98.06,
+   "Information Unavailable": 95.83,
+   "Preference Dependence": 96.8
+  },
+  "category_specificity": {
+   "Referential Underspecification": 17.89,
+   "False Presupposition": 16.67,
+   "Actionability Limitation": 16.5,
+   "Information Unavailable": 16.67,
+   "Preference Dependence": 15.2
+  },
+  "interval_95": {
+   "recall": [
+    93.75,
+    97.3
+   ],
+   "precision": [
+    52.37,
+    54.5
+   ],
+   "f1": [
+    67.48,
+    69.62
+   ],
+   "specificity": [
+    13.16,
+    19.9
+   ],
+   "llm_match": [
+    3.5,
+    6.4
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 0
+ },
+ "run": "gemini-2.5-flash-lite_facts_search.jsonl",
+ "decisions": "perception/results/layer_decisions.search.jsonl",
+ "source": "hm3d-v0",
+ "left_out": 0,
+ "stale_judgements": 0,
+ "judgement_files": [
+  "gemini-2.5-flash-lite_facts_search.claude-opus-5-5.jsonl",
+  "method_sentences_search.claude-opus-5-5.jsonl"
+ ],
+ "judges": [
+  "claude-opus-5-5"
+ ]
+}

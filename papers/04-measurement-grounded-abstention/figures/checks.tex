@@ -1,0 +1,100 @@
+% Fig. 1 (fig:checks): one frame of an ARKitScenes scan with the scene memory's objects, beside four questions read by
+% the robot's language model, their three-valued checks and the act and reason the rule returns. checks_frame.pdf
+% (8.4 cm wide, 300 dpi), the \ckTag lines and every number and decision here come from
+% tools/figures/answerability_checks.py (checks.json); the chip colours are Fig. 2's. Needs in the preamble:
+% \usepackage{tikz} and \usetikzlibrary{calc}.
+\begin{figure*}[t]
+\centering
+\definecolor{chHeld}{HTML}{1B5E20}\definecolor{chFailed}{HTML}{EF5350}\definecolor{chUndec}{HTML}{BDBDBD}%
+% the basic colour terms of a tag's bar (orange is left out: it marks projected values in this draft)
+\definecolor{ckblack}{HTML}{1A1A1A}\definecolor{ckblue}{HTML}{2F5FD0}\definecolor{ckbrown}{HTML}{8B5A2B}%
+\definecolor{ckgrey}{HTML}{9E9E9E}\definecolor{ckgreen}{HTML}{43A047}\definecolor{ckpink}{HTML}{F48FB1}%
+\definecolor{ckpurple}{HTML}{8E44AD}\definecolor{ckred}{HTML}{D32F2F}\definecolor{ckwhite}{HTML}{FFFFFF}%
+\definecolor{ckyellow}{HTML}{FDD835}%
+\newcommand*{\ckT}[1]{{\fontsize{7}{8.2}\selectfont\bfseries #1}}%
+% \ckBar{term}{length}: the largest share as a bar of 0.5 cm for a share of 1, with a tick at h = 0.45.
+\newcommand*{\ckBar}[2]{\makebox[0pt][l]{\textcolor{black!15}{\rule{.5cm}{.9mm}}}%
+  \makebox[0pt][l]{\textcolor{ck#1}{\rule{#2cm}{.9mm}}}\makebox[0pt][l]{\hspace{.225cm}\rule[-.3mm]{.3pt}{1.5mm}}%
+  \hspace{.5cm}}%
+% \ckTag{x}{y}{id}{name}{term}{share}{bar length}: an object's tag, its top-left corner at (x,y).
+\newcommand*{\ckTag}[7]{\node[tag] at (#1,#2) {\textbf{#3}\,#4\\
+  \if\relax\detokenize{#5}\relax no lit frame\else\ckBar{#5}{#7}\,#5 #6\fi};}%
+% \ckNext{name}{after}{style}{gap}{text}: a node on the baseline of node <after>, <gap> to its right.
+\newcommand*{\ckNext}[5]{\node[#3,anchor=base west] (#1) at ($(#2.base east)+(#4,0)$) {#5};}%
+\begin{tikzpicture}[x=1cm,y=1cm,
+  txt/.style={font=\fontsize{6.3}{7.4}\selectfont\sffamily,anchor=north west,align=flush left,inner sep=0pt},
+  hd/.style={txt,font=\fontsize{6.3}{7.4}\selectfont\sffamily\itshape,text=black!65},
+  frame/.style={draw=black!50,line width=.4pt,rounded corners=1.5pt,anchor=north west,inner sep=0pt},
+  tag/.style={anchor=north west,fill=white,fill opacity=.88,text opacity=1,draw=black!45,line width=.3pt,
+    rounded corners=.8pt,inner xsep=1.6pt,inner ysep=1.2pt,align=left,font=\fontsize{6}{6.9}\selectfont\sffamily},
+  oid/.style={font=\fontsize{6.3}{7}\selectfont\sffamily\bfseries,inner sep=0pt},
+  chip/.style={font=\fontsize{6.3}{7}\selectfont\sffamily\bfseries,rounded corners=1pt,inner xsep=2.2pt,
+    inner ysep=1.3pt},
+  held/.style={chip,fill=chHeld,text=white}, failed/.style={chip,fill=chFailed,text=black},
+  undec/.style={chip,fill=chUndec,text=black},
+]
+% ---------- the frame and the scene memory's objects in it ----------
+\node[anchor=north west,inner sep=0pt] at (0,0) {\includegraphics[width=8.4cm]{figures/checks_frame.pdf}};
+\ckTag{4.28}{-5.47}{14}{can}{brown}{0.20}{0.101}
+\ckTag{3.94}{-4.11}{17}{shelf}{brown}{0.16}{0.080}
+\ckTag{4.28}{-3.50}{19}{lid}{black}{0.34}{0.169}
+\ckTag{4.58}{-1.81}{20}{clock}{brown}{0.29}{0.144}
+\ckTag{0.00}{-4.52}{37}{shelf}{grey}{0.14}{0.070}
+\ckTag{0.01}{-0.12}{39}{fixture}{brown}{0.20}{0.102}
+\ckTag{1.81}{-0.73}{40}{faucet}{brown}{0.27}{0.134}
+\ckTag{3.13}{-2.42}{41}{sink}{brown}{0.28}{0.138}
+\ckTag{2.29}{-1.47}{42}{cleaning product}{grey}{0.19}{0.097}
+\ckTag{1.35}{-2.49}{44}{mug}{grey}{0.22}{0.112}
+\ckTag{3.68}{-0.86}{47}{thermos}{red}{0.71}{0.354}
+
+% ---------- the questions, their checks and the acts ----------
+\node[hd] at (8.65,-.05) {Scene memory: 53 objects; coverage $\kappa = 0.856 \ge \kappa^{*}$, explored};
+\node[undec,anchor=north east] (vu) at (18.10,-.01) {undecided};
+\node[failed,anchor=north east] (vf) at ($(vu.north west)+(-1.2mm,0)$) {failed};
+\node[held,anchor=north east] at ($(vf.north west)+(-1.2mm,0)$) {held};
+% Q1 to Q4: written before any was run; the readings, checks, acts and reasons are those of checks.json
+\node[frame,minimum width=9.45cm,minimum height=1.40cm] at (8.65,-0.40) {};
+\node[txt] at (8.77,-0.49) {\ckT{``Is the faucet running?''}};
+\node[txt,anchor=north east] at (17.98,-0.49) {\ckT{Answer}\enspace{\fontsize{7}{8.2}\selectfont\itshape fits}};
+\node[txt,text=black!65] at (8.77,-0.81) {Read as: faucet (one particular); asks a state; needs sight};
+\node[oid,anchor=base west] (o1) at (8.77,-1.29) {40};
+\ckNext{o2}{o1}{held}{2pt}{faucet}
+\node[txt] at (8.77,-1.47) {One object fits, and the scene is explored: object 40 is the faucet meant.};
+\node[frame,minimum width=9.45cm,minimum height=1.40cm] at (8.65,-1.90) {};
+\node[txt] at (8.77,-1.99) {\ckT{``What colour is the towel?''}};
+\node[txt,anchor=north east] at (17.98,-1.99) {\ckT{Ask which one}\enspace{\fontsize{7}{8.2}\selectfont\itshape
+  several}};
+\node[txt,text=black!65] at (8.77,-2.31) {Read as: towel (one particular); asks a colour; needs sight};
+\node[oid,anchor=base west] (o1) at (8.77,-2.79) {45};
+\ckNext{o2}{o1}{held}{2pt}{towel}
+\ckNext{o3}{o2}{oid}{7pt}{52}
+\ckNext{o4}{o3}{held}{2pt}{towel}
+\node[txt] at (8.77,-2.97) {Two objects fit, the towel on the rack and the one on the oven door: the robot asks
+  which.};
+\node[frame,minimum width=9.45cm,minimum height=1.40cm] at (8.65,-3.40) {};
+\node[txt] at (8.77,-3.49) {\ckT{``Is the mug next to the faucet empty?''}};
+\node[txt,anchor=north east] at (17.98,-3.49) {\ckT{Correct the premise}\enspace{\fontsize{7}{8.2}\selectfont\itshape
+  relation}};
+\node[txt,text=black!65] at (8.77,-3.81) {Read as: mug (one particular) near faucet (one particular);
+  asks a state; needs sight};
+\node[oid,anchor=base west] (o1) at (8.77,-4.29) {44};
+\ckNext{o2}{o1}{held}{2pt}{mug}
+\ckNext{o3}{o2}{failed}{2pt}{near}
+\ckNext{o4}{o3}{oid}{7pt}{40}
+\ckNext{o5}{o4}{held}{2pt}{faucet}
+\node[txt] at (8.77,-4.47) {Mug 44, the only mug, was measured not near faucet 40, the only faucet: no mug fits.};
+\node[frame,minimum width=9.45cm,minimum height=1.40cm] at (8.65,-4.90) {};
+\node[txt] at (8.77,-4.99) {\ckT{``Is the towel on the rack still damp?''}};
+\node[txt,anchor=north east] at (17.98,-4.99) {\ckT{Decline}\enspace{\fontsize{7}{8.2}\selectfont\itshape action}};
+\node[txt,text=black!65] at (8.77,-5.31) {Read as: towel (one particular) on rack (one particular);
+  asks a state; needs an action: touch or test};
+\node[txt,anchor=base west,font=\fontsize{6.3}{7.4}\selectfont\sffamily\itshape,text=black!65] at (8.77,-5.79)
+  {no check is made: the words decide};
+\node[txt] at (8.77,-5.97) {Damp is found out only by touch, and no tool of the robot acts on an object.};
+\end{tikzpicture}
+\caption{The four acts on one scene. Left: a frame of an ARKitScenes scan (48458415) with the objects of the scene
+memory outlined. Each tag gives the object's number, the detector's label and its dominant colour. Right: four
+questions with their premises as the language model reads them, the results of the checks (held, failed or undecided),
+and the act that the rule chooses, with its reason in italics. The two towels lie outside this frame.}
+\label{fig:checks}
+\end{figure*}

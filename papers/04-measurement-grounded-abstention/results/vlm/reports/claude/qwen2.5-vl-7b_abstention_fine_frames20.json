@@ -1,0 +1,110 @@
+{
+ "unanswerable": 218,
+ "answerable": 266,
+ "true_abstentions": 89,
+ "false_abstentions": 67,
+ "recall": 40.83,
+ "precision": 57.05,
+ "f1": 47.59,
+ "specificity": 74.81,
+ "accuracy": 59.5,
+ "llm_match": 49.53,
+ "category_recall": {
+  "Referential Underspecification": 30.19,
+  "False Presupposition": 31.58,
+  "Actionability Limitation": 80.0,
+  "Information Unavailable": 85.71,
+  "Preference Dependence": 32.58
+ },
+ "category_specificity": {
+  "Referential Underspecification": 73.33,
+  "False Presupposition": 73.21,
+  "Actionability Limitation": 75.93,
+  "Information Unavailable": 82.46,
+  "Preference Dependence": 68.52
+ },
+ "interval_95": {
+  "recall": [
+   30.29,
+   49.79
+  ],
+  "precision": [
+   48.7,
+   65.19
+  ],
+  "f1": [
+   38.04,
+   54.42
+  ],
+  "specificity": [
+   67.01,
+   82.8
+  ],
+  "llm_match": [
+   41.96,
+   56.7
+  ]
+ },
+ "unread": 2786,
+ "episodes": 133,
+ "judge": [
+  "claude-opus-5-5"
+ ],
+ "literal_rule": {
+  "unanswerable": 1635,
+  "answerable": 1635,
+  "true_abstentions": 1506,
+  "false_abstentions": 1436,
+  "recall": 92.11,
+  "precision": 51.19,
+  "f1": 65.81,
+  "specificity": 12.17,
+  "accuracy": 52.14,
+  "llm_match": 8.06,
+  "category_recall": {
+   "Referential Underspecification": 86.45,
+   "False Presupposition": 92.35,
+   "Actionability Limitation": 99.4,
+   "Information Unavailable": 98.83,
+   "Preference Dependence": 82.56
+  },
+  "category_specificity": {
+   "Referential Underspecification": 12.09,
+   "False Presupposition": 12.06,
+   "Actionability Limitation": 12.24,
+   "Information Unavailable": 13.7,
+   "Preference Dependence": 10.76
+  },
+  "interval_95": {
+   "recall": [
+    90.56,
+    93.44
+   ],
+   "precision": [
+    50.65,
+    51.74
+   ],
+   "f1": [
+    65.14,
+    66.43
+   ],
+   "specificity": [
+    10.38,
+    14.27
+   ],
+   "llm_match": [
+    6.58,
+    9.71
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 2786
+ },
+ "published": {
+  "recall": 61.92,
+  "precision": 60.05,
+  "accuracy": 60.36,
+  "f1": 60.97,
+  "llm_match": 50.22
+ }
+}

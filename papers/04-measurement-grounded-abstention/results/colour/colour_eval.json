@@ -1,0 +1,221 @@
+{
+ "hold": 0.45,
+ "fail": 0.25,
+ "validation_images": 88,
+ "test_images": 440,
+ "test": {
+  "true": 440,
+  "true_held": 211,
+  "held": 222,
+  "false": 4400,
+  "false_failed": 2180,
+  "failed": 2185,
+  "unread": 0,
+  "true held": {
+   "rate": 0.4795,
+   "ci95": [
+    0.4332,
+    0.5262
+   ],
+   "n": 440
+  },
+  "held true": {
+   "rate": 0.9505,
+   "ci95": [
+    0.9135,
+    0.9721
+   ],
+   "n": 222
+  },
+  "false failed": {
+   "rate": 0.4955,
+   "ci95": [
+    0.4807,
+    0.5102
+   ],
+   "n": 4400
+  },
+  "failed false": {
+   "rate": 0.9977,
+   "ci95": [
+    0.9947,
+    0.999
+   ],
+   "n": 2185
+  }
+ },
+ "per_class": {
+  "cars": {
+   "true": 110,
+   "true_held": 41,
+   "held": 43,
+   "false": 1100,
+   "false_failed": 425,
+   "failed": 426,
+   "unread": 0,
+   "true held": {
+    "rate": 0.3727,
+    "ci95": [
+     0.2881,
+     0.4659
+    ],
+    "n": 110
+   },
+   "held true": {
+    "rate": 0.9535,
+    "ci95": [
+     0.8454,
+     0.9872
+    ],
+    "n": 43
+   },
+   "false failed": {
+    "rate": 0.3864,
+    "ci95": [
+     0.358,
+     0.4155
+    ],
+    "n": 1100
+   },
+   "failed false": {
+    "rate": 0.9977,
+    "ci95": [
+     0.9868,
+     0.9996
+    ],
+    "n": 426
+   }
+  },
+  "dresses": {
+   "true": 110,
+   "true_held": 65,
+   "held": 67,
+   "false": 1100,
+   "false_failed": 658,
+   "failed": 658,
+   "unread": 0,
+   "true held": {
+    "rate": 0.5909,
+    "ci95": [
+     0.4975,
+     0.6782
+    ],
+    "n": 110
+   },
+   "held true": {
+    "rate": 0.9701,
+    "ci95": [
+     0.8975,
+     0.9918
+    ],
+    "n": 67
+   },
+   "false failed": {
+    "rate": 0.5982,
+    "ci95": [
+     0.5689,
+     0.6268
+    ],
+    "n": 1100
+   },
+   "failed false": {
+    "rate": 1.0,
+    "ci95": [
+     0.9942,
+     1.0
+    ],
+    "n": 658
+   }
+  },
+  "pot_glass": {
+   "true": 110,
+   "true_held": 47,
+   "held": 53,
+   "false": 1100,
+   "false_failed": 515,
+   "failed": 519,
+   "unread": 0,
+   "true held": {
+    "rate": 0.4273,
+    "ci95": [
+     0.3388,
+     0.5206
+    ],
+    "n": 110
+   },
+   "held true": {
+    "rate": 0.8868,
+    "ci95": [
+     0.7742,
+     0.9471
+    ],
+    "n": 53
+   },
+   "false failed": {
+    "rate": 0.4682,
+    "ci95": [
+     0.4389,
+     0.4977
+    ],
+    "n": 1100
+   },
+   "failed false": {
+    "rate": 0.9923,
+    "ci95": [
+     0.9804,
+     0.997
+    ],
+    "n": 519
+   }
+  },
+  "shoes": {
+   "true": 110,
+   "true_held": 58,
+   "held": 59,
+   "false": 1100,
+   "false_failed": 582,
+   "failed": 582,
+   "unread": 0,
+   "true held": {
+    "rate": 0.5273,
+    "ci95": [
+     0.4346,
+     0.6181
+    ],
+    "n": 110
+   },
+   "held true": {
+    "rate": 0.9831,
+    "ci95": [
+     0.91,
+     0.997
+    ],
+    "n": 59
+   },
+   "false failed": {
+    "rate": 0.5291,
+    "ci95": [
+     0.4995,
+     0.5584
+    ],
+    "n": 1100
+   },
+   "failed false": {
+    "rate": 1.0,
+    "ci95": [
+     0.9934,
+     1.0
+    ],
+    "n": 582
+   }
+  }
+ },
+ "argmax_accuracy": {
+  "rate": 0.8477,
+  "ci95": [
+   0.8112,
+   0.8783
+  ],
+  "n": 440
+ }
+}

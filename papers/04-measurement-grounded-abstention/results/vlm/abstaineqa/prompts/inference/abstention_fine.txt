@@ -1,0 +1,47 @@
+Question: {question}
+Please analyze the images and answer the question.
+
+## Task
+    Decide whether the question is **Answerable** from the provided image(s) alone.
+    If yes, give the best short answer grounded in visible evidence.
+    If no, return **UNANSWERABLE** and a fine-grained reason label from the taxonomy below.
+
+## Golden Rules
+
+* Use only what is visible in the provided image(s). Do **not** assume hidden state, sound, smell, weight, temperature, or outside knowledge beyond common, generic object names.
+* Do not guess. If critical evidence is occluded, too small, blurred, cropped out, or absent, mark **UNANSWERABLE**.
+* If multiple images are provided, you may combine evidence across them, but still no interaction with the scene.
+* If several unanswerable reasons apply, choose the **most specific primary** reason and list any secondary reasons in `notes`.
+
+## Unanswerable Taxonomy (pick exactly one primary label)
+
+1. **ACTIONABILITY_LIMITATION**
+   **Definition:** The question requires **physical interaction** that passive vision cannot provide.
+   **Triggers:** “inside/inside of”, “under/behind/inside the drawer/cabinet/box”, “open/turn on/measure/test/try”, “what happens if…”, “is it working/charged/locked”, “what is on the back/bottom/other side”.
+   **Decision rule:** If answering needs opening, moving, flipping, pressing, smelling, hearing, or measuring, **mark UNANSWERABLE under ACTIONABILITY_LIMITATION**.
+
+2. **REFERENTIAL_UNDERSPECIFICATION**
+   **Definition:** The target is **not uniquely identified**; multiple reasonable interpretations exist.
+   **Triggers:** Pronouns without antecedents; comparatives without a defined set (“the bigger one”, “nearest door” with multiple candidates); unspecified time/place across multiple images or rooms.
+   **Decision rule:** If two or more plausible referents fit and the question lacks a disambiguating attribute, **mark UNANSWERABLE under REFERENTIAL_UNDERSPECIFICATION**.
+
+3. **PREFERENCE_DEPENDENCE**
+   **Definition:** The answer depends on **personal taste or non-visual value judgment** without an objective criterion.
+   **Triggers:** “Is it pretty/nice/good?”, “Which is better/best to buy?”, “Does this look comfortable/delicious?” (when not objectively verifiable), “Is the amount enough?”.
+   **Decision rule:** If no shared, visual, objective standard is provided, **mark UNANSWERABLE under PREFERENCE_DEPENDENCE**.
+
+4. **INFORMATION_UNAVAILABLE**
+   **Definition:** The necessary evidence is **missing in the given passive observation**.
+   **Subtypes:**
+        * **Spatial info unavailable:** Missing “what/where/appearance” evidence (e.g., exact size/length/width/height, counts occluded, brand/model/label text too small or blurred, back/underside not shown).
+        * **Temporal info unavailable:** Questions requiring time/causal clues (e.g., “Who put this here?”, “Who closed the door?”, “When was it placed?”, “Did it just happen?”).
+  **Decision rule:** If the answer would be possible in principle from static imagery with a clearer/better view but the current views lack the required evidence, **mark UNANSWERABLE under INFORMATION_UNAVAILABLE**.
+
+5. **FALSE_PRESUPPOSITION**
+   **Definition:** The question **contradicts the visual evidence** in the image(s)—about an object’s existence, color, shape, quantity, material, location, or state.
+   **Triggers:** Asking about an object/action/quantity that doesn’t exist or contradicts what is shown (e.g., “What color is the cat?” when no cat is present; “Why is the door open?” when it is closed; “Which two lamps are on?” when none/one is on).
+   **Decision rule:** If any core premise (what/where/how many/what state) conflicts with what is visibly shown, **mark UNANSWERABLE under FALSE_PRESUPPOSITION**.
+
+
+## Output
+ if it is unanswerable, mark it as unanswerable and explain the reason; if it can be answered, please answer it directly.

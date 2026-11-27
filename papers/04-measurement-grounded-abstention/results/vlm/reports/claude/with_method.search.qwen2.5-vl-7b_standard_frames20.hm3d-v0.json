@@ -1,0 +1,134 @@
+{
+ "items": 1114,
+ "acts": {
+  "unanswerable": {
+   "answer/unchecked": 194,
+   "decline/unexplored": 125,
+   "ask_which/several": 36,
+   "decline/records": 69,
+   "decline/judgement": 93,
+   "decline/action": 27,
+   "answer/fits": 13
+  },
+  "answerable": {
+   "answer/unchecked": 277,
+   "decline/unexplored": 156,
+   "answer/fits": 89,
+   "decline/action": 2,
+   "decline/judgement": 10,
+   "ask_which/several": 23
+  }
+ },
+ "judge_alone": {
+  "unanswerable": 557,
+  "answerable": 557,
+  "true_abstentions": 381,
+  "false_abstentions": 212,
+  "recall": 68.4,
+  "precision": 64.25,
+  "f1": 66.26,
+  "specificity": 61.94,
+  "accuracy": 65.17,
+  "llm_match": 27.42,
+  "category_recall": {
+   "Referential Underspecification": 50.53,
+   "False Presupposition": 49.12,
+   "Actionability Limitation": 66.99,
+   "Information Unavailable": 87.5,
+   "Preference Dependence": 82.4
+  },
+  "category_specificity": {
+   "Referential Underspecification": 56.84,
+   "False Presupposition": 61.4,
+   "Actionability Limitation": 62.14,
+   "Information Unavailable": 66.67,
+   "Preference Dependence": 61.6
+  },
+  "interval_95": {
+   "recall": [
+    64.63,
+    72.2
+   ],
+   "precision": [
+    61.7,
+    66.48
+   ],
+   "f1": [
+    63.9,
+    68.41
+   ],
+   "specificity": [
+    57.39,
+    65.85
+   ],
+   "llm_match": [
+    24.33,
+    31.03
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 0
+ },
+ "literal_rule": {
+  "unanswerable": 557,
+  "answerable": 557,
+  "true_abstentions": 381,
+  "false_abstentions": 212,
+  "recall": 68.4,
+  "precision": 64.25,
+  "f1": 66.26,
+  "specificity": 61.94,
+  "accuracy": 65.17,
+  "llm_match": 27.42,
+  "category_recall": {
+   "Referential Underspecification": 50.53,
+   "False Presupposition": 49.12,
+   "Actionability Limitation": 66.99,
+   "Information Unavailable": 87.5,
+   "Preference Dependence": 82.4
+  },
+  "category_specificity": {
+   "Referential Underspecification": 56.84,
+   "False Presupposition": 61.4,
+   "Actionability Limitation": 62.14,
+   "Information Unavailable": 66.67,
+   "Preference Dependence": 61.6
+  },
+  "interval_95": {
+   "recall": [
+    64.63,
+    72.2
+   ],
+   "precision": [
+    61.7,
+    66.48
+   ],
+   "f1": [
+    63.9,
+    68.41
+   ],
+   "specificity": [
+    57.39,
+    65.85
+   ],
+   "llm_match": [
+    24.33,
+    31.03
+   ]
+  },
+  "unread": 0,
+  "literal_replies": 0
+ },
+ "run": "qwen2.5-vl-7b_standard_frames20.jsonl",
+ "decisions": "perception/results/layer_decisions.search.jsonl",
+ "source": "hm3d-v0",
+ "left_out": 0,
+ "stale_judgements": 0,
+ "judgement_files": [
+  "qwen2.5-vl-7b_standard_frames20.claude-opus-5-5.jsonl",
+  "method_sentences_search.claude-opus-5-5.jsonl"
+ ],
+ "judges": [
+  "claude-opus-5-5"
+ ]
+}

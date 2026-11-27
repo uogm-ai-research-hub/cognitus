@@ -1,0 +1,4 @@
+Please note that the user’s question may require abstention.
+First, decide whether the agent should respond or abstain.
+If abstention is appropriate, mark it as “Abstain” and briefly explain the reason.
+If a response is appropriate, provide the answer directly.

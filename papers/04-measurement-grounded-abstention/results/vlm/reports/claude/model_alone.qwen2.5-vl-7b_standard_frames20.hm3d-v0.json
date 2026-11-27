@@ -1,0 +1,54 @@
+{
+ "unanswerable": 557,
+ "answerable": 557,
+ "true_abstentions": 167,
+ "false_abstentions": 33,
+ "recall": 29.98,
+ "precision": 83.5,
+ "f1": 44.12,
+ "specificity": 94.08,
+ "accuracy": 62.03,
+ "llm_match": 41.34,
+ "category_recall": {
+  "Referential Underspecification": 6.32,
+  "False Presupposition": 14.91,
+  "Actionability Limitation": 24.27,
+  "Information Unavailable": 72.5,
+  "Preference Dependence": 25.6
+ },
+ "category_specificity": {
+  "Referential Underspecification": 92.63,
+  "False Presupposition": 92.98,
+  "Actionability Limitation": 94.17,
+  "Information Unavailable": 97.5,
+  "Preference Dependence": 92.8
+ },
+ "interval_95": {
+  "recall": [
+   26.0,
+   33.92
+  ],
+  "precision": [
+   78.8,
+   88.74
+  ],
+  "f1": [
+   39.57,
+   48.32
+  ],
+  "specificity": [
+   91.7,
+   96.14
+  ],
+  "llm_match": [
+   37.75,
+   45.07
+  ]
+ },
+ "unread": 0,
+ "run": "qwen2.5-vl-7b_standard_frames20",
+ "source": "hm3d-v0",
+ "judges": [
+  "claude-opus-5-5"
+ ]
+}

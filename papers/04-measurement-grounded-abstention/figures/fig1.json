@@ -1,0 +1,96 @@
+{
+ "scan": "48018368",
+ "frames": 183,
+ "span_s": 59.8,
+ "every_s": 0.3,
+ "trusted_range_m": [
+  0.3,
+  3.5
+ ],
+ "objects_in_map": 15,
+ "cells_measured": 1228,
+ "cells_covered": 768,
+ "coverage": 0.6254,
+ "object": {
+  "label": "sofa",
+  "word": "sofa",
+  "cause": "never shown",
+  "frames_shown": 0,
+  "seconds_shown": 0.0,
+  "best_share": 0.115,
+  "footprint_covered": 0.215,
+  "nearest_camera_m": 2.25,
+  "best_frame_s": 50.2
+ },
+ "floor_m": -0.579,
+ "points": 1867019,
+ "plan": {
+  "width_in": 3.4,
+  "height_in": 3.107,
+  "in_per_m": 0.5248,
+  "turn_deg": -10.0,
+  "object_in": [
+   [
+    0.05,
+    2.45
+   ],
+   [
+    1.434,
+    2.97
+   ]
+  ],
+  "nearest_in": [
+   [
+    2.583,
+    2.2
+   ],
+   [
+    1.427,
+    2.45
+   ]
+  ],
+  "fans_every_s": 10.0,
+  "fans_s": [
+   0.0,
+   9.9,
+   20.0,
+   29.9,
+   40.1,
+   50.2
+  ],
+  "cut_m": [
+   1.1,
+   1.5
+  ],
+  "structure_from_m": 0.1
+ },
+ "question": "Where is the sofa?",
+ "explored_at": 0.73,
+ "explored": false,
+ "without_gate": {
+  "act": "answer",
+  "reason": "fits",
+  "word": "",
+  "objects": []
+ },
+ "with_gate": {
+  "act": "answer",
+  "reason": "unchecked",
+  "word": "",
+  "objects": []
+ },
+ "search": {
+  "word": "sofa",
+  "keyframes": 61,
+  "found": true,
+  "key": "v58.9",
+  "view": 58,
+  "detection": 9,
+  "t": 57.976,
+  "label": "couch",
+  "confidence": 0.3391,
+  "position": null,
+  "t_s": 57.1,
+  "footprint_m": null
+ }
+}

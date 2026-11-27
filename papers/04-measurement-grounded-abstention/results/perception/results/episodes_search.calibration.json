@@ -1,0 +1,730 @@
+{
+ "alpha": 0.1,
+ "delta": 0.1,
+ "scenes": 200,
+ "explored_at": 0.73,
+ "risk": 0.05997389147967243,
+ "p_value": 0.08711149689382072,
+ "scenes_correcting": 156,
+ "corrections": 3688,
+ "unsupported": 280,
+ "test": {
+  "scenes": 79,
+  "curve": [
+   {
+    "explored_at": 1.0,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.99,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.98,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.97,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.96,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.95,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.94,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.93,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.92,
+    "risk": 0.0,
+    "scenes_correcting": 0,
+    "corrections": 0,
+    "unsupported": 0
+   },
+   {
+    "explored_at": 0.91,
+    "risk": 0.0005063291139240507,
+    "scenes_correcting": 1,
+    "corrections": 25,
+    "unsupported": 1
+   },
+   {
+    "explored_at": 0.9,
+    "risk": 0.001966893865628043,
+    "scenes_correcting": 2,
+    "corrections": 51,
+    "unsupported": 4
+   },
+   {
+    "explored_at": 0.89,
+    "risk": 0.0024732229795520933,
+    "scenes_correcting": 3,
+    "corrections": 76,
+    "unsupported": 5
+   },
+   {
+    "explored_at": 0.88,
+    "risk": 0.008412553704809847,
+    "scenes_correcting": 8,
+    "corrections": 188,
+    "unsupported": 16
+   },
+   {
+    "explored_at": 0.87,
+    "risk": 0.008412553704809847,
+    "scenes_correcting": 8,
+    "corrections": 188,
+    "unsupported": 16
+   },
+   {
+    "explored_at": 0.86,
+    "risk": 0.014480511559811638,
+    "scenes_correcting": 12,
+    "corrections": 276,
+    "unsupported": 27
+   },
+   {
+    "explored_at": 0.85,
+    "risk": 0.02080962548386227,
+    "scenes_correcting": 14,
+    "corrections": 318,
+    "unsupported": 37
+   },
+   {
+    "explored_at": 0.84,
+    "risk": 0.028502734470311923,
+    "scenes_correcting": 20,
+    "corrections": 465,
+    "unsupported": 51
+   },
+   {
+    "explored_at": 0.83,
+    "risk": 0.03415402176716884,
+    "scenes_correcting": 25,
+    "corrections": 582,
+    "unsupported": 61
+   },
+   {
+    "explored_at": 0.82,
+    "risk": 0.04113980856033043,
+    "scenes_correcting": 30,
+    "corrections": 700,
+    "unsupported": 74
+   },
+   {
+    "explored_at": 0.81,
+    "risk": 0.0643937407524215,
+    "scenes_correcting": 39,
+    "corrections": 906,
+    "unsupported": 115
+   },
+   {
+    "explored_at": 0.8,
+    "risk": 0.06925090981707543,
+    "scenes_correcting": 44,
+    "corrections": 1026,
+    "unsupported": 124
+   },
+   {
+    "explored_at": 0.79,
+    "risk": 0.07591565857043178,
+    "scenes_correcting": 46,
+    "corrections": 1072,
+    "unsupported": 136
+   },
+   {
+    "explored_at": 0.78,
+    "risk": 0.07675954042697186,
+    "scenes_correcting": 48,
+    "corrections": 1105,
+    "unsupported": 137
+   },
+   {
+    "explored_at": 0.77,
+    "risk": 0.07907418780491039,
+    "scenes_correcting": 51,
+    "corrections": 1183,
+    "unsupported": 142
+   },
+   {
+    "explored_at": 0.76,
+    "risk": 0.08500918108167582,
+    "scenes_correcting": 55,
+    "corrections": 1277,
+    "unsupported": 153
+   },
+   {
+    "explored_at": 0.75,
+    "risk": 0.09438087912798294,
+    "scenes_correcting": 61,
+    "corrections": 1417,
+    "unsupported": 167
+   },
+   {
+    "explored_at": 0.74,
+    "risk": 0.0990021369137977,
+    "scenes_correcting": 63,
+    "corrections": 1465,
+    "unsupported": 176
+   },
+   {
+    "explored_at": 0.73,
+    "risk": 0.10547434384830512,
+    "scenes_correcting": 66,
+    "corrections": 1529,
+    "unsupported": 188
+   },
+   {
+    "explored_at": 0.72,
+    "risk": 0.10993617260842775,
+    "scenes_correcting": 69,
+    "corrections": 1608,
+    "unsupported": 197
+   },
+   {
+    "explored_at": 0.71,
+    "risk": 0.11228028887659464,
+    "scenes_correcting": 70,
+    "corrections": 1635,
+    "unsupported": 202
+   },
+   {
+    "explored_at": 0.7,
+    "risk": 0.11228028887659464,
+    "scenes_correcting": 70,
+    "corrections": 1635,
+    "unsupported": 202
+   },
+   {
+    "explored_at": 0.69,
+    "risk": 0.1137992762183668,
+    "scenes_correcting": 71,
+    "corrections": 1660,
+    "unsupported": 205
+   },
+   {
+    "explored_at": 0.68,
+    "risk": 0.11574669588730545,
+    "scenes_correcting": 72,
+    "corrections": 1686,
+    "unsupported": 209
+   },
+   {
+    "explored_at": 0.67,
+    "risk": 0.11743445960038561,
+    "scenes_correcting": 73,
+    "corrections": 1701,
+    "unsupported": 211
+   },
+   {
+    "explored_at": 0.66,
+    "risk": 0.11796188576072318,
+    "scenes_correcting": 74,
+    "corrections": 1725,
+    "unsupported": 212
+   },
+   {
+    "explored_at": 0.65,
+    "risk": 0.11796188576072318,
+    "scenes_correcting": 74,
+    "corrections": 1725,
+    "unsupported": 212
+   },
+   {
+    "explored_at": 0.64,
+    "risk": 0.1196129589583016,
+    "scenes_correcting": 75,
+    "corrections": 1748,
+    "unsupported": 215
+   },
+   {
+    "explored_at": 0.63,
+    "risk": 0.1196129589583016,
+    "scenes_correcting": 75,
+    "corrections": 1748,
+    "unsupported": 215
+   },
+   {
+    "explored_at": 0.62,
+    "risk": 0.1196129589583016,
+    "scenes_correcting": 75,
+    "corrections": 1748,
+    "unsupported": 215
+   },
+   {
+    "explored_at": 0.61,
+    "risk": 0.1196129589583016,
+    "scenes_correcting": 75,
+    "corrections": 1748,
+    "unsupported": 215
+   },
+   {
+    "explored_at": 0.6,
+    "risk": 0.12121816901150284,
+    "scenes_correcting": 77,
+    "corrections": 1795,
+    "unsupported": 218
+   },
+   {
+    "explored_at": 0.59,
+    "risk": 0.12413929851491085,
+    "scenes_correcting": 78,
+    "corrections": 1821,
+    "unsupported": 224
+   },
+   {
+    "explored_at": 0.58,
+    "risk": 0.12413929851491085,
+    "scenes_correcting": 78,
+    "corrections": 1821,
+    "unsupported": 224
+   },
+   {
+    "explored_at": 0.57,
+    "risk": 0.12413929851491085,
+    "scenes_correcting": 78,
+    "corrections": 1821,
+    "unsupported": 224
+   },
+   {
+    "explored_at": 0.56,
+    "risk": 0.12413929851491085,
+    "scenes_correcting": 78,
+    "corrections": 1821,
+    "unsupported": 224
+   },
+   {
+    "explored_at": 0.55,
+    "risk": 0.12413929851491085,
+    "scenes_correcting": 78,
+    "corrections": 1821,
+    "unsupported": 224
+   },
+   {
+    "explored_at": 0.54,
+    "risk": 0.12413929851491085,
+    "scenes_correcting": 78,
+    "corrections": 1821,
+    "unsupported": 224
+   },
+   {
+    "explored_at": 0.53,
+    "risk": 0.12413929851491085,
+    "scenes_correcting": 78,
+    "corrections": 1821,
+    "unsupported": 224
+   },
+   {
+    "explored_at": 0.52,
+    "risk": 0.12413929851491085,
+    "scenes_correcting": 78,
+    "corrections": 1821,
+    "unsupported": 224
+   },
+   {
+    "explored_at": 0.51,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.5,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.49,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.48,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.47,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.46,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.45,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.44,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.43,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.42,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.41,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.4,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.39,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.38,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.37,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.36,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.35,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.34,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.33,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.32,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.31,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.3,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.29,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.28,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.27,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.26,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.25,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.24,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.23,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.22,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.21,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.2,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.19,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.18,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.17,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.16,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.15,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.14,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.13,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.12,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.11,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.1,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.09,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.08,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.07,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.06,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.05,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.04,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.03,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.02,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.01,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   },
+   {
+    "explored_at": 0.0,
+    "risk": 0.125545768275811,
+    "scenes_correcting": 79,
+    "corrections": 1848,
+    "unsupported": 227
+   }
+  ],
+  "at_explored_at": {
+   "explored_at": 0.73,
+   "risk": 0.10547434384830512,
+   "scenes_correcting": 66,
+   "corrections": 1529,
+   "unsupported": 188
+  }
+ }
+}
