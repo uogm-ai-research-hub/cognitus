@@ -1,5 +1,5 @@
-"""Figures 1 and 2 of ``papers/05-hierarchical-object-naming``: one real track of a recorded NYU Depth V2
-scene, replayed through the robot's own chain, and what the naming rule makes of it.
+"""Fig. 2 of ``papers/05-hierarchical-object-naming``: one real track of a recorded NYU Depth V2 scene, replayed
+through the robot's own chain, and what the naming rule makes of it.
 
     python tools/figures/track_naming_figures.py replay <out dir> <scene dir>... --labelled nyu_depth_v2_labeled.mat
         --calibration <run_oracle's final E2 JSON> [--pilot <nyu_pilot out dir>]   (on the robot: the detector runs)
@@ -32,9 +32,11 @@ track, as in E2, then the first name the shares give, kept from then on.  The sh
 :class:`evidence.Evidence`'s pooled count of sightings, each faded by its age, over the total and
 :data:`decision.PRIOR`; each name is judged by :class:`loss.Judge`, and per-frame selection is
 :class:`baselines.FrameArgmax`.  Written into ``--figures``:
-``track_crops.pdf`` (the crops, 300 dpi), ``track.tex`` (Fig. 1), ``pooling.tex`` (Fig. 2) and
-``track_naming.json`` (every number either figure shows).  ``captions FIGURES`` writes the two figures' LaTeX and the
-record's captions again from that record, after a change to :func:`captions` (nothing is measured again).
+``track_crops.pdf`` (the crops, 300 dpi; the figure shows those of the label senses at the first name),
+``naming.tex`` (Fig. 2: the detector's labels and what the robot says over time, and the WordNet chain at the first
+name) and ``track_naming.json`` (every number the figure shows).  ``captions FIGURES`` writes the figure's LaTeX and
+the record's caption again from that record, after a change to :func:`naming_tex` or :func:`captions` (nothing is
+measured again).
 """
 
 from __future__ import annotations
@@ -228,7 +230,6 @@ COLOURS = {"blue": (0, 114, 178), "green": (0, 158, 115), "purple": (204, 121, 1
 SENSE_COLOURS = ("blue", "purple", "sky")      # the leading label senses, by the frames each leads
 SAID_COLOURS = ("green", "black")              # categories said that are no drawn label sense
 OTHER = (170, 170, 170)                        # a label whose sense is not drawn
-BAND_TINT = {"sky": 35}                         # the third sense lighter in the band: purple and sky match in greyscale
 
 
 
@@ -373,7 +374,7 @@ def crop_frames(rows: Sequence[dict], most: int = CROPS) -> List[int]:
 
 
 def colours_for(rows: Sequence[dict], tree) -> Dict[str, str]:
-    """The colour of every node the share panel draws: the label senses the detector gives most often over the
+    """The colour of every node the figure draws: the label senses the detector gives most often over the
     decision frames (at most three; ties to the more evidence summed over the frames, then the name) and every
     category said."""
     given: Dict[str, int] = {}
@@ -394,7 +395,7 @@ def colours_for(rows: Sequence[dict], tree) -> Dict[str, str]:
 
 # ---------------------------------------------------------------------------------------------- the crops
 DPI = 300
-FIGURE_CM = 18.0               # the width figure 1 is drawn at (IEEEtran's text width is 18.2 cm)
+FIGURE_CM = 18.0               # the width of the crops strip (IEEEtran's text width is 18.2 cm)
 TILE_CM = (2.15, 1.72)         # one crop, width and height
 CROP_MARGIN = 0.15             # share of the box's width and height shown around it
 OUTLINE_PX = (4, 2)            # the mask's outline at 300 dpi: white casing and coloured line (1.0 and 0.5 pt)
@@ -480,21 +481,23 @@ def mask_luma(sequence: Path, picks: Sequence[Tuple[int, dict]]) -> float:
     return float(np.median(np.concatenate(values)))
 
 
-# ---------------------------------------------------------------------------------------------- figure 1 (tikz)
-PLOT_X = (1.75, 15.55)         # cm: the time axis; line labels to its right, row names to its left
-PLOT_Y = (-3.30, -6.00)        # cm: shares 1 and 0
-TEXT_TOP = -TILE_CM[1] - 0.10  # cm: the text under the crops starts here
-DETECTOR_Y = (-6.22, -6.62)    # cm: the band of the detector's labels
-SAID_Y = (-6.76, -7.16)        # cm: the band of what the robot says
-LINE = 0.296                   # cm: one line of 7 pt text at 8.4 pt leading
+# ---------------------------------------------------------------------------------------------- the figure (tikz)
+STRIP_X = (1.55, 8.55)         # cm: the time axis of the bands (IEEEtran's column is 8.89 cm); band names to its left
+DETECTOR_Y = (0.0, -0.36)      # cm: the band of the detector's labels
+SAID_Y = (-0.46, -0.82)        # cm: the band of what the robot says
+CHAIN_TOP = -1.55              # cm: the heading of the chain at the first name
+ROW = 0.40                     # cm between the chain's rows
+NODE_X, NAME_X = 2.75, 2.92    # cm: the chain's line and its category words
+BAR_X = (4.95, 7.55)           # cm: share 0 and 1
+CROP_CM = 1.3                  # cm: the width of a crop drawn beside the chain
+CROP_BLOCK = 1.6               # cm: a crop with the two lines of text under it
 CHAR = 0.118                   # cm: the mean advance of a character of 7 pt Helvetica (letters, digits, spaces)
-MARK_CM = 0.2                  # cm: a run of a name said this wide holds its mark (a check or a cross at 7 pt)
 TEX_HEAD = r"""\definecolor{tnBlue}{RGB}{0,114,178}\definecolor{tnGreen}{RGB}{0,158,115}%
 \definecolor{tnPurple}{RGB}{204,121,167}\definecolor{tnSky}{RGB}{86,180,233}\definecolor{tnBlack}{RGB}{0,0,0}%
 \definecolor{tnOther}{RGB}{170,170,170}%"""
 TEX_STYLES = r"""  txt/.style={font=\fontsize{7}{8.4}\selectfont\sffamily,inner sep=0pt},
   small/.style={font=\fontsize{6.3}{7.4}\selectfont\sffamily,inner sep=0pt},
-  lead/.style={draw=black!45,line width=.35pt},"""
+  head/.style={font=\fontsize{7}{8.4}\selectfont\sffamily\bfseries,inner sep=0pt},"""
 TEX_NAMES = {"blue": "tnBlue", "green": "tnGreen", "purple": "tnPurple", "sky": "tnSky", "black": "tnBlack"}
 
 
@@ -512,20 +515,6 @@ def fits(text: str, width_cm: float) -> bool:
     return len(text) * CHAR + 0.12 <= width_cm
 
 
-def spread(ys: Sequence[float], gap: float, low: float) -> List[float]:
-    """Label heights (cm, up positive) moved apart by at least ``gap``, each as near its own as can be, none below
-    ``low``."""
-    order = sorted(range(len(ys)), key=lambda i: -ys[i])
-    placed: List[float] = []
-    for i in order:
-        placed.append(ys[i] if not placed else min(ys[i], placed[-1] - gap))
-    lift = max(0.0, low - placed[-1]) if placed else 0.0
-    out = [0.0] * len(ys)
-    for i, y in zip(order, placed):
-        out[i] = y + lift
-    return out
-
-
 def tex(text: str) -> str:
     """Plain text for LaTeX."""
     return "".join("\\" + c if c in "&%#_$" else c for c in text)
@@ -536,134 +525,171 @@ def ticks(span: float) -> List[float]:
     return [k * step for k in range(int(span // step) + 1)]
 
 
-def track_tex(rec: dict) -> str:
-    """Fig. 1: the crops with what the detector said, the shares over time with the threshold, and the bands of
-    the detector's labels and of what the robot says, from the record :func:`draw` writes."""
-    rows, colours, every, lam = rec["frames"], rec["colours"], rec["every_s"], rec["threshold"]["value"]
-    span = rows[-1]["t"] + every
-    x0, x1 = PLOT_X
-    top, bottom = PLOT_Y
+def bands_lines(rec: dict) -> List[str]:
+    """The top of the figure: the detector's label at each decision frame, coloured by its sense, with a legend of
+    the labels; what the robot says, run by run; the time axis; the first name marked."""
+    rows, colours = rec["frames"], rec["colours"]
+    span = rows[-1]["t"] + rec["every_s"]
+    x0, x1 = STRIP_X
 
     def X(t: float) -> float:
         return x0 + (x1 - x0) * t / span
 
-    def Y(share: float) -> float:
-        return bottom + (top - bottom) * share
+    def end(k: int) -> float:
+        return rows[k + 1]["t"] if k + 1 < len(rows) else span
 
-    def cell(k: int) -> float:
-        return min(rows[k + 1]["t"] - rows[k]["t"], every) if k + 1 < len(rows) else every
-
-    out = [f"% Fig. 1 (fig:track), written by tools/figures/track_naming_figures.py from track_naming.json: edit the",
-           f"% script, not this file. Scene {rec['scene']}, evidence life {rec['life']} (tracker id {rec['track']}).",
-           r"\begin{figure*}[t]", r"\centering", TEX_HEAD,
-           r"\begin{tikzpicture}[x=1cm,y=1cm,", TEX_STYLES, "]",
-           rf"\node[anchor=north west,inner sep=0pt] at (0,0) {{\includegraphics[width={f(FIGURE_CM)}cm]"
-           r"{figures/track_crops.pdf}};"]
-    # the crops: time, label and confidence; a lead to the time on the axis
-    for c in rec["crops"]:
-        r, s = rows[c["index"]], rows[c["index"]]["sightings"][0]
-        xc = c["left_cm"] + TILE_CM[0] / 2
-        colour = tex_colour(colours.get(s["sense"] or ""), "black")
-        when = rf"{r['t']:.1f}\,s" + (", labelled frame" if r["labelled"] else "")
-        out += [rf"\node[small,anchor=north west,fill=white,inner xsep=1.2pt,inner ysep=1pt] at "
-                rf"({f(c['left_cm'] + 0.05)},-0.05) {{{when}}};",
-                rf"\node[txt,anchor=north,text={colour}] at ({f(xc)},{f(TEXT_TOP)}) {{\textbf{{{tex(s['label'])}}}}};",
-                rf"\node[txt,anchor=north] at ({f(xc)},{f(TEXT_TOP - LINE)}) "
-                rf"{{$c$ {s['confidence']:.2f}}};",
-                rf"\draw[lead] ({f(xc)},{f(TEXT_TOP - 2 * LINE - 0.04)}) -- ({f(X(r['t']))},{f(top)});",
-                rf"\draw[black!30,line width=.3pt,densely dotted] ({f(X(r['t']))},{f(top)}) -- "
-                rf"({f(X(r['t']))},{f(SAID_Y[1])});"]
-    # the share panel
-    for share in (0.25, 0.5, 0.75, 1.0):
-        out.append(rf"\draw[black!12,line width=.3pt] ({f(x0)},{f(Y(share))}) -- ({f(x1)},{f(Y(share))});")
-    for share in (0.0, 0.5, 1.0):
-        out.append(rf"\node[small,anchor=east] at ({f(x0 - 0.06)},{f(Y(share))}) {{{share:g}}};")
-    out += [rf"\draw[black!60,line width=.4pt] ({f(x0)},{f(top)}) -- ({f(x0)},{f(bottom)}) -- ({f(x1)},{f(bottom)});",
-            rf"\node[txt,rotate=90,anchor=south] at ({f(x0 - 0.45)},{f((top + bottom) / 2)}) {{share $\pi$}};",
-            rf"\draw[black,line width=.5pt,dashed] ({f(x0)},{f(Y(lam))}) -- ({f(x1)},{f(Y(lam))});",
-            rf"\node[small,anchor=south west,fill=white,inner sep=1pt] at ({f(x0 + 0.06)},{f(Y(lam) + 0.04)}) "
-            rf"{{threshold $\lambda = {lam:.2f}$}};"]
-    star = rec["pooling"]["index"]
-    out += [rf"\draw[black!75,line width=.45pt] ({f(X(rows[star]['t']))},{f(top)}) -- "
-            rf"({f(X(rows[star]['t']))},{f(SAID_Y[1])});",
-            rf"\node[small,anchor=north west,fill=white,inner sep=1pt] at "
-            rf"({f(X(rows[star]['t']) + 0.05)},{f(top - 0.05)}) {{Fig.~\ref{{fig:pooling}}}};"]
-    # the categories said first, the most general widest, so that a finer one running on it shows inside it; then
-    # the label senses
-    said = sorted(rec["said"], key=lambda n: rec["bits"][n])
-    drawn = said + [n for n in colours if n not in said]
-    ends = []
-    for node in drawn:
-        points = " ".join(f"({f(X(r['t']))},{f(Y(r['shares'].get(node, 0.0)))})" for r in rows)
-        width = f"{0.95 + 0.85 * (len(said) - 1 - said.index(node)):.2f}pt" if node in said else ".7pt"
-        out.append(rf"\draw[{tex_colour(colours[node])},line width={width},line join=round] plot coordinates "
-                   rf"{{{points}}};")
-        ends.append(Y(rows[-1]["shares"].get(node, 0.0)))
-    for node, y in zip(drawn, spread(ends, LINE * 0.95, bottom + 0.1)):
-        name = rf"\textbf{{{tex(lemma(node))}}}" if node in rec["said"] else tex(lemma(node))
-        out.append(rf"\node[txt,anchor=west,text={tex_colour(colours[node])}] at ({f(x1 + 0.1)},{f(y)}) {{{name}}};")
-    # the bands
-    for (y0, y1), name in ((DETECTOR_Y, "detector"), (SAID_Y, "robot says")):
-        out.append(rf"\node[txt,anchor=east] at ({f(x0 - 0.08)},{f((y0 + y1) / 2)}) {{{name}}};")
-    labels = [" + ".join(sorted(s["label"] for s in r["sightings"])) for r in rows]
+    out = [rf"\node[txt,anchor=east] at ({f(x0 - 0.08)},{f(sum(DETECTOR_Y) / 2)}) {{detector}};",
+           rf"\node[txt,anchor=east] at ({f(x0 - 0.08)},{f(sum(SAID_Y) / 2)}) {{robot says}};"]
     for k, r in enumerate(rows):
-        sense = r["sightings"][0]["sense"] or ""
-        style = (f"fill={tex_colour(colours[sense])}!{BAND_TINT.get(colours[sense], 65)}" if sense in colours else
-                 "fill=white,draw=black!30,line width=.3pt")
-        out.append(rf"\path[{style}] ({f(X(r['t']))},{f(DETECTOR_Y[0])}) rectangle "
-                   rf"({f(X(r['t'] + cell(k)))},{f(DETECTOR_Y[1])});")
-        said = r["said"]
-        fill = f"{tex_colour(colours.get(said))}!40" if said else "black!8"
-        out.append(rf"\fill[{fill}] ({f(X(r['t']))},{f(SAID_Y[0])}) rectangle "
-                   rf"({f(X(r['t'] + cell(k)))},{f(SAID_Y[1])});")
-    seen = np.cumsum([0] + [rows[k]["t"] - rows[k - 1]["t"] > 1.5 * rec["every_s"] for k in range(1, len(rows))])
-    for (label, _), a, b in runs(list(zip(labels, seen))):
-        width = X(rows[b]["t"] + cell(b)) - X(rows[a]["t"])
-        if fits(label, width):
-            out.append(rf"\node[small] at ({f((X(rows[a]['t']) + X(rows[b]['t'] + cell(b))) / 2)},"
-                       rf"{f(sum(DETECTOR_Y) / 2)}) {{{tex(label)}}};")
-    # each run of one name said: the name and a mark (right, wrong, finer), or the mark alone in a run too short for
-    # the name, whose colour then names it
-    marks = {"right": (r"\,\checkmark", r"\checkmark"), "wrong": (r"\,$\times$", r"$\times$"),
-             "finer": (" (finer)", ""), "silent": ("", "")}
-    for (name, _), a, b in runs(list(zip([r["said"] for r in rows], seen))):
-        width = X(rows[b]["t"] + cell(b)) - X(rows[a]["t"])
-        full, short = marks[rows[a]["outcome"]]
-        if not name:
-            text = "silent" if fits("silent", width) else ""
-        elif fits(lemma(name) + ("  " if short else full), width):
-            text = tex(lemma(name)) + full
-        else:
-            text = short if width >= MARK_CM else ""
-        if text:
-            style = "txt" if name else "small,text=black!60,font=\\fontsize{6.3}{7.4}\\selectfont\\sffamily\\itshape"
-            out.append(rf"\node[{style}] at ({f((X(rows[a]['t']) + X(rows[b]['t'] + cell(b))) / 2)},"
-                       rf"{f(sum(SAID_Y) / 2)}) {{{text}}};")
-    out.append(rf"\node[txt,anchor=west] at ({f(x1 + 0.1)},{f(sum(SAID_Y) / 2)}) {{truth: "
-               rf"\textbf{{{tex(lemma(rec['truth']))}}}}};")
-    # the time axis
+        colour = tex_colour(colours.get(r["sightings"][0]["sense"] or ""))
+        out.append(rf"\fill[{colour}] ({f(X(r['t']) + 0.012)},{f(DETECTOR_Y[0])}) rectangle "
+                   rf"({f(X(end(k)) - 0.012)},{f(DETECTOR_Y[1])});")
+    # the legend: the labels of each drawn sense, then the others, in the order the detector first gives them
+    words: Dict[str, List[str]] = {}
+    for r in rows:
+        s = r["sightings"][0]
+        key = s["sense"] if s["sense"] in colours else ""
+        if s["label"] not in words.setdefault(key, []):
+            words[key].append(s["label"])
+    legend = [(tex_colour(colours[n]), ", ".join(words[n])) for n in colours if n in words]
+    legend += [("tnOther", ", ".join(words[""]))] if "" in words else []
+    y = DETECTOR_Y[0] + 0.07
+    out.append(rf"\node[small,anchor=south west] at ({f(x0)},{f(y)}) {{labels:}};")
+    x = x0 + 0.68
+    for colour, text in legend:
+        out += [rf"\fill[{colour}] ({f(x)},{f(y + 0.02)}) rectangle ++(0.2,0.13);",
+                rf"\node[small,anchor=south west] at ({f(x + 0.25)},{f(y)}) {{{tex(text)}}};"]
+        x += 0.5 + CHAR * len(text)
+    # what the robot says: silence, then each name with the verdict on it
+    marks = {"right": r" $\checkmark$", "wrong": r" $\times$", "finer": " (finer)", "silent": ""}
+    for name, a, b in runs([r["said"] for r in rows]):
+        left, right = X(rows[a]["t"]) + 0.012, X(end(b)) - 0.012
+        mid = (left + right) / 2
+        if name is None:
+            out.append(rf"\fill[black!10] ({f(left)},{f(SAID_Y[0])}) rectangle ({f(right)},{f(SAID_Y[1])});")
+            if fits("silent", right - left):
+                out.append(rf"\node[small,text=black!55] at ({f(mid)},{f(sum(SAID_Y) / 2)}) {{\itshape silent}};")
+            continue
+        text = rf"\textbf{{{tex(lemma(name))}}}{marks[rows[a]['outcome']]}"
+        if b == len(rows) - 1 and fits(lemma(name) + " , kept to the end", right - left):
+            text += ", kept to the end"
+        out += [rf"\fill[{tex_colour(colours.get(name))}!35] ({f(left)},{f(SAID_Y[0])}) rectangle "
+                rf"({f(right)},{f(SAID_Y[1])});",
+                rf"\node[txt] at ({f(mid)},{f(sum(SAID_Y) / 2)}) {{{text}}};"]
     for t in ticks(span):
-        out += [rf"\draw[black!60,line width=.4pt] ({f(X(t))},{f(SAID_Y[1])}) -- ({f(X(t))},{f(SAID_Y[1] - 0.07)});",
-                rf"\node[small,anchor=north] at ({f(X(t))},{f(SAID_Y[1] - 0.11)}) {{{t:g}}};"]
-    out += [rf"\node[txt,anchor=north] at ({f((x0 + x1) / 2)},{f(SAID_Y[1] - 0.40)}) "
-            r"{time since the track's first detection (s)};",
-            r"\end{tikzpicture}", rec["captions"]["track"], r"\label{fig:track}", r"\end{figure*}", ""]
+        out += [rf"\draw[black!50,line width=.3pt] ({f(X(t))},{f(SAID_Y[1])}) -- ++(0,-0.06);",
+                rf"\node[small,anchor=north] at ({f(X(t))},{f(SAID_Y[1] - 0.08)}) {{{t:g}}};"]
+    out.append(rf"\node[small,anchor=north west] at ({f(x1 + 0.02)},{f(SAID_Y[1] - 0.08)}) {{s}};")
+    t1 = X(rows[rec["pooling"]["index"]]["t"])
+    out += [rf"\draw[black!70,line width=.45pt,densely dotted] ({f(t1)},{f(DETECTOR_Y[0] + 0.02)}) -- "
+            rf"({f(t1)},{f(SAID_Y[1])});",
+            rf"\draw[black!70,line width=.45pt,densely dotted,->,>=stealth] ({f(t1)},{f(SAID_Y[1] - 0.42)}) -- "
+            rf"({f(t1)},{f(CHAIN_TOP + 0.05)});"]
+    return out
+
+
+def chain_lines(rec: dict) -> List[str]:
+    """The bottom of the figure: at the first name, the categories on the chains of the track's label senses, general
+    first, each with its share split by the label sense that brought the evidence, against the threshold; the said
+    category marked; beside the chain, a crop of each label sense that has one, with an arrow into its sense."""
+    frag, colours, lam = rec["pooling"], rec["colours"], rec["threshold"]["value"]
+    star = frag["index"]
+    total = frag["total"] + rec["prior"]
+    piece = {s["sense"]: s["evidence"] / total for s in frag["senses"]}
+
+    def B(share: float) -> float:
+        return BAR_X[0] + (BAR_X[1] - BAR_X[0]) * share
+
+    out = [rf"\node[head,anchor=north west] at (0,{f(CHAIN_TOP)}) {{At {frag['t']:.1f}\,s, the first name.}};",
+           rf"\node[txt,anchor=north west] at (0,{f(CHAIN_TOP - 0.32)}) {{Each label's evidence counts for its "
+           r"WordNet sense and for every category above it.};"]
+    low = [r["word"] for r in frag["rows"] if r["status"] == "under one bit"]
+    rows = [r for r in frag["rows"] if r["status"] != "under one bit"]
+    top = CHAIN_TOP - 0.95
+    ys: Dict[str, float] = {}
+    if low:
+        out += [rf"\fill[black!30] ({f(NODE_X)},{f(top)}) circle (0.045);",
+                rf"\node[small,anchor=west,text=black!45] at ({f(NAME_X)},{f(top)}) "
+                rf"{{{tex(', '.join(reversed(low)))}: under one bit}};"]
+    y = top
+    for r in reversed(rows):                                    # general first: the chain read up from the labels
+        y -= ROW
+        ys[r["node"]] = y
+        said = r["status"] == "said"
+        if said:
+            out.append(rf"\fill[{tex_colour(colours.get(r['node']), 'black')}!12] ({f(NODE_X - 0.15)},"
+                       rf"{f(y - ROW / 2 + 0.02)}) rectangle ({f(STRIP_X[1] + 0.07)},{f(y + ROW / 2 - 0.02)});")
+        name = rf"\textbf{{{tex(r['word'])}}}" if said else tex(r["word"])
+        text = "black" if r["status"] in ("said", "passes") else "black!55"
+        out += [rf"\fill[black!70] ({f(NODE_X)},{f(y)}) circle (0.045);",
+                rf"\node[txt,anchor=west,text={text}] at ({f(NAME_X)},{f(y)}) {{{name}}};"]
+        x = BAR_X[0]
+        for sense, share in [(s, piece[s]) for s in r["columns"]] + [("", r["others"] / total)]:
+            if share > 0:
+                w = (BAR_X[1] - BAR_X[0]) * share
+                out.append(rf"\fill[{tex_colour(colours.get(sense))}] ({f(x)},{f(y - 0.1)}) rectangle "
+                           rf"({f(x + w)},{f(y + 0.1)});")
+                x += w
+        mark = {"said": r"$\checkmark$ \textbf{said}", "passes": r"$\checkmark$", "below": r"$\times$"}[r["status"]]
+        out.append(rf"\node[small,anchor=west] at ({f(x + 0.06)},{f(y)}) {{{r['share']:.2f} {mark}}};")
+    bottom = y - 0.25
+    out += [rf"\draw[black!40,line width=.5pt] ({f(NODE_X)},{f(top)}) -- ({f(NODE_X)},{f(y)});",
+            rf"\draw[black,line width=.6pt,dashed] ({f(B(lam))},{f(top + 0.12)}) -- ({f(B(lam))},{f(bottom)});",
+            rf"\draw[black!50,line width=.3pt] ({f(BAR_X[0])},{f(bottom)}) -- ({f(BAR_X[1])},{f(bottom)});",
+            rf"\node[small,anchor=east] at ({f(BAR_X[0] - 0.12)},{f(bottom)}) {{share $\pi$}};",
+            rf"\node[small,anchor=north west] at ({f(B(lam) - 0.25)},{f(bottom - 0.07)}) "
+            rf"{{threshold $\hat\lambda = {lam:.2f}$}};"]
+    for share in (0, 0.5):
+        out += [rf"\draw[black!50,line width=.3pt] ({f(B(share))},{f(bottom)}) -- ++(0,-0.05);",
+                rf"\node[small,anchor=north] at ({f(B(share))},{f(bottom - 0.07)}) {{{share:g}}};"]
+    # the crops: for each drawn label sense, the last crop up to the first name that shows it, as many as fit
+    rows_all = rec["frames"]
+    scale = CROP_CM / TILE_CM[0]
+    w, h = CROP_CM, TILE_CM[1] * scale
+    room = int((top - ROW + 0.3 - (bottom - 0.3)) // CROP_BLOCK)
+    picks = []
+    for s in frag["senses"]:
+        shown = [c for c in rec["crops"] if c["index"] <= star and rows_all[c["index"]]["sightings"][0]["sense"]
+                 == s["sense"]]
+        if shown and len(picks) < room:
+            picks.append((s, shown[-1]))
+    for k, (s, c) in enumerate(picks):
+        ytop = top - ROW + 0.3 - k * CROP_BLOCK
+        colour = tex_colour(colours.get(s["sense"]), "black")
+        frames = sum(any(x["sense"] == s["sense"] for x in r["sightings"]) for r in rows_all[:star + 1])
+        out += [r"\begin{scope}", rf"\clip (0,{f(ytop)}) rectangle ({f(w)},{f(ytop - h)});",
+                rf"\node[anchor=north west,inner sep=0] at ({f(-c['left_cm'] * scale)},{f(ytop)}) "
+                rf"{{\includegraphics[width={f(FIGURE_CM * scale)}cm]{{figures/track_crops.pdf}}}};",
+                r"\end{scope}",
+                rf"\draw[{colour},line width=.8pt] (0,{f(ytop)}) rectangle ({f(w)},{f(ytop - h)});",
+                rf"\node[small,anchor=north west,align=left] at (0,{f(ytop - h - 0.06)}) "
+                rf"{{\textcolor{{{colour}}}{{\fontsize{{7}}{{8.4}}\selectfont\textbf{{{tex(s['word'])}}}}}, "
+                rf"{frames} frame{'s' if frames > 1 else ''}\\evidence $e = {s['evidence']:.2f}$}};",
+                rf"\draw[{colour},line width=.7pt,->,>=stealth] ({f(w + 0.04)},{f(ytop - h / 2)}) "
+                rf"to[out=0,in=180] ({f(NODE_X - 0.08)},{f(ys[s['sense']])});"]
+    return out
+
+
+def naming_tex(rec: dict) -> str:
+    """Fig. 2: the track over time and the chain at its first name, from the record :func:`draw` writes."""
+    frag = rec["pooling"]
+    out = [f"% Fig. 2 (fig:naming), written by tools/figures/track_naming_figures.py from track_naming.json: edit",
+           f"% the script, not this file. Scene {rec['scene']}, evidence life {rec['life']} (tracker id "
+           f"{rec['track']}); the chain at the decision frame at {frag['t']:.1f} s.",
+           r"\begin{figure}[t]", r"\centering", TEX_HEAD,
+           r"\begin{tikzpicture}[x=1cm,y=1cm,", TEX_STYLES, "]"]
+    out += bands_lines(rec) + chain_lines(rec)
+    out += [r"\end{tikzpicture}", rec["captions"]["naming"], r"\label{fig:naming}", r"\end{figure}", ""]
     return wrapped("\n".join(out))
 
 
-# ---------------------------------------------------------------------------------------------- figure 2 (tikz)
-COLUMN_CM = 8.8                # the width figure 2 is drawn at (IEEEtran's column is 8.86 cm)
+# ---------------------------------------------------------------------------------------------- the chain at a frame
 MOST_SENSES = 4                # label senses drawn as columns, at most
 SENSE_FLOOR = 0.1              # a label sense drawn holds at least this share of the track's total evidence
-ROW = 0.30                     # cm between the rows of figure 2
-NAME_X, DOT_X, DOT_PITCH = 0.0, 2.75, 0.40     # cm: category words; the first label column, and the pitch
-BITS_X = 5.30                  # cm: right edge of the information column
-BAR_X = (5.45, 7.95)           # cm: share 0 and 1
-HEAD = 1.15                    # cm above the first row kept for the column heads
 
 
 def fragment(row: dict, tree, lam: float) -> dict:
-    """The WordNet fragment of one decision frame as figure 2 draws it.  Columns: the label senses that hold at
+    """The WordNet fragment of one decision frame as the figure draws it.  Columns: the label senses that hold at
     least :data:`SENSE_FLOOR` of the track's evidence or pool into the name said (most evidence first, at most
     :data:`MOST_SENSES`), each with the faded count of its labels' sightings; the others are summed in one column.
     Rows: every category on the drawn senses' chains, in the order in which the rule prefers them (information, then
@@ -696,92 +722,15 @@ def fragment(row: dict, tree, lam: float) -> dict:
             "others": others, "rows": rows}
 
 
-SHARE_LABEL_CM = 0.5           # width of a share printed beside its bar (small font, "0.704")
-
-
-def share_x(end: float, line: float) -> float:
-    """Where a bar's share is printed: just after the bar, or just after the threshold line when it would cross it."""
-    x = end + 0.03
-    return line + 0.05 if x < line < x + SHARE_LABEL_CM else x
-
-
-def pooling_tex(rec: dict) -> str:
-    """Fig. 2: the fragment at the frame :func:`pooling_frame` picks, from the record :func:`draw` writes."""
-    frag, colours, lam = rec["pooling"], rec["colours"], rec["threshold"]["value"]
-    rows, senses = frag["rows"], frag["senses"]
-    said = tex_colour(colours.get(frag["said"] or ""))
-    columns = [s["sense"] for s in senses] + (["others"] if frag["others"] else [])
-
-    def Y(k: int) -> float:
-        return -HEAD - (k + 0.5) * ROW
-
-    def B(share: float) -> float:
-        return BAR_X[0] + (BAR_X[1] - BAR_X[0]) * share
-
-    out = [f"% Fig. 2 (fig:pooling), written by tools/figures/track_naming_figures.py from track_naming.json: edit the",
-           f"% script, not this file. Scene {rec['scene']}, evidence life {rec['life']}, decision frame at "
-           f"{frag['t']:.1f} s.", r"\begin{figure}[t]", r"\centering", TEX_HEAD,
-           r"\begin{tikzpicture}[x=1cm,y=1cm,", TEX_STYLES, "]"]
-    bottom = Y(len(rows) - 1) - ROW / 2
-    # the column heads: each drawn label sense with the faded count of its labels' sightings, then the other labels
-    for j, col in enumerate(columns):
-        x = DOT_X + j * DOT_PITCH
-        if col == "others":
-            n = len(frag["others"])
-            head = rf"{n} other label{'s' if n > 1 else ''}, $e$ {sum(frag['others'].values()):.2f}"
-            colour = "black!60"
-        else:
-            s = senses[j]
-            labels = ", ".join(tex(label) for label in s["labels"])
-            name = tex(s["word"]) if list(s["labels"]) == [s["word"]] else rf"{tex(s['word'])} ({labels})"
-            head = rf"\textbf{{{name}}} $e$ {s['evidence']:.2f}"
-            colour = tex_colour(colours.get(col), "black!55")
-        last = max(k for k, r in enumerate(rows) if (col in r["columns"] if col != "others" else r["others"] > 0))
-        out += [rf"\node[small,anchor=south west,rotate=45,text={colour}] at ({f(x - 0.05)},{f(-HEAD + 0.04)}) "
-                rf"{{{head}}};",
-                rf"\draw[{colour},line width=.5pt] ({f(x)},{f(-HEAD)}) -- ({f(x)},{f(Y(last))});"]
-    out.append(rf"\draw[black,line width=.5pt,dashed] ({f(B(lam))},{f(-HEAD)}) -- ({f(B(lam))},{f(bottom)});")
-    # the rows, in the rule's order: the first that passes the threshold is said
-    for k, r in enumerate(rows):
-        y = Y(k)
-        text = {"said": "black", "passes": "black", "below": "black!50", "under one bit": "black!50"}[r["status"]]
-        bar = {"said": said, "passes": "black!55", "below": "black!22", "under one bit": "black!22"}[r["status"]]
-        name = rf"\textbf{{{tex(r['word'])}}}" if r["status"] == "said" else tex(r["word"])
-        if r["status"] == "said":
-            out.append(rf"\fill[{said}!14] ({f(-0.05)},{f(y - ROW / 2)}) rectangle ({f(COLUMN_CM)},{f(y + ROW / 2)});")
-        out += [rf"\node[txt,anchor=west,text={text}] at ({f(NAME_X)},{f(y)}) {{{name}}};",
-                rf"\node[txt,anchor=east,text={text}] at ({f(BITS_X)},{f(y)}) {{{r['bits']:.2f}}};",
-                rf"\fill[{bar}] ({f(BAR_X[0])},{f(y - ROW * 0.3)}) rectangle ({f(B(r['share']))},{f(y + ROW * 0.3)});",
-                rf"\node[txt,anchor=west,text={text},fill={said + '!14' if r['status'] == 'said' else 'white'},"
-                rf"inner xsep=.6pt] at ({f(share_x(B(r['share']), B(lam)))},{f(y)}) {{{r['share']:.3f}}};"]
-        if k and r["bits"] < 1.0 <= rows[k - 1]["bits"]:            # the rule never says what is under one bit
-            out.append(rf"\draw[black!45,line width=.4pt,densely dotted] ({f(NAME_X)},{f(y + ROW / 2)}) -- "
-                       rf"({f(COLUMN_CM)},{f(y + ROW / 2)});")
-        for j, col in enumerate(columns):
-            x = DOT_X + j * DOT_PITCH
-            if col == "others":
-                if r["others"] > 0:
-                    out.append(rf"\draw[black!60,fill=white,line width=.5pt] ({f(x)},{f(y)}) circle (.055);")
-            elif col in r["columns"]:
-                out.append(rf"\fill[{tex_colour(colours.get(col), 'black!55')}] ({f(x)},{f(y)}) circle (.07);")
-    out += [rf"\draw[black!60,line width=.4pt] ({f(BAR_X[0])},{f(-HEAD)}) -- ({f(BAR_X[0])},{f(bottom)});",
-            rf"\node[small,anchor=north] at ({f(B(lam))},{f(bottom - 0.05)}) {{$\lambda = {lam:.2f}$}};",
-            rf"\node[small,anchor=north west] at ({f(BAR_X[0])},{f(bottom - 0.05)}) {{share $\pi$}};",
-            rf"\node[small,anchor=north east] at ({f(BITS_X)},{f(bottom - 0.05)}) {{$I$, bits}};",
-            rf"\node[small,anchor=north west] at ({f(NAME_X)},{f(bottom - 0.05)}) {{category}};",
-            rf"\node[small,anchor=north west] at ({f(NAME_X)},{f(bottom - 0.05 - LINE)}) "
-            rf"{{$E$ {frag['total']:.2f},\enspace$E_0$ {rec['prior']:g},\enspace$\pi = e/(E + E_0)$}};",
-            r"\end{tikzpicture}", rec["captions"]["pooling"], r"\label{fig:pooling}", r"\end{figure}", ""]
-    return wrapped("\n".join(out))
-
-
 # ---------------------------------------------------------------------------------------------- captions
 def wrapped(text: str, width: int = 118) -> str:
-    """LaTeX source broken at spaces into lines of at most ``width`` columns (the paper's limit is 120)."""
+    """LaTeX source broken at spaces into lines of at most ``width`` columns (the paper's limit is 120); a comment
+    stays a comment."""
     import textwrap
 
     return "\n".join("\n".join(textwrap.wrap(line, width, break_long_words=False, break_on_hyphens=False,
-                                             subsequent_indent="  " if line.startswith((" ", "\\", "(")) else ""))
+                                             subsequent_indent="% " if line.startswith("%") else
+                                             "  " if line.startswith((" ", "\\", "(")) else ""))
                      or line for line in text.split("\n"))
 
 
@@ -789,65 +738,45 @@ def listed(words: Sequence[str]) -> str:
     return words[0] if len(words) == 1 else ", ".join(words[:-1]) + " and " + words[-1]
 
 
-NUMBERS = ("no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve")
-
-
-def counted(n: int) -> str:
-    """``n`` in words up to twelve, else in digits (the paper's style)."""
-    return NUMBERS[n] if n < len(NUMBERS) else f"{n:,}"
-
-
 def article(word: str) -> str:
     return ("an " if word[:1].lower() in "aeiou" else "a ") + word
 
 
 def captions(rec: dict) -> Dict[str, str]:
-    """The captions of both figures (UK English), from the record: what each figure shows and how to read it.  What
-    happens along the track is told in the paper's text, where the figures are cited."""
-    rows, frag, lam = rec["frames"], rec["pooling"], rec["threshold"]["value"]
+    """The figure's caption (UK English), from the record: what the two parts show and how to read them.  What happens
+    along the track is told in the paper's text, where the figure is cited."""
+    rows, frag = rec["frames"], rec["pooling"]
+    star, said = frag["index"], frag["said"]
     truth = tex(lemma(rec["truth"]))
-    senses = sum(c in SENSE_COLOURS for c in rec["colours"].values())
-    most = "most frequent label" if senses == 1 else f"{counted(senses)} most frequent labels"
-    outcomes = {r["outcome"] for r in rows}
-    marks = [f"{m} marks {what}" for m, what, o in ((r"$\checkmark$", "a correct name", "right"),
-                                                     (r"$\times$", "a wrong name", "wrong"),
-                                                     ("finer", "a name finer than the ground truth", "finer"))
-             if o in outcomes]
-    track = (
-        rf"\caption{{One object tracked by the robot: {article(truth)} in an NYU Depth V2 recording, processed by the "
-        rf"robot's detector and tracker. Top: {counted(len(rec['crops']))} of the {len(rows)} decision frames, each "
-        rf"with its time, the detector's label and its confidence $c$. Middle: the share $\pi$ of the track's "
-        rf"evidence for the detector's {most} and for the name that the robot says (bold), against the threshold "
-        rf"$\lambda = {lam:.2f}$. Bottom: the detector's label and the robot's name at each decision frame. Grey is "
-        rf"silence{', and ' + listed(marks) if marks else ''}. The vertical line marks the frame of "
-        rf"Fig.~\ref{{fig:pooling}}.}}")
-    others = frag["others"]
-    rest = ("" if not others else
-            rf"; the last column holds the other label, with $e = {sum(others.values()):.2f}$, and its open dots mark "
-            r"the categories on its chain" if len(others) == 1 else
-            rf"; the last column holds the {counted(len(others))} other labels, with $e = {sum(others.values()):.2f}$ "
-            r"together, and its open dots mark the categories on their chains")
-    named = next(r for r in frag["rows"] if r["node"] == frag["said"])
-    pooling = (
-        rf"\caption{{How the robot names the {truth} of Fig.~\ref{{fig:track}} at {frag['t']:.1f}\,s, the first frame "
-        rf"at which it names it. Columns: the label senses of the track, each with its evidence $e${rest}. A dot "
-        rf"marks each category on a sense's WordNet chain. Rows: these categories, most informative first, with their "
-        rf"information $I$ and their share $\pi$ of the evidence. Grey rows cannot be said: their share is below the "
-        rf"threshold $\lambda = {lam:.2f}$, or they carry less than one bit (below the dotted line). The first row "
-        rf"that passes is \emph{{{tex(named['word'])}}}.}}")
-    return {"track": wrapped(track), "pooling": wrapped(pooling)}
+    on = {r["node"]: set(r["columns"]) for r in frag["rows"]}
+    below = [s["word"] for s in frag["senses"] if s["sense"] != said and s["sense"] in on.get(said, ())]
+    support = (rf", so {listed([tex(w) for w in below])}, a kind of {tex(lemma(said))}, also "
+               rf"support{'s' if len(below) == 1 else ''} {tex(lemma(said))}" if below else "")
+    chain = {r["node"] for r in frag["rows"]}
+    later = next((s["label"] for r in rows[star + 1:] for s in r["sightings"]
+                  if s["sense"] is not None and s["sense"] not in chain), None)
+    kept = rf", also when the detector later says {tex(later)}" if later else ""
+    naming = (
+        rf"\caption{{How the robot names one object, {article(truth)} in an NYU Depth V2 recording processed by the "
+        rf"robot's detector and tracker. Top: the detector's label at each decision frame and what the robot says. "
+        rf"Bottom: the state at {frag['t']:.1f}\,s, when the robot first names the object. Each label's evidence $e$, "
+        rf"its faded count of sightings, counts for its WordNet sense and for every category above it{support}. A bar "
+        rf"is the category's share $\pi$ of the track's evidence, coloured by the label that brought it. The robot "
+        rf"says the most specific category whose share reaches the threshold $\hat\lambda$ certified by the "
+        rf"calibration, and keeps that name{kept}.}}")
+    return {"naming": wrapped(naming)}
 
 
 # ---------------------------------------------------------------------------------------------- draw
 def pooling_frame(rows: Sequence[dict]) -> int:
-    """The decision frame figure 2 draws: the first at which a name is said, the only frame whose shares choose the
-    name (it is kept from then on); else the last frame."""
+    """The decision frame whose chain the figure draws: the first at which a name is said, the only frame whose
+    shares choose the name (it is kept from then on); else the last frame."""
     return next((k for k, r in enumerate(rows) if r["said"]), len(rows) - 1)
 
 
 def figure_record(record: dict, life: dict, tree, threshold: dict, ranked: Sequence[dict] = (),
                   skipped: Optional[Dict[str, str]] = None) -> dict:
-    """Everything both figures show, for one evidence life of a replay record at the calibrated ``threshold``
+    """Everything the figure shows, for one evidence life of a replay record at the calibrated ``threshold``
     (``run_oracle.calibrated``): the JSON written next to them."""
     from decision import HALF_LIFE, PRIOR
 
@@ -931,14 +860,14 @@ def draw(argv: Sequence[str]) -> Optional[dict]:
 
 
 def write_figures(folder: Path, rec: dict) -> None:
-    """The two figures' LaTeX and the record, into ``folder``."""
-    (folder / "track.tex").write_text(track_tex(rec))
-    (folder / "pooling.tex").write_text(pooling_tex(rec))
+    """The figure's LaTeX and the record, into ``folder``."""
+    (folder / "naming.tex").write_text(naming_tex(rec))
     (folder / "track_naming.json").write_text(json.dumps(rec, indent=1) + "\n")
 
 
 def recaption(argv: Sequence[str]) -> None:
-    """The captions written again from a figures folder's record; the drawn parts and every number stay as drawn."""
+    """The figure's LaTeX and caption written again from a figures folder's record; the crops and every number stay
+    as drawn."""
     p = argparse.ArgumentParser(prog="track_naming_figures.py captions")
     p.add_argument("figures", type=Path, help="a folder that draw wrote")
     a = p.parse_args(argv)

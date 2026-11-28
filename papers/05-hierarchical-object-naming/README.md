@@ -72,7 +72,7 @@ The first recomputes every number and figure of the paper from the stored result
 |---|---|
 | `reproduce.sh` | the three reproduction levels below |
 | `results/` | the stored outputs every number of the paper comes from, with `SHA256SUMS` ([results/README.md](results/README.md)) |
-| `figures/` | the LaTeX of Figs. 1 to 3, and the record Figs. 1 and 2 are drawn from |
+| `figures/` | the LaTeX of Figs. 1 to 3, and the records Figs. 1 and 2 are drawn from |
 | `examples/` | one tracked object, frame by frame, from the stored record (`one_track.py`, its output `one_track.txt`) |
 | `data/` | scene lists, detector settings, input hashes, and the scripts that fetch and lay out the public inputs |
 | `media/` | the images of this page, drawn from `results/` and `figures/` by `python tools/studio/paper_pages 05` ([media/SOURCES.md](media/SOURCES.md)) |
@@ -86,7 +86,7 @@ figures are drawn by `tools/figures`.
 |---|---|
 | Evidence of a track, fading (Section III-B, Eq. (4)) | `cognitus_spatial/tracking.py`: `TrackName`, `LabelBelief`; `TrackingConfig.label_half_life_s` (4 s). Harness: `tools/track_naming/evidence.py` |
 | Pooling into the WordNet categories, information content (Section III-C, Eqs. (5), (6)) | `cognitus_spatial/track_naming.py`: `Tree`, `Tree.pool`, `category_tree`, `MIN_INFORMATION` (one bit) |
-| The decision: smoothed share, most specific passing category, commitment (Section III-D, Eqs. (7) to (9), Algorithm 1) | `track_naming.most_specific`, `tracking.TrackName.decide`; `TrackingConfig.min_evidence` (prior, 1.5) and `name_share` (threshold, 0.78). Harness: `tools/track_naming/decision.py` |
+| The decision: smoothed share, most specific passing category, commitment (Section III-D, Eqs. (7) to (9)) | `track_naming.most_specific`, `tracking.TrackName.decide`; `TrackingConfig.min_evidence` (prior, 1.5) and `name_share` (threshold, 0.78). Harness: `tools/track_naming/decision.py` |
 | The word said for a category | `track_naming.said_word`, `track_naming.lemma` |
 | The naming loss (Section III-E) | `tools/track_naming/loss.py` |
 | Calibration: Learn-then-Test, betting and Hoeffding-Bentkus p-values (Section III-F, Eqs. (11), (12)) | `tools/track_naming/calibrate.py` |
@@ -96,7 +96,7 @@ figures are drawn by `tools/figures`.
 | E1 (ground-truth tracks) and E2 (the robot's tracker) | `tools/track_naming/run_oracle.py`, inputs by `detect_scannet.py` |
 | Human validation of the loss (Section IV-G) | `tools/track_naming/name_judge.py` |
 | On-robot evaluation on NYU Depth V2 (Section IV-H) | `tools/track_naming/nyu_pilot.py` |
-| Figures | `tools/figures/track_naming_curves.py`, `tools/figures/track_naming_figures.py` |
+| Figures | `tools/figures/track_naming_curves.py`, `tools/figures/track_naming_figures.py`, `tools/figures/track_naming_robot_frames.py` |
 
 **Version.** The tracker names its tracks with the engine chosen by `naming_engine` (`TrackingConfig`, and the
 perception parameter of the same name): `naming-v2` is this paper's rule and the default; `naming-v1` is the earlier
@@ -116,7 +116,8 @@ are the platform's, configured as on the robot (`data/detection_settings.json`: 
 | Table II | `sensitivity/e7_*.json`, Valid from `sensitivity/validity/check_e7_*.json` | `run_oracle.py` with one setting changed |
 | Section IV-G | `human_check/score.json` (pass `judge_a`) | `name_judge.py` |
 | Table III | `robot_nyu/scenes/summary.json`, one file per scene beside it | `nyu_pilot.py` on the robot |
-| Figs. 1, 2 | `figures/track_naming.json` | `track_naming_figures.py replay`, `draw` on the robot |
+| Fig. 2 | `figures/track_naming.json` | `track_naming_figures.py replay`, `draw` on the robot |
+| Fig. 1 | `figures/robot_frames.json`, from `robot_nyu/scenes/` | `track_naming_robot_frames.py draw` on the robot |
 
 ## Reproducing
 
@@ -168,8 +169,10 @@ python tools/track_naming/nyu_pilot.py <out> data/sequences_full/* --labelled ny
     --calibration papers/05-hierarchical-object-naming/results/runs/final_e2_wsr.json
 ```
 
-The figures are drawn from that run by `tools/figures/track_naming_figures.py` (`replay`, then `draw`); the fixed
-selection criteria of the drawn track are in `figures/track_naming.json` (`criteria`).
+Fig. 2 is drawn from that run by `tools/figures/track_naming_figures.py` (`replay`, then `draw`); the fixed
+selection criteria of the drawn track are in `figures/track_naming.json` (`criteria`). Fig. 1 is drawn from the stored rows of the run
+by `tools/figures/track_naming_robot_frames.py draw` with the labelled set; its frame criteria are in
+`figures/robot_frames.json` (`criteria`).
 
 ## Data
 

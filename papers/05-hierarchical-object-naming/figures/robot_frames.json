@@ -1,0 +1,1255 @@
+{
+ "criteria": [
+  "C1 the judged objects of Table III: matched to a track at their labelled frame (mask IoU >= 0.5), NYU class placed as a label sense (source label or word).",
+  "C2 a labelled frame with at least 10 judged objects, so that a panel shows a room rather than a few objects.",
+  "C3 representative: over the frame's judged objects, the percentages named wrongly by the detector's label, named wrongly by the robot and left unnamed by the robot; the frame's distance is the sum of their absolute differences from the same percentages over all judged objects of the run, in percentage points.",
+  "Ranking: distance, smallest first; at most one frame per recording; the first 3 are drawn, in that order."
+ ],
+ "run": {
+  "detector_wrong": 47.7,
+  "robot_wrong": 13.7,
+  "robot_silent": 51.0,
+  "objects": 999
+ },
+ "candidates": [
+  {
+   "scene": "office_kitchen_0002",
+   "labelled": 412,
+   "objects": 13,
+   "detector_wrong": 46.2,
+   "robot_wrong": 15.4,
+   "robot_silent": 46.2,
+   "distance": 8.06,
+   "chosen": true
+  },
+  {
+   "scene": "home_storage_0001",
+   "labelled": 397,
+   "objects": 11,
+   "detector_wrong": 45.5,
+   "robot_wrong": 9.1,
+   "robot_silent": 54.5,
+   "distance": 10.51,
+   "chosen": true
+  },
+  {
+   "scene": "kitchen_0023",
+   "labelled": 770,
+   "objects": 12,
+   "detector_wrong": 41.7,
+   "robot_wrong": 8.3,
+   "robot_silent": 50.0,
+   "distance": 12.41,
+   "chosen": true
+  },
+  {
+   "scene": "office_kitchen_0002",
+   "labelled": 410,
+   "objects": 13,
+   "detector_wrong": 38.5,
+   "robot_wrong": 15.4,
+   "robot_silent": 46.2,
+   "distance": 15.75,
+   "chosen": false
+  },
+  {
+   "scene": "study_0002",
+   "labelled": 474,
+   "objects": 11,
+   "detector_wrong": 45.5,
+   "robot_wrong": 9.1,
+   "robot_silent": 63.6,
+   "distance": 19.6,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0023",
+   "labelled": 768,
+   "objects": 17,
+   "detector_wrong": 58.8,
+   "robot_wrong": 23.5,
+   "robot_silent": 52.9,
+   "distance": 22.88,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0010",
+   "labelled": 137,
+   "objects": 15,
+   "detector_wrong": 33.3,
+   "robot_wrong": 13.3,
+   "robot_silent": 60.0,
+   "distance": 23.84,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0034",
+   "labelled": 938,
+   "objects": 12,
+   "detector_wrong": 41.7,
+   "robot_wrong": 0.0,
+   "robot_silent": 41.7,
+   "distance": 29.08,
+   "chosen": false
+  },
+  {
+   "scene": "furniture_store_0001a",
+   "labelled": 225,
+   "objects": 12,
+   "detector_wrong": 33.3,
+   "robot_wrong": 0.0,
+   "robot_silent": 50.0,
+   "distance": 29.08,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0113",
+   "labelled": 1159,
+   "objects": 11,
+   "detector_wrong": 36.4,
+   "robot_wrong": 18.2,
+   "robot_silent": 36.4,
+   "distance": 30.44,
+   "chosen": false
+  },
+  {
+   "scene": "home_storage_0001",
+   "labelled": 401,
+   "objects": 12,
+   "detector_wrong": 58.3,
+   "robot_wrong": 25.0,
+   "robot_silent": 41.7,
+   "distance": 31.16,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0054",
+   "labelled": 905,
+   "objects": 17,
+   "detector_wrong": 52.9,
+   "robot_wrong": 11.8,
+   "robot_silent": 76.5,
+   "distance": 32.66,
+   "chosen": false
+  },
+  {
+   "scene": "office_0019",
+   "labelled": 610,
+   "objects": 11,
+   "detector_wrong": 63.6,
+   "robot_wrong": 9.1,
+   "robot_silent": 63.6,
+   "distance": 33.2,
+   "chosen": false
+  },
+  {
+   "scene": "office_0019",
+   "labelled": 609,
+   "objects": 17,
+   "detector_wrong": 47.1,
+   "robot_wrong": 11.8,
+   "robot_silent": 82.4,
+   "distance": 34.04,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0030b",
+   "labelled": 802,
+   "objects": 11,
+   "detector_wrong": 54.5,
+   "robot_wrong": 36.4,
+   "robot_silent": 45.5,
+   "distance": 34.94,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0028",
+   "labelled": 920,
+   "objects": 13,
+   "detector_wrong": 23.1,
+   "robot_wrong": 7.7,
+   "robot_silent": 46.2,
+   "distance": 35.49,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0054",
+   "labelled": 906,
+   "objects": 13,
+   "detector_wrong": 69.2,
+   "robot_wrong": 23.1,
+   "robot_silent": 46.2,
+   "distance": 35.64,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0023",
+   "labelled": 767,
+   "objects": 17,
+   "detector_wrong": 52.9,
+   "robot_wrong": 23.5,
+   "robot_silent": 29.4,
+   "distance": 36.55,
+   "chosen": false
+  },
+  {
+   "scene": "living_room_0083",
+   "labelled": 587,
+   "objects": 12,
+   "detector_wrong": 33.3,
+   "robot_wrong": 8.3,
+   "robot_silent": 33.3,
+   "distance": 37.41,
+   "chosen": false
+  },
+  {
+   "scene": "reception_room_0003",
+   "labelled": 465,
+   "objects": 15,
+   "detector_wrong": 33.3,
+   "robot_wrong": 0.0,
+   "robot_silent": 40.0,
+   "distance": 39.08,
+   "chosen": false
+  },
+  {
+   "scene": "basement_0001a",
+   "labelled": 492,
+   "objects": 14,
+   "detector_wrong": 71.4,
+   "robot_wrong": 28.6,
+   "robot_silent": 50.0,
+   "distance": 39.49,
+   "chosen": false
+  },
+  {
+   "scene": "study_0001a",
+   "labelled": 470,
+   "objects": 11,
+   "detector_wrong": 36.4,
+   "robot_wrong": 9.1,
+   "robot_silent": 27.3,
+   "distance": 39.69,
+   "chosen": false
+  },
+  {
+   "scene": "office_kitchen_0002",
+   "labelled": 413,
+   "objects": 10,
+   "detector_wrong": 20.0,
+   "robot_wrong": 0.0,
+   "robot_silent": 50.0,
+   "distance": 42.41,
+   "chosen": false
+  },
+  {
+   "scene": "furniture_store_0002c",
+   "labelled": 244,
+   "objects": 12,
+   "detector_wrong": 41.7,
+   "robot_wrong": 25.0,
+   "robot_silent": 25.0,
+   "distance": 43.32,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0054",
+   "labelled": 907,
+   "objects": 12,
+   "detector_wrong": 41.7,
+   "robot_wrong": 25.0,
+   "robot_silent": 25.0,
+   "distance": 43.32,
+   "chosen": false
+  },
+  {
+   "scene": "cafe_0001c",
+   "labelled": 122,
+   "objects": 10,
+   "detector_wrong": 70.0,
+   "robot_wrong": 10.0,
+   "robot_silent": 70.0,
+   "distance": 45.02,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0037",
+   "labelled": 830,
+   "objects": 10,
+   "detector_wrong": 70.0,
+   "robot_wrong": 10.0,
+   "robot_silent": 70.0,
+   "distance": 45.02,
+   "chosen": false
+  },
+  {
+   "scene": "study_0002",
+   "labelled": 476,
+   "objects": 12,
+   "detector_wrong": 75.0,
+   "robot_wrong": 25.0,
+   "robot_silent": 58.3,
+   "distance": 45.92,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0028",
+   "labelled": 921,
+   "objects": 10,
+   "detector_wrong": 50.0,
+   "robot_wrong": 0.0,
+   "robot_silent": 20.0,
+   "distance": 46.92,
+   "chosen": false
+  },
+  {
+   "scene": "reception_room_0003",
+   "labelled": 463,
+   "objects": 14,
+   "detector_wrong": 28.6,
+   "robot_wrong": 7.1,
+   "robot_silent": 28.6,
+   "distance": 48.13,
+   "chosen": false
+  },
+  {
+   "scene": "printer_room_0001",
+   "labelled": 450,
+   "objects": 11,
+   "detector_wrong": 81.8,
+   "robot_wrong": 27.3,
+   "robot_silent": 54.5,
+   "distance": 51.22,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0034",
+   "labelled": 939,
+   "objects": 10,
+   "detector_wrong": 30.0,
+   "robot_wrong": 10.0,
+   "robot_silent": 20.0,
+   "distance": 52.41,
+   "chosen": false
+  },
+  {
+   "scene": "study_0002",
+   "labelled": 473,
+   "objects": 13,
+   "detector_wrong": 69.2,
+   "robot_wrong": 7.7,
+   "robot_silent": 76.9,
+   "distance": 53.48,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0089",
+   "labelled": 1094,
+   "objects": 12,
+   "detector_wrong": 58.3,
+   "robot_wrong": 25.0,
+   "robot_silent": 16.7,
+   "distance": 56.16,
+   "chosen": false
+  },
+  {
+   "scene": "furniture_store_0002c",
+   "labelled": 245,
+   "objects": 12,
+   "detector_wrong": 83.3,
+   "robot_wrong": 33.3,
+   "robot_silent": 50.0,
+   "distance": 56.16,
+   "chosen": false
+  },
+  {
+   "scene": "study_0002",
+   "labelled": 475,
+   "objects": 10,
+   "detector_wrong": 80.0,
+   "robot_wrong": 30.0,
+   "robot_silent": 40.0,
+   "distance": 59.49,
+   "chosen": false
+  },
+  {
+   "scene": "reception_room_0003",
+   "labelled": 462,
+   "objects": 10,
+   "detector_wrong": 20.0,
+   "robot_wrong": 10.0,
+   "robot_silent": 80.0,
+   "distance": 60.51,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0030b",
+   "labelled": 801,
+   "objects": 14,
+   "detector_wrong": 78.6,
+   "robot_wrong": 21.4,
+   "robot_silent": 28.6,
+   "distance": 60.92,
+   "chosen": false
+  },
+  {
+   "scene": "home_storage_0001",
+   "labelled": 398,
+   "objects": 15,
+   "detector_wrong": 93.3,
+   "robot_wrong": 20.0,
+   "robot_silent": 40.0,
+   "distance": 62.82,
+   "chosen": false
+  },
+  {
+   "scene": "dining_room_0003",
+   "labelled": 1348,
+   "objects": 23,
+   "detector_wrong": 52.2,
+   "robot_wrong": 34.8,
+   "robot_silent": 13.0,
+   "distance": 63.4,
+   "chosen": false
+  },
+  {
+   "scene": "living_room_0083",
+   "labelled": 588,
+   "objects": 13,
+   "detector_wrong": 61.5,
+   "robot_wrong": 23.1,
+   "robot_silent": 7.7,
+   "distance": 66.41,
+   "chosen": false
+  },
+  {
+   "scene": "living_room_0034a",
+   "labelled": 1225,
+   "objects": 11,
+   "detector_wrong": 9.1,
+   "robot_wrong": 0.0,
+   "robot_silent": 36.4,
+   "distance": 66.96,
+   "chosen": false
+  },
+  {
+   "scene": "office_kitchen_0002",
+   "labelled": 411,
+   "objects": 12,
+   "detector_wrong": 41.7,
+   "robot_wrong": 41.7,
+   "robot_silent": 16.7,
+   "distance": 68.32,
+   "chosen": false
+  },
+  {
+   "scene": "bathroom_0026",
+   "labelled": 687,
+   "objects": 11,
+   "detector_wrong": 54.5,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 69.56,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0028",
+   "labelled": 919,
+   "objects": 10,
+   "detector_wrong": 40.0,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 70.51,
+   "chosen": false
+  },
+  {
+   "scene": "furniture_store_0002c",
+   "labelled": 243,
+   "objects": 13,
+   "detector_wrong": 38.5,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 72.05,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0023",
+   "labelled": 769,
+   "objects": 13,
+   "detector_wrong": 69.2,
+   "robot_wrong": 46.2,
+   "robot_silent": 30.8,
+   "distance": 74.1,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0037",
+   "labelled": 829,
+   "objects": 15,
+   "detector_wrong": 60.0,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 75.02,
+   "chosen": false
+  },
+  {
+   "scene": "furniture_store_0001a",
+   "labelled": 223,
+   "objects": 11,
+   "detector_wrong": 54.5,
+   "robot_wrong": 54.5,
+   "robot_silent": 18.2,
+   "distance": 80.4,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0042",
+   "labelled": 849,
+   "objects": 15,
+   "detector_wrong": 66.7,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 81.68,
+   "chosen": false
+  },
+  {
+   "scene": "dining_room_0003",
+   "labelled": 1346,
+   "objects": 15,
+   "detector_wrong": 60.0,
+   "robot_wrong": 40.0,
+   "robot_silent": 6.7,
+   "distance": 82.82,
+   "chosen": false
+  },
+  {
+   "scene": "kitchen_0023",
+   "labelled": 766,
+   "objects": 11,
+   "detector_wrong": 27.3,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 83.24,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0089",
+   "labelled": 1093,
+   "objects": 10,
+   "detector_wrong": 20.0,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 90.51,
+   "chosen": false
+  },
+  {
+   "scene": "basement_0001a",
+   "labelled": 489,
+   "objects": 11,
+   "detector_wrong": 81.8,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 96.83,
+   "chosen": false
+  },
+  {
+   "scene": "bedroom_0034",
+   "labelled": 937,
+   "objects": 12,
+   "detector_wrong": 8.3,
+   "robot_wrong": 0.0,
+   "robot_silent": 100.0,
+   "distance": 102.18,
+   "chosen": false
+  }
+ ],
+ "frames": [
+  {
+   "scene": "office_kitchen_0002",
+   "labelled": 412,
+   "objects": [
+    {
+     "object": 0,
+     "nyu": "bottle",
+     "truth": "bottle.n.01",
+     "detector": "dishsoap",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": "dishwasher detergent",
+     "robot_sense": "dishwasher_detergent.n.01",
+     "robot_verdict": "wrong",
+     "robot_key": "wrong",
+     "general": false,
+     "anchor_cm": [
+      2.483,
+      1.797
+     ],
+     "area_px": 742
+    },
+    {
+     "object": 5,
+     "nyu": "cabinet",
+     "truth": "cabinet.n.01",
+     "detector": "cabinetry",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "instrumentality",
+     "robot_sense": "instrumentality.n.03",
+     "robot_verdict": "right",
+     "robot_key": "general",
+     "general": true,
+     "anchor_cm": [
+      3.458,
+      0.364
+     ],
+     "area_px": 57154
+    },
+    {
+     "object": 7,
+     "nyu": "cabinet",
+     "truth": "cabinet.n.01",
+     "detector": "shelf",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": "shelf",
+     "robot_sense": "shelf.n.01",
+     "robot_verdict": "wrong",
+     "robot_key": "wrong",
+     "general": false,
+     "anchor_cm": [
+      0.771,
+      2.941
+     ],
+     "area_px": 132429
+    },
+    {
+     "object": 17,
+     "nyu": "faucet",
+     "truth": "faucet.n.01",
+     "detector": "faucet",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "faucet",
+     "robot_sense": "faucet.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      2.11,
+      1.381
+     ],
+     "area_px": 1387
+    },
+    {
+     "object": 20,
+     "nyu": "bowl",
+     "truth": "bowl.n.03",
+     "detector": "bowl",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      5.627,
+      2.127
+     ],
+     "area_px": 834
+    },
+    {
+     "object": 21,
+     "nyu": "sink",
+     "truth": "sink.n.01",
+     "detector": "sink",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "sink",
+     "robot_sense": "sink.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      1.78,
+      1.966
+     ],
+     "area_px": 2894
+    },
+    {
+     "object": 22,
+     "nyu": "cup",
+     "truth": "cup.n.01",
+     "detector": "roll",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      5.373,
+      2.0
+     ],
+     "area_px": 1436
+    },
+    {
+     "object": 23,
+     "nyu": "cup",
+     "truth": "cup.n.01",
+     "detector": "paper towel",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      5.669,
+      1.873
+     ],
+     "area_px": 1900
+    },
+    {
+     "object": 24,
+     "nyu": "paper towel",
+     "truth": "paper_towel.n.01",
+     "detector": "paper towel",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "paper towel",
+     "robot_sense": "paper_towel.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      3.271,
+      1.644
+     ],
+     "area_px": 4367
+    },
+    {
+     "object": 25,
+     "nyu": "paper towel",
+     "truth": "paper_towel.n.01",
+     "detector": "paper towel",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "paper towel",
+     "robot_sense": "paper_towel.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      4.932,
+      1.415
+     ],
+     "area_px": 1854
+    },
+    {
+     "object": 26,
+     "nyu": "container",
+     "truth": "container.n.01",
+     "detector": "glass jar",
+     "detector_verdict": "finer",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      4.297,
+      1.686
+     ],
+     "area_px": 1861
+    },
+    {
+     "object": 27,
+     "nyu": "container",
+     "truth": "container.n.01",
+     "detector": "sake",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      4.593,
+      1.754
+     ],
+     "area_px": 1843
+    },
+    {
+     "object": 29,
+     "nyu": "container",
+     "truth": "container.n.01",
+     "detector": "gift",
+     "detector_verdict": "no sense",
+     "detector_key": "none",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      3.712,
+      1.644
+     ],
+     "area_px": 1485
+    }
+   ],
+   "detector_wrong": 46.2,
+   "robot_wrong": 15.4,
+   "robot_silent": 46.2,
+   "distance": 8.06,
+   "chosen": true
+  },
+  {
+   "scene": "home_storage_0001",
+   "labelled": 397,
+   "objects": [
+    {
+     "object": 0,
+     "nyu": "cabinet",
+     "truth": "cabinet.n.01",
+     "detector": "side cabinet",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "instrumentality",
+     "robot_sense": "instrumentality.n.03",
+     "robot_verdict": "right",
+     "robot_key": "general",
+     "general": true,
+     "anchor_cm": [
+      3.915,
+      2.331
+     ],
+     "area_px": 6109
+    },
+    {
+     "object": 2,
+     "nyu": "chair",
+     "truth": "chair.n.01",
+     "detector": "rocking chair",
+     "detector_verdict": "finer",
+     "detector_key": "wrong",
+     "robot": "furniture",
+     "robot_sense": "furniture.n.01",
+     "robot_verdict": "right",
+     "robot_key": "general",
+     "general": true,
+     "anchor_cm": [
+      0.314,
+      1.771
+     ],
+     "area_px": 6590
+    },
+    {
+     "object": 14,
+     "nyu": "box",
+     "truth": "box.n.01",
+     "detector": "storage box",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      0.237,
+      2.797
+     ],
+     "area_px": 5507
+    },
+    {
+     "object": 15,
+     "nyu": "box",
+     "truth": "box.n.01",
+     "detector": "basket container",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      4.424,
+      2.11
+     ],
+     "area_px": 2289
+    },
+    {
+     "object": 16,
+     "nyu": "box",
+     "truth": "box.n.01",
+     "detector": "storage box",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "instrumentality",
+     "robot_sense": "instrumentality.n.03",
+     "robot_verdict": "right",
+     "robot_key": "general",
+     "general": true,
+     "anchor_cm": [
+      4.085,
+      1.89
+     ],
+     "area_px": 1768
+    },
+    {
+     "object": 17,
+     "nyu": "bag",
+     "truth": "bag.n.01",
+     "detector": "American shorthair",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      1.492,
+      1.305
+     ],
+     "area_px": 3229
+    },
+    {
+     "object": 20,
+     "nyu": "blinds",
+     "truth": "window_blind.n.01",
+     "detector": "blind",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "window blind",
+     "robot_sense": "window_blind.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      3.636,
+      0.669
+     ],
+     "area_px": 18579
+    },
+    {
+     "object": 22,
+     "nyu": "blinds",
+     "truth": "window_blind.n.01",
+     "detector": "blind",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      0.508,
+      0.788
+     ],
+     "area_px": 19583
+    },
+    {
+     "object": 27,
+     "nyu": "television",
+     "truth": "television_receiver.n.01",
+     "detector": "tv cabinet",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": "cabinet",
+     "robot_sense": "cabinet.n.01",
+     "robot_verdict": "wrong",
+     "robot_key": "wrong",
+     "general": false,
+     "anchor_cm": [
+      4.915,
+      3.246
+     ],
+     "area_px": 25361
+    },
+    {
+     "object": 28,
+     "nyu": "stroller",
+     "truth": "baby_buggy.n.01",
+     "detector": "dolly",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      0.627,
+      2.627
+     ],
+     "area_px": 3478
+    },
+    {
+     "object": 30,
+     "nyu": "comforter",
+     "truth": "quilt.n.01",
+     "detector": "ray",
+     "detector_verdict": "no sense",
+     "detector_key": "none",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      4.153,
+      1.339
+     ],
+     "area_px": 12072
+    }
+   ],
+   "detector_wrong": 45.5,
+   "robot_wrong": 9.1,
+   "robot_silent": 54.5,
+   "distance": 10.51,
+   "chosen": true
+  },
+  {
+   "scene": "kitchen_0023",
+   "labelled": 770,
+   "objects": [
+    {
+     "object": 0,
+     "nyu": "bottle",
+     "truth": "bottle.n.01",
+     "detector": "bottle",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      1.873,
+      2.305
+     ],
+     "area_px": 1150
+    },
+    {
+     "object": 1,
+     "nyu": "cabinet",
+     "truth": "cabinet.n.01",
+     "detector": "kitchen cabinet",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "instrumentality",
+     "robot_sense": "instrumentality.n.03",
+     "robot_verdict": "right",
+     "robot_key": "general",
+     "general": true,
+     "anchor_cm": [
+      5.153,
+      0.61
+     ],
+     "area_px": 21311
+    },
+    {
+     "object": 2,
+     "nyu": "cabinet",
+     "truth": "cabinet.n.01",
+     "detector": "kitchen cabinet",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "cabinet",
+     "robot_sense": "cabinet.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      0.686,
+      0.686
+     ],
+     "area_px": 31716
+    },
+    {
+     "object": 4,
+     "nyu": "cabinet",
+     "truth": "cabinet.n.01",
+     "detector": "kitchen counter",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": "counter",
+     "robot_sense": "counter.n.01",
+     "robot_verdict": "wrong",
+     "robot_key": "wrong",
+     "general": false,
+     "anchor_cm": [
+      1.881,
+      3.805
+     ],
+     "area_px": 65868
+    },
+    {
+     "object": 6,
+     "nyu": "dishwasher",
+     "truth": "dishwasher.n.01",
+     "detector": "dish washer",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "dish washer",
+     "robot_sense": "dishwasher.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      0.619,
+      3.729
+     ],
+     "area_px": 22773
+    },
+    {
+     "object": 7,
+     "nyu": "faucet",
+     "truth": "faucet.n.01",
+     "detector": "faucet",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "faucet",
+     "robot_sense": "faucet.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      3.119,
+      1.949
+     ],
+     "area_px": 1164
+    },
+    {
+     "object": 10,
+     "nyu": "window",
+     "truth": "window.n.01",
+     "detector": "bedroom window",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": "window",
+     "robot_sense": "window.n.01",
+     "robot_verdict": "right",
+     "robot_key": "right",
+     "general": false,
+     "anchor_cm": [
+      2.814,
+      0.856
+     ],
+     "area_px": 55573
+    },
+    {
+     "object": 12,
+     "nyu": "electrical outlet",
+     "truth": "wall_socket.n.01",
+     "detector": "socket",
+     "detector_verdict": "right",
+     "detector_key": "right",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      0.932,
+      1.763
+     ],
+     "area_px": 646
+    },
+    {
+     "object": 13,
+     "nyu": "soap",
+     "truth": "soap.n.01",
+     "detector": "plate",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      2.288,
+      2.398
+     ],
+     "area_px": 663
+    },
+    {
+     "object": 14,
+     "nyu": "towel",
+     "truth": "towel.n.01",
+     "detector": "checkbook",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      1.568,
+      2.619
+     ],
+     "area_px": 1597
+    },
+    {
+     "object": 15,
+     "nyu": "candlestick",
+     "truth": "candlestick.n.01",
+     "detector": "eggbeater",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      1.534,
+      2.331
+     ],
+     "area_px": 2016
+    },
+    {
+     "object": 17,
+     "nyu": "blender",
+     "truth": "blender.n.01",
+     "detector": "coffee machine",
+     "detector_verdict": "wrong",
+     "detector_key": "wrong",
+     "robot": null,
+     "robot_sense": null,
+     "robot_verdict": "silent",
+     "robot_key": null,
+     "general": false,
+     "anchor_cm": [
+      5.72,
+      2.432
+     ],
+     "area_px": 628
+    }
+   ],
+   "detector_wrong": 41.7,
+   "robot_wrong": 8.3,
+   "robot_silent": 50.0,
+   "distance": 12.41,
+   "chosen": true
+  }
+ ],
+ "panel_cm": [
+  5.7881,
+  4.4068
+ ],
+ "gap_cm": 0.1186,
+ "threshold": 0.78
+}

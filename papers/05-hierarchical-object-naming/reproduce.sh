@@ -50,7 +50,10 @@ numbers() {
     same "$OUT/figures/curves.tex" "$HERE/figures/curves.tex"
     cp "$HERE/figures/track_naming.json" "$OUT/figures/"
     "$PY" "$REPO/tools/figures/track_naming_figures.py" captions "$OUT/figures"
-    for f in track.tex pooling.tex track_naming.json; do same "$OUT/figures/$f" "$HERE/figures/$f"; done
+    for f in naming.tex track_naming.json; do same "$OUT/figures/$f" "$HERE/figures/$f"; done
+    cp "$HERE/figures/robot_frames.json" "$OUT/figures/"
+    "$PY" "$REPO/tools/figures/track_naming_robot_frames.py" tex "$OUT/figures"
+    same "$OUT/figures/robot_frames.tex" "$HERE/figures/robot_frames.tex"
     echo "== example"
     "$PY" "$HERE/examples/one_track.py" > "$OUT/one_track.txt"
     same "$OUT/one_track.txt" "$HERE/examples/one_track.txt"

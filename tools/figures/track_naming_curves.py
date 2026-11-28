@@ -6,10 +6,8 @@ often it names wrongly, over its whole grid, on E1's test objects.
 
 The run is ``tools/track_naming/run_oracle.py``'s JSON; each method's ``curve`` holds, per grid point from the
 conservative end, the share of test tracks named wrongly at some frame (``risk``), named at least once
-(``tracks_named``) and the hierarchical coverage (``coverage``).  One column, two panels sharing the risk axis:
-
-* (a) the percentage of objects named wrongly against the percentage named;
-* (b) the percentage of objects named wrongly against the coverage (the hierarchical coverage of the paper's reference).
+(``tracks_named``) and the hierarchical coverage (``coverage``).  One column, one panel: the percentage of objects
+named wrongly against the percentage named (coverage is reported in Table I).
 
 Each curve runs over the rule's grid as measured, without the silent rule's (0, 0) prepended (a rule whose strictest
 point already names most objects is drawn from there, not from the origin); the declared rate (``settings.alpha``,
@@ -61,12 +59,12 @@ def points(curve: dict, x: str, scale: float, index: int) -> Tuple[List[Tuple[fl
     return out, place
 
 
-def plot(style: str, pts: Sequence[Tuple[float, float]], place: Optional[int], extra: str = "") -> str:
+def plot(style: str, pts: Sequence[Tuple[float, float]], place: Optional[int]) -> str:
     """One curve, its mark only at the 1-based point ``place`` (none without one)."""
     marks = (f", mark indices={{{place}}}, mark options={{solid}}, legend image post style={{mark indices={{2}}}}"
              if place else ", mark=none")                          # the legend's sample shows the mark in its middle
     coordinates = " ".join(f"({x:g},{y:g})" for x, y in pts)
-    header = f"\\addplot[{style}{marks}{extra}] coordinates {{"
+    header = f"\\addplot[{style}{marks}] coordinates {{"
     return f"{source(header)}\n{source(coordinates, '  ')}}};"
 
 
@@ -76,35 +74,32 @@ def source(text: str, indent: str = "") -> str:
                          break_on_hyphens=False)
 
 
-def panel(run: dict, x: str, scale: float, xmax: float, tag: str, options: str, legend: bool) -> List[str]:
-    """One axis: every rule's curve against ``x`` (scaled by ``scale``, cut at ``xmax``), the declared rate, the
-    panel's tag."""
+def panel(run: dict, x: str, scale: float, xmax: float, options: str) -> List[str]:
+    """The axis: every rule's curve against ``x`` (scaled by ``scale``, cut at ``xmax``) and the declared rate."""
     alpha = float(run["settings"]["alpha"]) * 100
     out = [source(f"\\begin{{axis}}[tnc, xmin=0, xmax={xmax:g}, {options}]"),
            f"\\addplot[black!60, thin, dashed, forget plot] coordinates {{(0,{alpha:g}) ({xmax:g},{alpha:g})}};",
            f"\\node[font=\\scriptsize, anchor=south east, inner sep=1.5pt] at (axis cs:{xmax:g},{alpha:g}) "
-           "{declared rate};",
-           f"\\node[font=\\footnotesize, anchor=north west] at (rel axis cs:0,1) {{({tag})}};"]
+           "{declared rate};"]
     for method, (name, style) in STYLES.items():
         entry = run["methods"][method]
         pts, place = points(entry["curve"], x, scale, entry["calibrated"]["index"])
-        out.append(plot(style, pts, place, "" if legend else ", forget plot"))
-        if legend:
-            out.append(f"\\addlegendentry{{{name}}}")
+        out.append(plot(style, pts, place))
+        out.append(f"\\addlegendentry{{{name}}}")
     out.append("\\end{axis}")
     return out
 
 
 def caption(run: dict) -> str:
-    """A short caption: what the panels plot and how to read the marks and the dashed line; the rules that certified
+    """A short caption: what the figure plots and how to read the marks and the dashed line; the rules that certified
     no threshold are named.  What the curves show is said in the paper's text."""
     silent = [STYLES[m][0] for m in STYLES if run["methods"][m]["calibrated"]["index"] < 0]
     said = ""
     if silent:
         who = silent[0] if len(silent) == 1 else ", ".join(silent[:-1]) + " and " + silent[-1]
         said = f" {who[0].upper()}{who[1:]} {'certifies' if len(silent) == 1 else 'certify'} no threshold."
-    return (f"\\caption{{The percentage of objects named wrongly against (a) the percentage of objects named and "
-            f"(b) coverage, for every rule over its whole grid, with ground-truth tracks (E1). Marks: the certified "
+    return (f"\\caption{{The percentage of objects named wrongly against the percentage of objects named, for every "
+            f"rule over its whole grid, with ground-truth tracks (E1). Marks: the certified "
             f"thresholds. Dashed: the declared rate, which bounds the mean of the scenes' shares, not this pooled "
             f"percentage. The vertical axis is cut at {YMAX}\\%.{said}}}")
 
@@ -119,8 +114,6 @@ def figure(run: dict, origin: str) -> str:
         k = e["calibrated"]["index"]
         if k >= 0 and abs(e["curve"]["risk"][k] - e["test"]["risk"]) > 1e-12:
             raise ValueError(f"{method}: the certified point is not on the curve")
-    xmax = max(max(e["curve"]["coverage"]) for e in run["methods"].values())
-    xmax = -(-xmax * 10 // 1) / 10                                  # up to the next tenth
     lines = [f"% fig:curves, written by tools/figures/track_naming_curves.py from {origin}; do not edit by hand.",
              r"\begin{figure}[t]", r"\centering", r"\begin{tikzpicture}",
              r"\pgfplotsset{tnc/.style={width=\columnwidth, height=0.56\columnwidth, ymin=0, ymax=" + str(YMAX) +
@@ -129,13 +122,10 @@ def figure(run: dict, origin: str) -> str:
              r"  label style={font=\footnotesize},",
              r"  xticklabel style={/pgf/number format/fixed}, every axis plot/.append style={line join=round},",
              r"  legend cell align=left}}"]
-    lines += panel(run, "tracks_named", 100, 100, "a",
-                   r"name=a, xtick={0,20,...,100}, xlabel={Objects named (\%)}", False)
-    lines += panel(run, "coverage", 1, xmax, "b",
-                   r"at={(a.below south west)}, anchor=above north west, yshift=-1mm, "
-                   f"xtick={{0,0.2,...,{xmax:g}}}, xlabel={{Coverage}}, "
+    lines += panel(run, "tracks_named", 100, 100,
+                   r"xtick={0,20,...,100}, xlabel={Objects named (\%)}, "
                    r"legend style={font=\scriptsize, at={(0.5,-0.3)}, anchor=north, legend columns=2, draw=none, "
-                   r"/tikz/every even column/.append style={column sep=10pt}}", True)
+                   r"/tikz/every even column/.append style={column sep=10pt}}")
     lines += [r"\end{tikzpicture}", source(caption(run)), r"\label{fig:curves}", r"\end{figure}", ""]
     return "\n".join(lines)
 

@@ -1,0 +1,147 @@
+% Fig. 1 (fig:robotframes), written by tools/figures/track_naming_robot_frames.py from robot_frames.json:
+% edit the script, not this file.
+\begin{figure*}[t]
+\centering
+\definecolor{tnRight}{RGB}{0,158,115}\definecolor{tnGeneral}{RGB}{0,114,178}%
+\definecolor{tnWrong}{RGB}{213,94,0}\definecolor{tnNone}{RGB}{120,120,120}\definecolor{tnFaded}{RGB}{150,150,150}%
+\begin{tikzpicture}[x=1cm,y=1cm,
+  tag/.style={font=\fontsize{5.5}{6}\selectfont\sffamily\bfseries,text=white,rounded corners=1.2pt,inner xsep=0.06cm,inner ysep=0pt,minimum height=0.25cm,draw=white,line width=.3pt},
+  chip/.style={font=\fontsize{5.5}{6}\selectfont\sffamily,text=black,fill=white,fill opacity=.88,text opacity=1,rounded corners=1.2pt,inner xsep=0.06cm,inner ysep=0pt,minimum height=0.25cm,anchor=north west},
+  head/.style={font=\fontsize{7}{8.4}\selectfont\sffamily,inner sep=0pt},
+  lead/.style={draw=white,line width=.9pt},
+  leadc/.style={line width=.45pt},
+]
+\node[anchor=north west,inner sep=0pt] at (0.42,-0.4) {\includegraphics[width=17.602cm]{figures/robot_frames.pdf}};
+\node[head,rotate=90,font=\fontsize{7}{8.4}\selectfont\sffamily\bfseries] at (0.19,-2.603) {Detector's label};
+\node[head,rotate=90,font=\fontsize{7}{8.4}\selectfont\sffamily\bfseries] at (0.19,-7.129) {Robot's name};
+\node[head,anchor=base west] at (0.42,-0.28) {\textbf{Office kitchen}};
+\node[chip] at (0.48,-0.46) {\textbf{6} of 13 wrong};
+\node[tag,fill=tnWrong] at (2.903,-2.197) {dishsoap};
+\node[tag,fill=tnRight] at (3.878,-0.764) {cabinetry};
+\node[tag,fill=tnWrong] at (1.191,-3.341) {shelf};
+\node[tag,fill=tnRight] at (2.53,-1.781) {faucet};
+\draw[lead] (6.047,-2.527) -- (5.9,-2.527);
+\draw[leadc,tnRight] (6.047,-2.527) -- (5.9,-2.527);
+\fill[tnRight,draw=white,line width=.4pt] (6.047,-2.527) circle (.045);
+\node[tag,fill=tnRight] at (5.9,-2.527) {bowl};
+\draw[lead] (2.2,-2.366) -- (2.2,-2.656);
+\draw[leadc,tnRight] (2.2,-2.366) -- (2.2,-2.656);
+\fill[tnRight,draw=white,line width=.4pt] (2.2,-2.366) circle (.045);
+\node[tag,fill=tnRight] at (2.2,-2.656) {sink};
+\draw[lead] (5.793,-2.4) -- (5.793,-2.11);
+\draw[leadc,tnWrong] (5.793,-2.4) -- (5.793,-2.11);
+\fill[tnWrong,draw=white,line width=.4pt] (5.793,-2.4) circle (.045);
+\node[tag,fill=tnWrong] at (5.793,-2.11) {roll};
+\draw[lead] (6.089,-2.273) -- (5.536,-2.853);
+\draw[leadc,tnWrong] (6.089,-2.273) -- (5.536,-2.853);
+\fill[tnWrong,draw=white,line width=.4pt] (6.089,-2.273) circle (.045);
+\node[tag,fill=tnWrong] at (5.536,-2.853) {paper towel};
+\draw[lead] (3.691,-2.044) -- (3.691,-2.624);
+\draw[leadc,tnRight] (3.691,-2.044) -- (3.691,-2.624);
+\fill[tnRight,draw=white,line width=.4pt] (3.691,-2.044) circle (.045);
+\node[tag,fill=tnRight] at (3.691,-2.624) {paper towel};
+\node[tag,fill=tnRight] at (5.352,-1.815) {paper towel};
+\draw[lead] (4.717,-2.086) -- (4.717,-1.506);
+\draw[leadc,tnWrong] (4.717,-2.086) -- (4.717,-1.506);
+\fill[tnWrong,draw=white,line width=.4pt] (4.717,-2.086) circle (.045);
+\node[tag,fill=tnWrong] at (4.717,-1.506) {glass jar};
+\node[tag,fill=tnWrong] at (5.013,-2.154) {sake};
+\node[tag,fill=tnNone] at (4.132,-2.044) {gift};
+\node[chip] at (0.48,-4.985) {\textbf{2} of 13 wrong, 6 unnamed};
+\node[tag,fill=tnWrong] at (2.903,-6.722) {dishwasher detergent};
+\node[tag,fill=tnGeneral] at (3.878,-5.289) {instrumentality};
+\node[tag,fill=tnWrong] at (1.191,-7.866) {shelf};
+\node[tag,fill=tnRight] at (2.53,-6.306) {faucet};
+\draw[lead] (2.2,-6.891) -- (2.2,-7.181);
+\draw[leadc,tnRight] (2.2,-6.891) -- (2.2,-7.181);
+\fill[tnRight,draw=white,line width=.4pt] (2.2,-6.891) circle (.045);
+\node[tag,fill=tnRight] at (2.2,-7.181) {sink};
+\draw[lead] (3.691,-6.569) -- (3.691,-6.279);
+\draw[leadc,tnRight] (3.691,-6.569) -- (3.691,-6.279);
+\fill[tnRight,draw=white,line width=.4pt] (3.691,-6.569) circle (.045);
+\node[tag,fill=tnRight] at (3.691,-6.279) {paper towel};
+\node[tag,fill=tnRight] at (5.352,-6.34) {paper towel};
+\node[head,anchor=base west] at (6.327,-0.28) {\textbf{Home storage}};
+\node[chip] at (6.387,-0.46) {\textbf{5} of 11 wrong};
+\draw[lead] (10.242,-2.731) -- (10.242,-3.311);
+\draw[leadc,tnRight] (10.242,-2.731) -- (10.242,-3.311);
+\fill[tnRight,draw=white,line width=.4pt] (10.242,-2.731) circle (.045);
+\node[tag,fill=tnRight] at (10.242,-3.311) {side cabinet};
+\draw[lead] (6.641,-2.171) -- (7.103,-2.171);
+\draw[leadc,tnWrong] (6.641,-2.171) -- (7.103,-2.171);
+\fill[tnWrong,draw=white,line width=.4pt] (6.641,-2.171) circle (.045);
+\node[tag,fill=tnWrong] at (7.103,-2.171) {rocking chair};
+\draw[lead] (6.564,-3.197) -- (6.999,-3.487);
+\draw[leadc,tnRight] (6.564,-3.197) -- (6.999,-3.487);
+\fill[tnRight,draw=white,line width=.4pt] (6.564,-3.197) circle (.045);
+\node[tag,fill=tnRight] at (6.999,-3.487) {storage box};
+\draw[lead] (10.751,-2.51) -- (10.751,-2.8);
+\draw[leadc,tnWrong] (10.751,-2.51) -- (10.751,-2.8);
+\fill[tnWrong,draw=white,line width=.4pt] (10.751,-2.51) circle (.045);
+\node[tag,fill=tnWrong] at (10.751,-2.8) {basket container};
+\node[tag,fill=tnRight] at (10.412,-2.29) {storage box};
+\node[tag,fill=tnWrong] at (7.819,-1.705) {American shorthair};
+\node[tag,fill=tnRight] at (9.963,-1.069) {blind};
+\node[tag,fill=tnRight] at (6.835,-1.188) {blind};
+\node[tag,fill=tnWrong] at (11.242,-3.646) {tv cabinet};
+\node[tag,fill=tnWrong] at (6.954,-3.027) {dolly};
+\node[tag,fill=tnNone] at (10.48,-1.739) {ray};
+\node[chip] at (6.387,-4.985) {\textbf{1} of 11 wrong, 6 unnamed};
+\node[tag,fill=tnGeneral] at (10.242,-7.256) {instrumentality};
+\draw[lead] (6.641,-6.696) -- (6.895,-6.696);
+\draw[leadc,tnGeneral] (6.641,-6.696) -- (6.895,-6.696);
+\fill[tnGeneral,draw=white,line width=.4pt] (6.641,-6.696) circle (.045);
+\node[tag,fill=tnGeneral] at (6.895,-6.696) {furniture};
+\node[tag,fill=tnGeneral] at (10.412,-6.815) {instrumentality};
+\node[tag,fill=tnRight] at (9.963,-5.594) {window blind};
+\node[tag,fill=tnWrong] at (11.242,-8.171) {cabinet};
+\node[head,anchor=base west] at (12.233,-0.28) {\textbf{Kitchen}};
+\node[chip] at (12.293,-0.46) {\textbf{5} of 12 wrong};
+\draw[lead] (14.106,-2.705) -- (14.106,-2.415);
+\draw[leadc,tnRight] (14.106,-2.705) -- (14.106,-2.415);
+\fill[tnRight,draw=white,line width=.4pt] (14.106,-2.705) circle (.045);
+\node[tag,fill=tnRight] at (14.106,-2.415) {bottle};
+\draw[lead] (17.386,-1.01) -- (17.142,-1.01);
+\draw[leadc,tnRight] (17.386,-1.01) -- (17.142,-1.01);
+\fill[tnRight,draw=white,line width=.4pt] (17.386,-1.01) circle (.045);
+\node[tag,fill=tnRight] at (17.142,-1.01) {kitchen cabinet};
+\draw[lead] (12.919,-1.086) -- (13.113,-1.086);
+\draw[leadc,tnRight] (12.919,-1.086) -- (13.113,-1.086);
+\fill[tnRight,draw=white,line width=.4pt] (12.919,-1.086) circle (.045);
+\node[tag,fill=tnRight] at (13.113,-1.086) {kitchen cabinet};
+\draw[lead] (14.114,-4.205) -- (14.114,-4.495);
+\draw[leadc,tnWrong] (14.114,-4.205) -- (14.114,-4.495);
+\fill[tnWrong,draw=white,line width=.4pt] (14.114,-4.205) circle (.045);
+\node[tag,fill=tnWrong] at (14.114,-4.495) {kitchen counter};
+\node[tag,fill=tnRight] at (12.905,-4.129) {dish washer};
+\node[tag,fill=tnRight] at (15.352,-2.349) {faucet};
+\node[tag,fill=tnRight] at (15.047,-1.256) {bedroom window};
+\node[tag,fill=tnRight] at (13.165,-2.163) {socket};
+\node[tag,fill=tnWrong] at (14.521,-2.798) {plate};
+\draw[lead] (13.801,-3.019) -- (13.801,-3.309);
+\draw[leadc,tnWrong] (13.801,-3.019) -- (13.801,-3.309);
+\fill[tnWrong,draw=white,line width=.4pt] (13.801,-3.019) circle (.045);
+\node[tag,fill=tnWrong] at (13.801,-3.309) {checkbook};
+\draw[lead] (13.767,-2.731) -- (13.317,-2.731);
+\draw[leadc,tnWrong] (13.767,-2.731) -- (13.317,-2.731);
+\fill[tnWrong,draw=white,line width=.4pt] (13.767,-2.731) circle (.045);
+\node[tag,fill=tnWrong] at (13.317,-2.731) {eggbeater};
+\draw[lead] (17.953,-2.832) -- (17.194,-2.832);
+\draw[leadc,tnWrong] (17.953,-2.832) -- (17.194,-2.832);
+\fill[tnWrong,draw=white,line width=.4pt] (17.953,-2.832) circle (.045);
+\node[tag,fill=tnWrong] at (17.194,-2.832) {coffee machine};
+\node[chip] at (12.293,-4.985) {\textbf{1} of 12 wrong, 6 unnamed};
+\draw[lead] (17.386,-5.535) -- (17.142,-5.535);
+\draw[leadc,tnGeneral] (17.386,-5.535) -- (17.142,-5.535);
+\fill[tnGeneral,draw=white,line width=.4pt] (17.386,-5.535) circle (.045);
+\node[tag,fill=tnGeneral] at (17.142,-5.535) {instrumentality};
+\node[tag,fill=tnRight] at (12.919,-5.611) {cabinet};
+\node[tag,fill=tnWrong] at (14.114,-8.73) {counter};
+\node[tag,fill=tnRight] at (12.905,-8.654) {dish washer};
+\node[tag,fill=tnRight] at (15.352,-6.874) {faucet};
+\node[tag,fill=tnRight] at (15.047,-5.781) {window};
+\node[head,anchor=north west,font=\fontsize{6.3}{7.4}\selectfont\sffamily] at (0.42,-9.432) {\tikz[baseline=0pt]\fill[tnRight,rounded corners=1pt] (0,-.03) rectangle (.3,.17);\,right\qquad \tikz[baseline=0pt]\fill[tnGeneral,rounded corners=1pt] (0,-.03) rectangle (.3,.17);\,right, a category above the object's own\qquad \tikz[baseline=0pt]\fill[tnWrong,rounded corners=1pt] (0,-.03) rectangle (.3,.17);\,wrong\qquad \tikz[baseline=0pt]\fill[tnNone,rounded corners=1pt] (0,-.03) rectangle (.3,.17);\,a label with no sense in the vocabulary\qquad \tikz[baseline=0pt]\draw[tnFaded,line width=.5pt,fill=black!8] (0,-.03) rectangle (.3,.17);\,unnamed by the robot};
+\end{tikzpicture}
+\caption{What the detector says and what the robot says with the proposed method, on three labelled frames of NYU Depth V2 recordings processed by the robot (Section~\ref{sec:robot}, Table~\ref{tab:robot}). Top: the label that the detector gives each judged object in that frame. Bottom: the name that the robot gives it at that frame, with the threshold calibrated on ScanNet ($\hat\lambda = 0.78$); the objects that it leaves unnamed are faded. Each name is judged by the loss of Section~\ref{sec:loss}. The frames are those, one per recording and with at least ten judged objects, whose shares of wrong labels, wrong names and unnamed objects are closest to those of the whole run (47.7\%, 13.7\% and 51.0\% of the 999 objects).}
+\label{fig:robotframes}
+\end{figure*}
