@@ -4,7 +4,7 @@
   <img src="media/banner.png" width="100%" alt="Paper 02: 13 relations for each ordered pair of objects, 6 of them needing metric depth; 35 objects of one NYU Depth V2 frame, each with a depth band, a 3D position and a reliability state; 19 known, 5 noisy and 11 unknown">
 </p>
 
-**Erhan Arslan and Naveed Islam**, University of Greater Manchester. IEEE Access, under review.
+**Erhan Arslan and Naveed Islam**, University of Greater Manchester.
 In COGNITUS: the relation engine `srm-v2`, the depth-aware baseline.
 
 > Relations decided on 2D boxes cannot tell which of two objects is closer, whether one hides the other, or how far
@@ -158,7 +158,7 @@ read; both fetch scripts check them.
 @unpublished{arslan2026depthaware,
   author = {Erhan Arslan and Naveed Islam},
   title  = {Depth-Aware Spatial Relationship Modelling Framework for Real-time Perception and Decision},
-  note   = {Under review at IEEE Access},
+  note   = {Unpublished manuscript},
   year   = {2026}
 }
 ```
