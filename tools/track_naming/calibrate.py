@@ -31,6 +31,14 @@ mean of losses in [0, 1] (``bound``):
   losses' own variance instead of the worst case.  The units enter in an order that does not depend on their losses
   (the homes in the order of their scene ids).
 
+Two references without a finite-sample guarantee serve the ablation of the calibration (the paper's breakdown of
+what each part of the method adds):
+
+* :data:`EMPIRICAL`, the plug-in choice: a grid point counts as rejected while its empirical risk over the calibration
+  units is at most ``alpha``, with no allowance for the sampling error of that estimate (``p_j`` is 0 or 1);
+* :data:`NONE`, no calibration: every grid point counts as rejected, so the most liberal point of the grid is used
+  whatever the calibration units show.
+
 Fixed-sequence testing
 (Algorithm 1 with one start, Proposition 3) rejects ``H_1, H_2, ...`` while ``p_j <= delta`` and stops at the first
 acceptance; it controls the family-wise error at ``delta`` without a multiplicity correction.  The most liberal
@@ -56,6 +64,8 @@ from scipy.stats import binom
 
 HB, WSR = "hb", "wsr"
 BOUNDS = (HB, WSR)
+EMPIRICAL, NONE = "empirical", "none"
+REFERENCES = (EMPIRICAL, NONE)           # the calibration's ablation: no guarantee
 
 
 def hoeffding_bentkus(risks: np.ndarray, n: int, alpha: float) -> np.ndarray:
@@ -111,6 +121,10 @@ def learn_then_test(losses: np.ndarray, alpha: float, delta: float, bound: str =
         pvalues = hoeffding_bentkus(risks, n, alpha)
     elif bound == WSR:
         pvalues = betting(losses, alpha, delta)
+    elif bound == EMPIRICAL:
+        pvalues = np.where(risks <= alpha, 0.0, 1.0)
+    elif bound == NONE:
+        pvalues = np.zeros_like(risks)
     else:
-        raise ValueError(f"unknown bound {bound!r}, not one of {BOUNDS}")
+        raise ValueError(f"unknown bound {bound!r}, not one of {BOUNDS + REFERENCES}")
     return Calibration(fixed_sequence(pvalues, delta), risks, pvalues, n)

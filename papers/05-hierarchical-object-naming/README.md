@@ -1,10 +1,11 @@
-# Hierarchical Object Naming With a Guaranteed Error Rate for Trustworthy Autonomous Robot Perception
+# Risk-Controlled Hierarchical Object Naming for Trustworthy Open-Vocabulary Perception
 
 <p align="center">
   <img src="media/banner.png" width="100%" alt="Paper 05: 65 % of objects named on 100 unseen ScanNet scenes, 10.1 % named wrongly on average against a declared 10 %, 3.5x fewer wrong names than the detector on the robot">
 </p>
 
-**Erhan Arslan and Naveed Islam**, University of Greater Manchester. Manuscript, 2026.
+**Erhan Arslan, Naveed Islam, William Puech and Mansoor Ihsan**, Historic Environment Scotland, University of Greater
+Manchester and University of Montpellier. Manuscript, 2026.
 In COGNITUS: the naming engine `naming-v2`, the default.
 
 > Over a few seconds a detector may call the same chair a chair, a throne and a couch. The robot does not repeat
@@ -89,13 +90,13 @@ figures are drawn by `tools/figures`.
 | The decision: smoothed share, most specific passing category, commitment (Section III-D, Eqs. (7) to (9)) | `track_naming.most_specific`, `tracking.TrackName.decide`; `TrackingConfig.min_evidence` (prior, 1.5) and `name_share` (threshold, 0.78). Harness: `tools/track_naming/decision.py` |
 | The word said for a category | `track_naming.said_word`, `track_naming.lemma` |
 | The naming loss (Section III-E) | `tools/track_naming/loss.py` |
-| Calibration: Learn-then-Test, betting and Hoeffding-Bentkus p-values (Section III-F, Eqs. (11), (12)) | `tools/track_naming/calibrate.py` |
+| Calibration: Learn-then-Test, betting and Hoeffding-Bentkus p-values (Section III-F, Eqs. (11), (12)); the thresholds without a guarantee of the component breakdown (Section IV-F) | `tools/track_naming/calibrate.py` |
 | Compared methods and ablations (Section IV-B) | `tools/track_naming/baselines.py`, `decision.py` |
 | Metrics (Section IV-C) | `tools/track_naming/metrics.py`, `paper_numbers.py` |
 | ScanNet v2 as distributed, oracle tracks | `tools/track_naming/scannet.py` |
 | E1 (ground-truth tracks) and E2 (the robot's tracker) | `tools/track_naming/run_oracle.py`, inputs by `detect_scannet.py` |
-| Human validation of the loss (Section IV-G) | `tools/track_naming/name_judge.py` |
-| On-robot evaluation on NYU Depth V2 (Section IV-H) | `tools/track_naming/nyu_pilot.py` |
+| Human validation of the loss (Section IV-H) | `tools/track_naming/name_judge.py` |
+| On-robot evaluation on NYU Depth V2 (Section IV-I) | `tools/track_naming/nyu_pilot.py` |
 | Figures | `tools/figures/track_naming_curves.py`, `tools/figures/track_naming_figures.py`, `tools/figures/track_naming_robot_frames.py` |
 
 **Version.** The tracker names its tracks with the engine chosen by `naming_engine` (`TrackingConfig`, and the
@@ -109,14 +110,15 @@ are the platform's, configured as on the robot (`data/detection_settings.json`: 
 | In the paper | Stored in `results/` | Made by |
 |---|---|---|
 | Table I, E1 and E2, the rule and every compared method at its calibrated point | `runs/final_e{1,2}_wsr.json` (`methods.<m>.calibrated`, `methods.<m>.test`) | `run_oracle.py` |
-| Its bound ablation (Hoeffding-Bentkus) | `runs/final_e{1,2}_hb.json` | `run_oracle.py --bound hb` |
-| Its Valid column (100 splits of the calibration scenes) | `calibration_checks/check_e{1,2}_wsr.json`, `check_e{1,2}.json` (HB) | `run_oracle.py` without `--calibration-scenes` |
+| Its Valid column (100 splits of the calibration scenes) | `calibration_checks/check_e{1,2}_wsr.json` | `run_oracle.py` without `--calibration-scenes` |
 | Home-risk intervals, named counts, first names, lowest-risk segments | `runs/paper_numbers.json` | `paper_numbers.py` from the runs and their names files |
-| Fig. 3 | `runs/final_e1_wsr.json` (`methods.<m>.curve`) | `track_naming_curves.py` |
-| Table II | `sensitivity/e7_*.json`, Valid from `sensitivity/validity/check_e7_*.json` | `run_oracle.py` with one setting changed |
-| Section IV-G | `human_check/score.json` (pass `judge_a`) | `name_judge.py` |
-| Table III | `robot_nyu/scenes/summary.json`, one file per scene beside it | `nyu_pilot.py` on the robot |
-| Fig. 2 | `figures/track_naming.json` | `track_naming_figures.py replay`, `draw` on the robot |
+| Table II, components (track evidence alone, with commitment, with the hierarchy, both) | `runs/final_e{1,2}_wsr.json`, Valid from `calibration_checks/check_e{1,2}_wsr.json` | `run_oracle.py` |
+| Table II, the threshold: no calibration, plug-in, Hoeffding-Bentkus | `ablation/final_e{1,2}_{none,empirical}.json`, `runs/final_e{1,2}_hb.json`; Valid from `ablation/check_e{1,2}_{none,empirical}.json`, `calibration_checks/check_e{1,2}.json` | `run_oracle.py --bound none`, `empirical`, `hb` |
+| Fig. 4 | `runs/final_e1_wsr.json` (`methods.<m>.curve`) | `track_naming_curves.py` |
+| Table III | `sensitivity/e7_*.json`, Valid from `sensitivity/validity/check_e7_*.json` | `run_oracle.py` with one setting changed |
+| Section IV-H | `human_check/score.json` (pass `judge_a`) | `name_judge.py` |
+| Table IV | `robot_nyu/scenes/summary.json`, one file per scene beside it | `nyu_pilot.py` on the robot |
+| Fig. 3 | `figures/track_naming.json` | `track_naming_figures.py replay`, `draw` on the robot |
 | Fig. 1 | `figures/robot_frames.json`, from `robot_nyu/scenes/` | `track_naming_robot_frames.py draw` on the robot |
 
 ## Reproducing
@@ -146,8 +148,9 @@ $D/fetch_scannet200_ids.sh inputs/test/scannet200 && $D/fetch_scannet200_ids.sh 
 papers/05-hierarchical-object-naming/reproduce.sh runs inputs/test inputs/calibration
 ```
 
-It checks the inputs against `data/test_inputs.sha256` and `data/calibration_inputs.sha256`, runs the 24 runs of
-the paper (E1 and E2 under both bounds, the eight sensitivity rows and their validity, the four calibration checks)
+It checks the inputs against `data/test_inputs.sha256` and `data/calibration_inputs.sha256`, runs the 32 runs of
+the paper (E1 and E2 under both bounds, the eight sensitivity rows and their validity, the four calibration checks,
+the eight runs of the component breakdown's thresholds without a guarantee)
 and compares each new run with the stored one, field by field. The detections are the platform's detector run on the
 ScanNet frames (level 3).
 
@@ -159,7 +162,7 @@ papers/05-hierarchical-object-naming/reproduce.sh detect <scannet>/scans $D/test
 papers/05-hierarchical-object-naming/reproduce.sh detect <scannet>/scans $D/calibration_scenes.txt inputs/calibration
 ```
 
-**On the robot** (Section IV-H, Table III, Figs. 1 and 2). The 29 NYU Depth V2
+**On the robot** (Section IV-I, Table IV, Figs. 1 and 3). The 29 NYU Depth V2
 raw scenes of `data/nyu_scenes.txt` are converted with the platform's reader, one archive per scene type of the NYU
 raw dataset (`python -m cognitus_sim.nyu_raw <archive>.zip --scene <scene> --fps 0 --out data/sequences_full`), and
 run through the robot's TensorRT detector, perception chain and tracker with the threshold of `final_e2_wsr.json`:
@@ -169,7 +172,7 @@ python tools/track_naming/nyu_pilot.py <out> data/sequences_full/* --labelled ny
     --calibration papers/05-hierarchical-object-naming/results/runs/final_e2_wsr.json
 ```
 
-Fig. 2 is drawn from that run by `tools/figures/track_naming_figures.py` (`replay`, then `draw`); the fixed
+Fig. 3 is drawn from that run by `tools/figures/track_naming_figures.py` (`replay`, then `draw`); the fixed
 selection criteria of the drawn track are in `figures/track_naming.json` (`criteria`). Fig. 1 is drawn from the stored rows of the run
 by `tools/figures/track_naming_robot_frames.py draw` with the labelled set; its frame criteria are in
 `figures/robot_frames.json` (`criteria`).
@@ -194,8 +197,8 @@ that pass.
 
 ```bibtex
 @unpublished{arslan2026naming,
-  author = {Erhan Arslan and Naveed Islam},
-  title  = {Hierarchical Object Naming With a Guaranteed Error Rate for Trustworthy Autonomous Robot Perception},
+  author = {Erhan Arslan and Naveed Islam and William Puech and Mansoor Ihsan},
+  title  = {Risk-Controlled Hierarchical Object Naming for Trustworthy Open-Vocabulary Perception},
   note   = {Manuscript},
   year   = {2026}
 }

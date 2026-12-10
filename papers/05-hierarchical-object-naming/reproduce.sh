@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduce "Hierarchical Object Naming With a Guaranteed Error Rate for Trustworthy Autonomous Robot Perception".
+# Reproduce "Risk-Controlled Hierarchical Object Naming for Trustworthy Open-Vocabulary Perception".
 # Run from anywhere; outputs go to papers/05-hierarchical-object-naming/out/ (OUT=... to change).
 #
 #   reproduce.sh numbers
@@ -8,8 +8,9 @@
 #       figures' LaTeX, and compares each output with the stored one byte for byte.
 #   reproduce.sh runs <test_inputs> <calibration_inputs>
 #       Level 2, a CPU: calibration and test of every method again (E1, E2, the sensitivity rows E7 and
-#       their validity, the calibration checks) from the detections and the ScanNet annotations, then compares the
-#       new runs with the stored ones.  Each inputs folder holds detections/, scannet_annotations/ and scannet200/
+#       their validity, the calibration checks, the thresholds without a guarantee of the component breakdown)
+#       from the detections and the ScanNet annotations, then compares the new runs with the stored ones.  Each
+#       inputs folder holds detections/, scannet_annotations/ and scannet200/
 #       (data/prepare_scannet.sh, data/fetch_scannet200_ids.sh; the detections from level 3 or from the release).
 #   reproduce.sh detect <scans_dir> <scene_list> <inputs_dir>
 #       Level 3, a GPU: ScanNet's .sens frames through the robot's detector, perception chain and tracker, writing
@@ -76,7 +77,7 @@ runs() {
     local test=$(cd "$1" && pwd) cal=$(cd "$2" && pwd)
     (cd "$test" && sha256sum -c --quiet "$HERE/data/test_inputs.sha256") && echo "test inputs match the paper's"
     (cd "$cal" && sha256sum -c --quiet "$HERE/data/calibration_inputs.sha256") && echo "calibration inputs match the paper's"
-    mkdir -p "$OUT/logs" "$OUT/sensitivity/validity" "$OUT/calibration_checks"
+    mkdir -p "$OUT/logs" "$OUT/sensitivity/validity" "$OUT/calibration_checks" "$OUT/ablation"
     # name, test inputs, calibration inputs (- : the test set split 100 times), options; as the paper's runs
     xargs -P "$JOBS" -L 1 bash -c 'run_oracle "$@"' _ <<JOBS
 final_e1_wsr $test $cal --bound wsr
@@ -103,6 +104,14 @@ calibration_checks/check_e1 $cal - --bound hb
 calibration_checks/check_e2 $cal - --tracks tracker --bound hb
 calibration_checks/check_e1_wsr $cal - --bound wsr
 calibration_checks/check_e2_wsr $cal - --tracks tracker --bound wsr
+ablation/final_e1_empirical $test $cal --bound empirical
+ablation/final_e1_none $test $cal --bound none
+ablation/final_e2_empirical $test $cal --tracks tracker --bound empirical
+ablation/final_e2_none $test $cal --tracks tracker --bound none
+ablation/check_e1_empirical $cal - --bound empirical
+ablation/check_e1_none $cal - --bound none
+ablation/check_e2_empirical $cal - --tracks tracker --bound empirical
+ablation/check_e2_none $cal - --tracks tracker --bound none
 JOBS
     echo "== new runs against the stored ones (every field but the input and output folders)"
     "$PY" - "$OUT" "$R" <<'EOF'

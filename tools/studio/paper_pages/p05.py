@@ -30,7 +30,10 @@ def page() -> Page:
     detector_wrong, rule_wrong = robot["frame"]["wrong"]["k"], robot["category"]["wrong"]["k"]
     return Page(
         number="05",
-        title="Hierarchical Object Naming With a Guaranteed Error Rate for Trustworthy Autonomous Robot Perception",
+        title="Risk-Controlled Hierarchical Object Naming for Trustworthy Open-Vocabulary Perception",
+        authors="Erhan Arslan  ·  Naveed Islam  ·  William Puech  ·  Mansoor Ihsan",
+        affiliation=("Historic Environment Scotland  ·  University of Greater Manchester  ·  "
+                     "University of Montpellier"),
         chips=[("naming engine", "naming-v2 · default")],
         stats=[
             Stat(f"{100 * ours['tracks_named']:.0f} %",

@@ -34,7 +34,7 @@ Bernardin and Stiefelhagen, EURASIP JIVP 2008), and every method's results add h
 are merged ones (``identity``).  Every method (:func:`baselines.methods`) is calibrated by Learn-then-Test with the
 calibration homes (scenes) as the units, each with its share of wrongly named tracks as its loss
 (:func:`metrics.calibrate`), with the p-values of ``--bound`` (:mod:`calibrate`: the paper's :data:`metrics.BOUND` by
-default, the other its ablation), and measured on the test homes.  The calibration and test homes are a random split of
+default, the other its ablation, or one of the references without a guarantee, :data:`calibrate.REFERENCES`), and measured on the test homes.  The calibration and test homes are a random split of
 ``--scenes`` (``--calibration-share``), or, with ``--calibration-scenes`` and ``--calibration-detections``, those scenes
 calibrate and every scene of ``--scenes`` is a test scene (a development set and a test set read once).
 
@@ -66,7 +66,7 @@ from cognitus_spatial.detection import Detection, relation_objects  # noqa: E402
 from cognitus_spatial.tracking import TrackingConfig  # noqa: E402
 
 from baselines import methods  # noqa: E402
-from calibrate import BOUNDS, Calibration  # noqa: E402
+from calibrate import BOUNDS, REFERENCES, Calibration  # noqa: E402
 from decision import HALF_LIFE, PRIOR, SILENT, Method, spoken  # noqa: E402
 from evidence import Sighting, Track, measure, scene_object  # noqa: E402
 from loss import Judge  # noqa: E402
@@ -322,7 +322,8 @@ def parser(description: str = __doc__.split("\n\n")[0]) -> argparse.ArgumentPars
     p.add_argument("--prior", type=float, default=PRIOR, help="the evidence for something else")
     p.add_argument("--tracks", choices=("oracle", "tracker"), default="oracle",
                    help="E1's ground-truth instances or E2's tracks of the robot's tracker")
-    p.add_argument("--bound", choices=BOUNDS, default=BOUND, help="the bound behind Learn-then-Test's p-values")
+    p.add_argument("--bound", choices=BOUNDS + REFERENCES, default=BOUND,
+                   help="the bound behind Learn-then-Test's p-values, or a reference without a guarantee")
     p.add_argument("--calibration-scenes", type=Path, help="calibrate on these scenes, test on all of --scenes")
     p.add_argument("--calibration-detections", type=Path, help="the detections of --calibration-scenes")
     return p

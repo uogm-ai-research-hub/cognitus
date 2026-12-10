@@ -328,8 +328,8 @@ class HierarchicalNaming(NamingEngine):
 
     name = "naming-v2"
     title = "Hierarchical object naming with a guaranteed error rate"
-    reference = ("E. Arslan, N. Islam, Hierarchical Object Naming With a Guaranteed Error Rate for Trustworthy "
-                 "Autonomous Robot Perception")
+    reference = ("E. Arslan, N. Islam, W. Puech, M. Ihsan, Risk-Controlled Hierarchical Object Naming for "
+                 "Trustworthy Open-Vocabulary Perception")
 
     def start(self) -> TrackName:
         return TrackName()

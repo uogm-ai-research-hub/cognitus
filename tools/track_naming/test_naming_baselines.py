@@ -69,6 +69,7 @@ def test_the_paper_rule_and_its_ablations_pool_evidence_with_the_half_life_and_p
     pooled = [m for m in methods(TOY, 2.0, 3.0) if isinstance(m, Pooled)]
     assert [(m.name, m.up, m.commit, m.weighting) for m in pooled] == [
         ("ours", True, True, UNWEIGHTED), ("ours_no_tree", False, True, UNWEIGHTED),
-        ("ours_no_commitment", True, False, UNWEIGHTED), ("ours_weighted", True, True, FULL)]
+        ("ours_no_commitment", True, False, UNWEIGHTED), ("ours_weighted", True, True, FULL),
+        ("ours_no_tree_no_commitment", False, False, UNWEIGHTED)]
     assert all(m.half_life_s == 2.0 and m.prior == 3.0 for m in pooled)
     assert all(m.half_life_s == HALF_LIFE == 4.0 and m.prior == PRIOR for m in methods(TOY) if isinstance(m, Pooled))

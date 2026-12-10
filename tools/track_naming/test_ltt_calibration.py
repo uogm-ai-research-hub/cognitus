@@ -9,7 +9,8 @@ import numpy as np
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from calibrate import BOUNDS, HB, WSR, betting, fixed_sequence, hoeffding_bentkus, learn_then_test  # noqa: E402
+from calibrate import (BOUNDS, EMPIRICAL, HB, NONE, REFERENCES, WSR, betting, fixed_sequence,  # noqa: E402
+                       hoeffding_bentkus, learn_then_test)
 
 
 def test_the_p_value_is_the_smaller_of_the_hoeffding_and_bentkus_terms():
@@ -60,7 +61,13 @@ def test_the_losses_must_be_a_non_empty_matrix_in_the_unit_interval_and_the_boun
             learn_then_test(bad, 0.1, 0.1)
     with pytest.raises(ValueError):
         learn_then_test(np.zeros((2, 2)), 0.1, 0.1, "chernoff")
-    assert BOUNDS == (HB, WSR)
+    assert BOUNDS == (HB, WSR) and REFERENCES == (EMPIRICAL, NONE)
+
+
+def test_the_references_without_a_guarantee_take_the_empirical_or_the_most_liberal_point():
+    losses = np.array([[0.0, 0.05, 0.1, 0.3], [0.0, 0.1, 0.12, 0.3]])     # mean risks 0, 0.075, 0.11, 0.3
+    assert learn_then_test(losses, 0.1, 0.1, EMPIRICAL).index == 1
+    assert learn_then_test(losses, 0.1, 0.1, NONE).index == 3
 
 
 @pytest.mark.parametrize("bound", BOUNDS)

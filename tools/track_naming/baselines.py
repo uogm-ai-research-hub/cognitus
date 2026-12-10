@@ -21,8 +21,8 @@ the climbing of HSC; with one class per box it reduces to that class's confidenc
   the label of an instance is the most frequent label over its projected points in its views): every sighting adds
   the pixels of the object it covers to its label, the leading label is said once the track has been seen in as many
   frames as the threshold (the number of views is the parameter that method controls);
-* the paper's rule without the tree, without commitment to its first name, and with the quality weights
-  (:class:`decision.Pooled` with its switches).
+* the paper's rule without the tree, without commitment to its first name, with the quality weights, and without
+  both the tree and commitment, the track's evidence alone (:class:`decision.Pooled` with its switches).
 
 Grids run from conservative to liberal: confidences and probabilities from 0.99 down to 0.01, views from 64 down to 1.
 """
@@ -162,5 +162,5 @@ def methods(tree: Tree, half_life_s: float = HALF_LIFE, prior: float = PRIOR) ->
     evidence)."""
     pooled = functools.partial(Pooled, tree, half_life_s=half_life_s, prior=prior)
     return [pooled(), pooled("ours_no_tree", up=False), pooled("ours_no_commitment", commit=False),
-            pooled("ours_weighted", weighting=FULL), FrameArgmax(tree), FrameClimb(tree), TrackVote(tree),
-            MultiView(tree)]
+            pooled("ours_weighted", weighting=FULL), pooled("ours_no_tree_no_commitment", up=False, commit=False),
+            FrameArgmax(tree), FrameClimb(tree), TrackVote(tree), MultiView(tree)]
